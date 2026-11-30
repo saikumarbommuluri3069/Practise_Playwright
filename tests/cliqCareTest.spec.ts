@@ -7,6 +7,7 @@ test.beforeEach('Launching Tata CLiQ URL', async ({ page }) => {
     await page.goto(Url_of_the_application);
 });
 
+
  test('verify cliq care page', async({cliqCare,launchPage})=>
  {
      await launchPage.clickCliqCare();

@@ -9,6 +9,7 @@ export class LaunchPage
     readonly giftCard : Locator;
     readonly cliqCare : Locator;
     readonly noThanks : Locator;
+    readonly searchBox : Locator;
    
 
 
@@ -23,7 +24,11 @@ export class LaunchPage
         this.cliqCare = page.getByLabel('CLiQ Care',{exact:true});
         this.noThanks = page.locator('#moe-dontallow_button');
 
+        this.searchBox = page.locator("#search-text-input");
+
     }
+
+
 
 
     async verifyPageTitle( expectedTitle : string)
@@ -79,6 +84,16 @@ export class LaunchPage
     {
         await this.noThanks.click();
     }
+
+
+    async  searchProduct(productName : string)
+
+    {
+        await this.searchBox.fill(productName);
+        await this.searchBox.press('Enter');
+    }
+
+
 
 
 }
