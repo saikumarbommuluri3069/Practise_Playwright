@@ -1,0 +1,4 @@
+name,email,phone,orderId,issueType,description
+Rahul Sharma,rahul.sharma@example.com,9876543210,TC100234,Order Status,"My order has not been delivered"
+Priya Patel,priya.patel@example.com,9123456780,TC100235,Refund,"Refund is not received after return"
+Amit Kumar,amit.kumar@example.com,9988776655,TC100236,Return,"Need to return a damaged product"

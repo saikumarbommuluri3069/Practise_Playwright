@@ -4,12 +4,18 @@ import { LaunchPage } from '../Pages/LaunchPage'
 
 import { GiftCardPage } from '../Pages/GiftCardPage';
 import { CliqCarePage } from '../Pages/CliqCarePage';
+import { SearchDetailsPage } from '../Pages/SearchDetailsPage';
+import { ShirtsPage } from  '../Pages/shirtsPage';
+
 
 type Myfixture=
 {
     launchPage : LaunchPage;
     giftCard : GiftCardPage;
     cliqCare : CliqCarePage;
+    searchDetails : SearchDetailsPage;
+    shirts: ShirtsPage;
+
 };
 
 
@@ -37,6 +43,19 @@ export const  test = base.extend<Myfixture>
 
         {
             await use(new  CliqCarePage(page));
+        },
+
+
+  
+
+        searchDetails : async({page},use) =>
+        {
+            await use(new  SearchDetailsPage(page));
+        },
+
+        shirts : async ({page},use)=>
+        {
+            await use(new ShirtsPage(page));
         }
 
 
