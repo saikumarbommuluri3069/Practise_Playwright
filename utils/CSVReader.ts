@@ -7,7 +7,7 @@ export function readCSVFile<T>(fileName: string): T[] {
 
     const filePath = path.resolve(
         process.cwd(),
-        'testdata',
+        'testData',
         fileName
     );
 
