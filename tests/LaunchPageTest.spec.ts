@@ -1,5 +1,5 @@
 
-import { test, expect } from '../fixtures/PageFixtures';
+import {test , expect} from '../fixtures/pageFixtures';
 
 const Url_of_the_application: string = 'https://www.tatacliq.com/';
 
