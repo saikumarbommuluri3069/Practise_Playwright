@@ -5,21 +5,13 @@ import path from 'path';
 
 export function readCSVFile<T>(fileName: string): T[] {
 
-    const filePath = path.resolve(
+    const filePath = path.join(
         process.cwd(),
         'testData',
         fileName
     );
 
     console.log('CSV file path:', filePath);
-
-    if (!fs.existsSync(filePath)) {
-        throw new Error(
-            `CSV file not found: ${filePath}. ` +
-            `Check that the file exists in the testdata folder ` +
-            `and is committed to GitHub.`
-        );
-    }
 
     const fileContent = fs.readFileSync(filePath, 'utf-8');
 
@@ -31,3 +23,5 @@ export function readCSVFile<T>(fileName: string): T[] {
 
     return records as T[];
 }
+
+//changed accroding to the new version of csv-parse/sync package, the parse function is now imported from 'csv-parse/sync' instead of 'csv-parse'.
