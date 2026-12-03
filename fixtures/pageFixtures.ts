@@ -5,7 +5,7 @@ import { LaunchPage } from '../Pages/LaunchPage'
 import { GiftCardPage } from '../Pages/GiftCardPage';
 import { CliqCarePage } from '../Pages/CliqCarePage';
 import { SearchDetailsPage } from '../Pages/SearchDetailsPage';
-import { ShirtsPage } from  '../Pages/shirtsPage';
+import { ShirtsPage } from '../Pages/ShirtsPage';
 
 
 type Myfixture=
