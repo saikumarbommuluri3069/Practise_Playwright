@@ -1,0 +1,281 @@
+- generic [ref=f13e3]:
+  - generic [ref=f13e7]:
+    - generic [ref=f13e8] [cursor=pointer]
+    - generic [ref=f13e9]:
+      - generic [ref=f13e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=f13e12]:
+          - button "Sign in / Sign Up" [ref=f13e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=f13e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=f13e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=f13e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=f13e18] [cursor=pointer]
+      - generic [ref=f13e19]:
+        - generic [ref=f13e20]:
+          - button "Categories" [ref=f13e22] [cursor=pointer]
+          - button "Brands" [ref=f13e24] [cursor=pointer]
+        - generic [ref=f13e31]:
+          - button "search" [ref=f13e32] [cursor=pointer]
+          - generic [ref=f13e36]:
+            - generic [ref=f13e37]:
+              - paragraph [ref=f13e38]: Search for
+              - generic [ref=f13e39]: Products
+              - generic [ref=f13e40]: Brands
+              - generic [ref=f13e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=f13e45]
+          - img "microphone" [ref=f13e47] [cursor=pointer]
+        - generic [ref=f13e48]:
+          - button "Alerts and Coupons" [ref=f13e49] [cursor=pointer]
+          - 'button "Go to Wishlist}" [ref=f13e50] [cursor=pointer]'
+          - button "Go to Cart" [ref=f13e51] [cursor=pointer]
+  - generic [ref=f13e54]:
+    - img "Tata Trust" [ref=f13e58]
+    - generic [ref=f13e60]:
+      - generic [ref=f13e61]:
+        - generic [ref=f13e62]:
+          - generic [ref=f13e63]: Tata MarketPlace
+          - link "About Us" [ref=f13e64] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/aboutus
+          - link "Careers" [ref=f13e65] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/careers
+          - link "Terms of Use" [ref=f13e66] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/terms-of-use
+          - link "Privacy Policy" [ref=f13e67] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/privacy-policy
+          - link "Affiliates" [ref=f13e68] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/affiliates
+          - link "Sitemap" [ref=f13e69] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/sitemap
+          - link "Blog" [ref=f13e70] [cursor=pointer]:
+            - /url: https://blog.tatacliq.com/
+        - generic [ref=f13e71]:
+          - generic [ref=f13e72]: Customer Service
+          - link "Shopping" [ref=f13e73] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/shopping-faq
+          - link "Offers & Promotions" [ref=f13e74] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+          - link "Payments" [ref=f13e75] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/payments-faq
+          - link "Cancellation" [ref=f13e76] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/cancellation-faq
+          - link "Returns & Refunds" [ref=f13e77] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-faq
+          - link "Returns Policy" [ref=f13e78] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-policy
+          - link "Electronics Return Policy" [ref=f13e79] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/electronics-return-policy
+          - link "Contact Us" [ref=f13e80] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/contactus
+          - link "Reviews Guidelines" [ref=f13e81] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/reviews-guidelines
+          - link "Home & Furniture Return Policy" [ref=f13e82] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/furniture-return-policy
+          - link "Replacement Policy" [ref=f13e83] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+        - generic [ref=f13e84]:
+          - generic [ref=f13e85]: My Tata CLiQ
+          - link "My Account" [ref=f13e86] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account
+          - link "My Orders" [ref=f13e87] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account/orders
+          - link "My Shopping Bag" [ref=f13e88] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/cart
+          - link "My Wishlist" [ref=f13e89] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/wishlist
+      - generic [ref=f13e91]:
+        - heading "Tata CLiQ Offerings" [level=5] [ref=f13e92]
+        - link "Liberty Women Slippers" [ref=f13e93] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/force10-online/liberty-women-slippers
+        - text: "|"
+        - link "Casual Shoes For Women" [ref=f13e94] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/casual-shoes-for-women
+        - text: "|"
+        - link "Blue Boots" [ref=f13e95] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/blue-boots
+        - text: "|"
+        - link "New Balance Shoes For Women" [ref=f13e96] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/newbalance-online/new-balance-shoes-for-women
+        - text: "|"
+        - link "Orange Heels" [ref=f13e97] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/orange-heels
+        - text: "|"
+        - link "White Puma Shoes Women" [ref=f13e98] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-puma-shoes-women
+        - text: "|"
+        - link "Campus Shoes For Women" [ref=f13e99] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/campus-online/campus-shoes-for-women
+        - text: "|"
+        - link "Orange Boots" [ref=f13e100] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/orange-boots
+        - text: "|"
+        - link "Monte Carlo Coats For Women" [ref=f13e101] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/monte-carlo-coats-for-women
+        - text: "|"
+        - link "Ankle Shoes For Women" [ref=f13e102] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/ankle-shoes-for-women
+        - text: "|"
+        - link "Copper Heels" [ref=f13e103] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/copper-heels
+        - text: "|"
+        - link "Black Loafers For Men" [ref=f13e104] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/black-loafers-for-men
+        - text: "|"
+        - link "Puma Pink Shoes For Women" [ref=f13e105] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-pink-shoes-for-women
+        - text: "|"
+        - link "Burgundy Heels" [ref=f13e106] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/burgundy-heels
+        - text: "|"
+        - link "Flats For Women" [ref=f13e107] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/flats-for-women
+        - text: "|"
+        - link "Maroon Heels" [ref=f13e108] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/maroon-heels
+        - text: "|"
+        - link "Cream Heels" [ref=f13e109] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/cream-heels
+        - text: "|"
+        - link "Red Shoes For Women" [ref=f13e110] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/red-shoes-for-women
+        - text: "|"
+        - link "Lilac Heels" [ref=f13e111] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/lilac-heels
+        - text: "|"
+        - link "Pink Shoes For Women" [ref=f13e112] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/pink-shoes-for-women
+        - text: "|"
+        - link "Puma High Top" [ref=f13e113] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-high-top
+        - text: "|"
+        - link "Fila Shoes Women" [ref=f13e114] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/fila-online/fila-shoes-women
+        - text: "|"
+        - link "Slip On Sneakers For Women" [ref=f13e115] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/slip-on-sneakers-for-women
+        - text: "|"
+        - link "Burgundy Boots" [ref=f13e116] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/burgundy-boots
+        - text: "|"
+        - link "Puma Slippers For Women" [ref=f13e117] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-slippers-for-women
+        - text: "|"
+        - link "Loafers For Women" [ref=f13e118] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/loafers-for-women
+        - text: "|"
+        - link "High Top Sneakers For Women" [ref=f13e119] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/high-top-sneakers-for-women
+        - text: "|"
+        - link "Metallic Boots" [ref=f13e120] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/metallic-boots
+        - text: "|"
+        - link "Metallic Heels" [ref=f13e121] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/metallic-heels
+        - text: "|"
+        - link "Silver Jutti" [ref=f13e122] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/silver-jutti
+        - text: "|"
+        - link "White Sandals For Women" [ref=f13e123] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-sandals-for-women
+        - text: "|"
+        - link "Puma White Sneakers Women" [ref=f13e124] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-white-sneakers-women
+        - text: "|"
+        - link "Nude Boots" [ref=f13e125] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/nude-boots
+        - text: "|"
+        - link "White Footwear" [ref=f13e126] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/white-footwear
+        - text: "|"
+        - link "Woodland Boots For Women" [ref=f13e127] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/woodland-online/woodland-boots-for-women
+        - text: "|"
+        - link "Grey Heels" [ref=f13e128] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/grey-heels
+        - text: "|"
+        - link "Clogs For Women" [ref=f13e129] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/crocs-online/clogs-for-women
+        - text: "|"
+        - link "Puma Sports Shoes For Women" [ref=f13e130] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-sports-shoes-for-women
+        - text: "|"
+        - link "Silver Boots" [ref=f13e131] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/silver-boots
+        - text: "|"
+        - link "Basketball Shoes For Women" [ref=f13e132] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/basketball-shoes-for-women
+        - text: "|"
+        - link "White Loafers For Men" [ref=f13e133] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-loafers-for-men
+        - text: "|"
+        - link "New Balance 550" [ref=f13e134] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/newbalance-online/new-balance-550
+        - text: "|"
+        - link "Tan Heels" [ref=f13e135] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/tan-heels
+        - text: "|"
+        - link "Liberty Footwear" [ref=f13e136] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/force10-online/liberty-footwear
+        - text: "|"
+        - link "Purple Heels" [ref=f13e137] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/purple-heels
+        - text: "|"
+        - link "Maroon Boots" [ref=f13e138] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/maroon-boots
+        - text: "|"
+        - link "Flat Shoes For Women" [ref=f13e139] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/flat-shoes-for-women
+        - text: "|"
+        - link "Sports Sandals For Women" [ref=f13e140] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/sports-sandals-for-women
+        - text: "|"
+        - link "Puma Running Shoes For Women" [ref=f13e141] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-running-shoes-for-women
+        - text: "|"
+        - link "Black Loafers For Women" [ref=f13e142] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/black-loafers-for-women
+    - generic [ref=f13e144]:
+      - generic [ref=f13e145]:
+        - generic [ref=f13e146]: Download App
+        - link "Download App" [ref=f13e147] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=f13e151] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=f13e155]:
+        - link "Social Media Links" [ref=f13e156] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=f13e160] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=f13e164] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=f13e168] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=f13e172] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=f13e176]: © 2026 Tata CLiQ | All rights reserved
+    - generic [ref=f13e177]: More about online shopping at Tata CLiQ
+    - generic [ref=f13e180]:
+      - paragraph
+      - heading "Shop Online for Skechers Shoes Online at Tata CLiQ" [level=2] [ref=f13e181]
+      - paragraph
+      - paragraph [ref=f13e183]: Do you believe that your feet deserve the best? Are you looking for an excellent pair of shoes that will go well with the various outfits that you wear so that you can make heads turn with your amazing sense of style? Then, look no further and take a glance at these Skechers shoes which have been designed keeping in mind the modern fashion trends.
+      - paragraph [ref=f13e184]: Here at Tata CLiQ, you can browse through a wide range of shoes, which are among the best the brand has to give you. These shoes will give a nice boost to your shoe cabinet and will make others envy your collection.
+      - paragraph
+      - 'heading "Lace-up or Slip-on, You Choose: Latest Collection of Skechers Shoes" [level=2] [ref=f13e185]'
+      - paragraph
+      - paragraph [ref=f13e187]: For all the fashionable men out there, we have a wide range of Skechers’ shoes for men at Tata CLiQ. On the other hand, we can also find a huge range of Skechers’ shoes for women that will satiate the need for all the women out there who want to stay ahead of the fashion-forward crowd. You can find a wide range of lace-up shoes such as, sneakers, running shoes and training shoes that will provide you with a snug fit while doing your favourite activities or when you go for a casual outing with friends or family. On the other hand, you can browse through a wide range of slip-on shoes available here that promise you with convenience when you are in a hurry. In addition, the Skechers India shoes come with different patterns such as, perforated and printed that will further earn you appreciations for your choice.
+      - paragraph
+      - 'heading "Your Favourite Skechers Shoes are One Click Away: Brand New Tata CLiQ Range" [level=2] [ref=f13e188]'
+      - paragraph
+      - paragraph [ref=f13e190]: Now, you do not need to walk down to the market to buy your sneakers, training shoes or running shoes as you can do that sitting in front of your desktop or laptop. You can choose from a wide range of designs and you just need to click on ‘buy now’ to receive that at your doorstep. Hence, you can save yourself from all the hassles that you might experience when you buy it from an offline shop.
+      - paragraph [ref=f13e191]: So, say goodbye to the old ways of shopping and say yes to this new one to buy any of these Skechers shoes that are available in India. On the other hand, you can also avail various discounts to make the price seem all the more reasonable.
+      - paragraph [ref=f13e192]: So, wait no further and order your favourite shoes from Tata CLiQ today.
+      - paragraph [ref=f13e193]

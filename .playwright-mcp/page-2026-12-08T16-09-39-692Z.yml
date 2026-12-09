@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e7]:
+      - generic [ref=e8] [cursor=pointer]
+      - button "My account menu" [ref=e838] [cursor=pointer]
+    - generic [ref=e1454]:
+      - generic [ref=e1459]: Your bag is empty! Let’s fill it up shall we?
+      - generic [ref=e1460]:
+        - button "Continue Shopping" [ref=e1463] [cursor=pointer]
+        - button "View saved products" [ref=e1467] [cursor=pointer]
+  - generic: Product removed successfully

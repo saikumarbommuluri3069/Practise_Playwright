@@ -1,0 +1,9 @@
+- generic [ref=f23e3]:
+  - generic [ref=f23e6]:
+    - generic [ref=f23e7] [cursor=pointer]
+    - button "My account menu" [ref=f23e12] [cursor=pointer]
+  - generic [ref=f23e17]:
+    - generic [ref=f23e22]: Your bag is empty! Let’s fill it up shall we?
+    - generic [ref=f23e23]:
+      - button "Continue Shopping" [ref=f23e26] [cursor=pointer]
+      - button "View saved products" [ref=f23e30] [cursor=pointer]
