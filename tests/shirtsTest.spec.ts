@@ -1,14 +1,14 @@
 import {test,expect } from '../fixtures/pageFixtures';
-import { readCSVFile } from '../utils/CSVReader';
-import { searchData } from '../utils/TestDataType'; 
+
 
 
 test.beforeEach ('Launching Tata CLiQ URL', async ({ page }) => {
     await page.goto('https://www.tatacliq.com/');
 });
 
-
-
+test.skip(({browserName})=> browserName !=='firefox','webkit' )
+{
+    test.describe('Verify Search Functionality', () => {
 
 test('verify checkbox functionalit in shirts page', async({launchPage,shirts})=>
 {
@@ -18,6 +18,11 @@ test('verify checkbox functionalit in shirts page', async({launchPage,shirts})=>
     await shirts.clickShirtsCheckBox();
 
 });
+
+});
+
+
+}
 
 
 

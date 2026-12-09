@@ -1,0 +1,2115 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=e12]:
+          - button "Sign in / Sign Up" [ref=e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - button "Categories" [ref=e22] [cursor=pointer]
+          - button "Brands" [ref=e24] [cursor=pointer]
+        - generic [ref=e31]:
+          - button "search" [ref=e32] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - paragraph [ref=e38]: Search for
+              - generic [ref=e39]: Products
+              - generic [ref=e40]: Brands
+              - generic [ref=e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=e45]
+          - img "microphone" [ref=e2772] [cursor=pointer]
+        - generic [ref=e46]:
+          - button "Alerts and Coupons" [ref=e2773] [cursor=pointer]
+          - 'button "Go to Wishlist}" [ref=e47] [cursor=pointer]'
+          - button "Go to Cart" [ref=e48] [cursor=pointer]
+  - generic [ref=e49]:
+    - 'button "Buy Online Skechers Products, 1254 Products}" [ref=e50]':
+      - heading "Online Skechers Products" [level=1] [ref=e52]
+      - generic [ref=e53]: 1254 Products
+    - generic [ref=e54]:
+      - generic [ref=e58]:
+        - combobox [ref=e59] [cursor=pointer]:
+          - option "Popularity" [selected]
+          - option "Price Low to High"
+          - option "Price High to Low"
+          - option "New Arrivals"
+          - option "Discounts"
+        - generic: Popularity
+        - generic [ref=e60]: "Sort by :"
+      - generic [ref=e62] [cursor=pointer]
+    - navigation "breadcrumb" [ref=e65]:
+      - list [ref=e66]:
+        - listitem [ref=e67]:
+          - link "Home" [ref=e68] [cursor=pointer]:
+            - /url: /
+        - listitem "Skechers" [ref=e69]
+    - generic [ref=e70]:
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - text: Filters
+            - generic [ref=e76]: Section
+          - button "Clear All" [active] [ref=e78]
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e82]: Department
+            - generic [ref=e84] [cursor=pointer]:
+              - text: Footwear
+              - generic [ref=e85]: "-category option applied"
+          - generic [ref=e87]:
+            - button "Category accordian" [expanded] [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]: Category
+                - generic [ref=e91] [cursor=pointer]
+              - generic [ref=e92]: accordian
+            - region "Category accordian" [ref=e93]:
+              - generic [ref=e95]:
+                - radio "Women category option 613 products available for this category option" [ref=e96] [cursor=pointer]:
+                  - generic [ref=e99]: Women
+                  - generic [ref=e100]: category option
+                  - generic [ref=e101]: "613"
+                  - generic [ref=e102]: products available for this category option
+                - radio "Men category option 586 products available for this category option" [ref=e103] [cursor=pointer]:
+                  - generic [ref=e106]: Men
+                  - generic [ref=e107]: category option
+                  - generic [ref=e108]: "586"
+                  - generic [ref=e109]: products available for this category option
+                - radio "Kids category option 56 products available for this category option" [ref=e110] [cursor=pointer]:
+                  - generic [ref=e113]: Kids
+                  - generic [ref=e114]: category option
+                  - generic [ref=e115]: "56"
+                  - generic [ref=e116]: products available for this category option
+          - generic [ref=e118]:
+            - button "Brand accordian" [ref=e119]:
+              - generic [ref=e120]:
+                - generic [ref=e121]: Brand
+                - generic [ref=e122] [cursor=pointer]
+              - generic [ref=e123]: accordian
+            - generic [ref=e125]:
+              - generic [ref=e127]:
+                - searchbox [ref=e132]
+                - generic [ref=e137]:
+                  - radio [ref=e138] [cursor=pointer]:
+                    - generic [ref=e139]:
+                      - generic [ref=e140]:
+                        - generic [ref=e141]: "&Circus"
+                        - generic [ref=e142]: filter option
+                      - generic [ref=e143]:
+                        - text: "41"
+                        - generic [ref=e144]: products available for this filter option
+                  - radio [ref=e148] [cursor=pointer]:
+                    - generic [ref=e149]:
+                      - generic [ref=e150]:
+                        - generic [ref=e151]: 3PIN
+                        - generic [ref=e152]: filter option
+                      - generic [ref=e153]:
+                        - text: "856"
+                        - generic [ref=e154]: products available for this filter option
+                  - radio [ref=e158] [cursor=pointer]:
+                    - generic [ref=e159]:
+                      - generic [ref=e160]:
+                        - generic [ref=e161]: 7 Alt by Pantaloons
+                        - generic [ref=e162]: filter option
+                      - generic [ref=e163]:
+                        - text: "1148"
+                        - generic [ref=e164]: products available for this filter option
+                  - radio [ref=e168] [cursor=pointer]:
+                    - generic [ref=e169]:
+                      - generic [ref=e170]:
+                        - generic [ref=e171]: 9rasa
+                        - generic [ref=e172]: filter option
+                      - generic [ref=e173]:
+                        - text: "67"
+                        - generic [ref=e174]: products available for this filter option
+                  - radio [ref=e178] [cursor=pointer]:
+                    - generic [ref=e179]:
+                      - generic [ref=e180]:
+                        - generic [ref=e181]: A Skating Monk by Woodland
+                        - generic [ref=e182]: filter option
+                      - generic [ref=e183]:
+                        - text: "76"
+                        - generic [ref=e184]: products available for this filter option
+              - generic [ref=e188]: + 1255 more
+          - generic [ref=e191]:
+            - button "Colour accordian" [ref=e192]:
+              - generic [ref=e193]:
+                - generic [ref=e194]: Colour
+                - generic [ref=e195] [cursor=pointer]
+              - generic [ref=e196]: accordian
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - radio [ref=e200] [cursor=pointer]:
+                  - generic [ref=e201]: Beige colour
+                - radio [ref=e205] [cursor=pointer]:
+                  - generic [ref=e206]: Black colour
+                - radio [ref=e210] [cursor=pointer]:
+                  - generic [ref=e211]: Blue colour
+                - radio [ref=e215] [cursor=pointer]:
+                  - generic [ref=e216]: Brown colour
+                - radio [ref=e220] [cursor=pointer]:
+                  - generic [ref=e221]: Burgundy colour
+                - radio [ref=e225] [cursor=pointer]:
+                  - generic [ref=e226]: Coral colour
+                - radio [ref=e230] [cursor=pointer]:
+                  - generic [ref=e231]: Cream colour
+                - radio [ref=e235] [cursor=pointer]:
+                  - generic [ref=e236]: Gold colour
+                - radio [ref=e240] [cursor=pointer]:
+                  - generic [ref=e241]: Green colour
+                - radio [ref=e245] [cursor=pointer]:
+                  - generic [ref=e246]: Grey colour
+              - generic [ref=e250]: More
+          - generic [ref=e253]:
+            - button "Size accordian" [ref=e254]:
+              - generic [ref=e255]:
+                - generic [ref=e256]: Size
+                - generic [ref=e257] [cursor=pointer]
+              - generic [ref=e258]: accordian
+            - generic [ref=e261]:
+              - radio [ref=e262] [cursor=pointer]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]:
+                    - generic [ref=e265]: UK/IND-1
+                    - generic [ref=e266]: filter option
+                  - generic [ref=e267]:
+                    - text: "16"
+                    - generic [ref=e268]: products available for this filter option
+              - radio [ref=e272] [cursor=pointer]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: UK/IND-2
+                    - generic [ref=e276]: filter option
+                  - generic [ref=e277]:
+                    - text: "10"
+                    - generic [ref=e278]: products available for this filter option
+              - radio [ref=e282] [cursor=pointer]:
+                - generic [ref=e283]:
+                  - generic [ref=e284]:
+                    - generic [ref=e285]: UK/IND-3
+                    - generic [ref=e286]: filter option
+                  - generic [ref=e287]:
+                    - text: "397"
+                    - generic [ref=e288]: products available for this filter option
+              - radio [ref=e292] [cursor=pointer]:
+                - generic [ref=e293]:
+                  - generic [ref=e294]:
+                    - generic [ref=e295]: UK/IND-4
+                    - generic [ref=e296]: filter option
+                  - generic [ref=e297]:
+                    - text: "467"
+                    - generic [ref=e298]: products available for this filter option
+              - radio [ref=e302] [cursor=pointer]:
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: UK/IND-5
+                    - generic [ref=e306]: filter option
+                  - generic [ref=e307]:
+                    - text: "352"
+                    - generic [ref=e308]: products available for this filter option
+              - radio [ref=e312] [cursor=pointer]:
+                - generic [ref=e313]:
+                  - generic [ref=e314]:
+                    - generic [ref=e315]: UK/IND-6
+                    - generic [ref=e316]: filter option
+                  - generic [ref=e317]:
+                    - text: "629"
+                    - generic [ref=e318]: products available for this filter option
+              - radio [ref=e322] [cursor=pointer]:
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - generic [ref=e325]: UK/IND-6.5
+                    - generic [ref=e326]: filter option
+                  - generic [ref=e327]:
+                    - text: "2"
+                    - generic [ref=e328]: products available for this filter option
+              - radio [ref=e332] [cursor=pointer]:
+                - generic [ref=e333]:
+                  - generic [ref=e334]:
+                    - generic [ref=e335]: UK/IND-7
+                    - generic [ref=e336]: filter option
+                  - generic [ref=e337]:
+                    - text: "520"
+                    - generic [ref=e338]: products available for this filter option
+              - radio [ref=e342] [cursor=pointer]:
+                - generic [ref=e343]:
+                  - generic [ref=e344]:
+                    - generic [ref=e345]: UK/IND-7.5
+                    - generic [ref=e346]: filter option
+                  - generic [ref=e347]:
+                    - text: "2"
+                    - generic [ref=e348]: products available for this filter option
+              - radio [ref=e352] [cursor=pointer]:
+                - generic [ref=e353]:
+                  - generic [ref=e354]:
+                    - generic [ref=e355]: UK/IND-8
+                    - generic [ref=e356]: filter option
+                  - generic [ref=e357]:
+                    - text: "271"
+                    - generic [ref=e358]: products available for this filter option
+              - radio [ref=e362] [cursor=pointer]:
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - generic [ref=e365]: UK/IND-8.5
+                    - generic [ref=e366]: filter option
+                  - generic [ref=e367]:
+                    - text: "3"
+                    - generic [ref=e368]: products available for this filter option
+              - radio [ref=e372] [cursor=pointer]:
+                - generic [ref=e373]:
+                  - generic [ref=e374]:
+                    - generic [ref=e375]: UK/IND-9
+                    - generic [ref=e376]: filter option
+                  - generic [ref=e377]:
+                    - text: "270"
+                    - generic [ref=e378]: products available for this filter option
+              - radio [ref=e382] [cursor=pointer]:
+                - generic [ref=e383]:
+                  - generic [ref=e384]:
+                    - generic [ref=e385]: UK/IND-10
+                    - generic [ref=e386]: filter option
+                  - generic [ref=e387]:
+                    - text: "237"
+                    - generic [ref=e388]: products available for this filter option
+              - radio [ref=e392] [cursor=pointer]:
+                - generic [ref=e393]:
+                  - generic [ref=e394]:
+                    - generic [ref=e395]: UK/IND-11
+                    - generic [ref=e396]: filter option
+                  - generic [ref=e397]:
+                    - text: "211"
+                    - generic [ref=e398]: products available for this filter option
+              - radio [ref=e402] [cursor=pointer]:
+                - generic [ref=e403]:
+                  - generic [ref=e404]:
+                    - generic [ref=e405]: UK/IND-12
+                    - generic [ref=e406]: filter option
+                  - generic [ref=e407]:
+                    - text: "18"
+                    - generic [ref=e408]: products available for this filter option
+              - radio [ref=e412] [cursor=pointer]:
+                - generic [ref=e413]:
+                  - generic [ref=e414]:
+                    - generic [ref=e415]: UK/IND-13
+                    - generic [ref=e416]: filter option
+                  - generic [ref=e417]:
+                    - text: "15"
+                    - generic [ref=e418]: products available for this filter option
+              - radio [ref=e422] [cursor=pointer]:
+                - generic [ref=e423]:
+                  - generic [ref=e424]:
+                    - generic [ref=e425]: 10-11 Y
+                    - generic [ref=e426]: filter option
+                  - generic [ref=e427]:
+                    - text: "8"
+                    - generic [ref=e428]: products available for this filter option
+              - radio [ref=e432] [cursor=pointer]:
+                - generic [ref=e433]:
+                  - generic [ref=e434]:
+                    - generic [ref=e435]: 11-12 Y
+                    - generic [ref=e436]: filter option
+                  - generic [ref=e437]:
+                    - text: "8"
+                    - generic [ref=e438]: products available for this filter option
+              - radio [ref=e442] [cursor=pointer]:
+                - generic [ref=e443]:
+                  - generic [ref=e444]:
+                    - generic [ref=e445]: 12-13 Y
+                    - generic [ref=e446]: filter option
+                  - generic [ref=e447]:
+                    - text: "7"
+                    - generic [ref=e448]: products available for this filter option
+              - radio [ref=e452] [cursor=pointer]:
+                - generic [ref=e453]:
+                  - generic [ref=e454]:
+                    - generic [ref=e455]: 4-5Y
+                    - generic [ref=e456]: filter option
+                  - generic [ref=e457]:
+                    - text: "3"
+                    - generic [ref=e458]: products available for this filter option
+              - radio [ref=e462] [cursor=pointer]:
+                - generic [ref=e463]:
+                  - generic [ref=e464]:
+                    - generic [ref=e465]: 5-6Y
+                    - generic [ref=e466]: filter option
+                  - generic [ref=e467]:
+                    - text: "7"
+                    - generic [ref=e468]: products available for this filter option
+              - radio [ref=e472] [cursor=pointer]:
+                - generic [ref=e473]:
+                  - generic [ref=e474]:
+                    - generic [ref=e475]: 6-7Y
+                    - generic [ref=e476]: filter option
+                  - generic [ref=e477]:
+                    - text: "13"
+                    - generic [ref=e478]: products available for this filter option
+              - radio [ref=e482] [cursor=pointer]:
+                - generic [ref=e483]:
+                  - generic [ref=e484]:
+                    - generic [ref=e485]: 7-8Y
+                    - generic [ref=e486]: filter option
+                  - generic [ref=e487]:
+                    - text: "15"
+                    - generic [ref=e488]: products available for this filter option
+              - radio [ref=e492] [cursor=pointer]:
+                - generic [ref=e493]:
+                  - generic [ref=e494]:
+                    - generic [ref=e495]: 8-9Y
+                    - generic [ref=e496]: filter option
+                  - generic [ref=e497]:
+                    - text: "21"
+                    - generic [ref=e498]: products available for this filter option
+              - radio [ref=e502] [cursor=pointer]:
+                - generic [ref=e503]:
+                  - generic [ref=e504]:
+                    - generic [ref=e505]: 9-10Y
+                    - generic [ref=e506]: filter option
+                  - generic [ref=e507]:
+                    - text: "10"
+                    - generic [ref=e508]: products available for this filter option
+          - generic [ref=e513]:
+            - button "Price accordian" [expanded] [ref=e514]:
+              - generic [ref=e515]:
+                - generic [ref=e516]: Price
+                - generic [ref=e517] [cursor=pointer]
+              - generic [ref=e518]: accordian
+            - region "Price accordian" [ref=e2774]:
+              - generic [ref=e522]:
+                - button "Select All" [ref=e2776] [cursor=pointer]
+                - generic [ref=e525]:
+                  - radio "₹0-₹1,000 filter option 6 products available for this filter option" [ref=e2777] [cursor=pointer]:
+                    - generic [ref=e527]:
+                      - generic [ref=e528]:
+                        - generic [ref=e529]: ₹0-₹1,000
+                        - generic [ref=e530]: filter option
+                      - generic [ref=e531]:
+                        - text: "6"
+                        - generic [ref=e532]: products available for this filter option
+                  - radio "₹1,001-₹2,000 filter option 45 products available for this filter option" [ref=e2778] [cursor=pointer]:
+                    - generic [ref=e537]:
+                      - generic [ref=e538]:
+                        - generic [ref=e539]: ₹1,001-₹2,000
+                        - generic [ref=e540]: filter option
+                      - generic [ref=e541]:
+                        - text: "45"
+                        - generic [ref=e542]: products available for this filter option
+                  - radio "₹2,001-₹5,000 filter option 736 products available for this filter option" [ref=e2779] [cursor=pointer]:
+                    - generic [ref=e547]:
+                      - generic [ref=e548]:
+                        - generic [ref=e549]: ₹2,001-₹5,000
+                        - generic [ref=e550]: filter option
+                      - generic [ref=e551]:
+                        - text: "736"
+                        - generic [ref=e552]: products available for this filter option
+                  - radio "₹5,001-₹10,000 filter option 439 products available for this filter option" [ref=e2780] [cursor=pointer]:
+                    - generic [ref=e557]:
+                      - generic [ref=e558]:
+                        - generic [ref=e559]: ₹5,001-₹10,000
+                        - generic [ref=e560]: filter option
+                      - generic [ref=e561]:
+                        - text: "439"
+                        - generic [ref=e562]: products available for this filter option
+                  - radio "₹10,001-₹20,000 filter option 51 products available for this filter option" [ref=e2781] [cursor=pointer]:
+                    - generic [ref=e567]:
+                      - generic [ref=e568]:
+                        - generic [ref=e569]: ₹10,001-₹20,000
+                        - generic [ref=e570]: filter option
+                      - generic [ref=e571]:
+                        - text: "51"
+                        - generic [ref=e572]: products available for this filter option
+                - generic [ref=e576]:
+                  - generic [ref=e577]: Price Range
+                  - generic [ref=e579]:
+                    - textbox "Minimum price" [ref=e2782]:
+                      - /placeholder: Min Price
+                      - text: "5000"
+                    - generic [ref=e585]: "-"
+                    - textbox "Maximum price" [ref=e2783]:
+                      - /placeholder: Max Price
+                      - text: "4399"
+                    - generic:
+                      - generic:
+                        - img "Arrow Icon"
+                  - alert [ref=e3182]: Min price can’t be greater than max price.
+        - generic [ref=e592]:
+          - generic [ref=e594]:
+            - button "Discount accordian" [ref=e595]:
+              - generic [ref=e596]:
+                - generic [ref=e597]: Discount
+                - generic [ref=e598] [cursor=pointer]
+              - generic [ref=e599]: accordian
+            - generic [ref=e602]:
+              - radio [ref=e603] [cursor=pointer]:
+                - generic [ref=e604]:
+                  - generic [ref=e605]:
+                    - generic [ref=e606]: Upto 10%
+                    - generic [ref=e607]: filter option
+                  - generic [ref=e608]:
+                    - text: "569"
+                    - generic [ref=e609]: products available for this filter option
+              - radio [ref=e613] [cursor=pointer]:
+                - generic [ref=e614]:
+                  - generic [ref=e615]:
+                    - generic [ref=e616]: 10% - 30%
+                    - generic [ref=e617]: filter option
+                  - generic [ref=e618]:
+                    - text: "115"
+                    - generic [ref=e619]: products available for this filter option
+              - radio [ref=e623] [cursor=pointer]:
+                - generic [ref=e624]:
+                  - generic [ref=e625]:
+                    - generic [ref=e626]: 30% - 50%
+                    - generic [ref=e627]: filter option
+                  - generic [ref=e628]:
+                    - text: "425"
+                    - generic [ref=e629]: products available for this filter option
+              - radio [ref=e633] [cursor=pointer]:
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - generic [ref=e636]: 50% - 70%
+                    - generic [ref=e637]: filter option
+                  - generic [ref=e638]:
+                    - text: "146"
+                    - generic [ref=e639]: products available for this filter option
+          - generic [ref=e644]:
+            - button "Collections accordian" [ref=e645]:
+              - generic [ref=e646]:
+                - generic [ref=e647]: Collections
+                - generic [ref=e648] [cursor=pointer]
+              - generic [ref=e649]: accordian
+            - generic [ref=e652]:
+              - radio [ref=e653] [cursor=pointer]:
+                - generic [ref=e654]:
+                  - generic [ref=e655]:
+                    - generic [ref=e656]: Best Seller
+                    - generic [ref=e657]: filter option
+                  - generic [ref=e658]:
+                    - text: "1"
+                    - generic [ref=e659]: products available for this filter option
+              - radio [ref=e663] [cursor=pointer]:
+                - generic [ref=e664]:
+                  - generic [ref=e665]:
+                    - generic [ref=e666]: D'LUX
+                    - generic [ref=e667]: filter option
+                  - generic [ref=e668]:
+                    - text: "16"
+                    - generic [ref=e669]: products available for this filter option
+              - radio [ref=e673] [cursor=pointer]:
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - generic [ref=e676]: GO RUN
+                    - generic [ref=e677]: filter option
+                  - generic [ref=e678]:
+                    - text: "46"
+                    - generic [ref=e679]: products available for this filter option
+              - radio [ref=e683] [cursor=pointer]:
+                - generic [ref=e684]:
+                  - generic [ref=e685]:
+                    - generic [ref=e686]: GO WALK
+                    - generic [ref=e687]: filter option
+                  - generic [ref=e688]:
+                    - text: "69"
+                    - generic [ref=e689]: products available for this filter option
+              - radio [ref=e693] [cursor=pointer]:
+                - generic [ref=e694]:
+                  - generic [ref=e695]:
+                    - generic [ref=e696]: MAX CUSHIONING
+                    - generic [ref=e697]: filter option
+                  - generic [ref=e698]:
+                    - text: "5"
+                    - generic [ref=e699]: products available for this filter option
+              - radio [ref=e703] [cursor=pointer]:
+                - generic [ref=e704]:
+                  - generic [ref=e705]:
+                    - generic [ref=e706]: Price Drop
+                    - generic [ref=e707]: filter option
+                  - generic [ref=e708]:
+                    - text: "1"
+                    - generic [ref=e709]: products available for this filter option
+              - radio [ref=e713] [cursor=pointer]:
+                - generic [ref=e714]:
+                  - generic [ref=e715]:
+                    - generic [ref=e716]: ULTRA FLEX
+                    - generic [ref=e717]: filter option
+                  - generic [ref=e718]:
+                    - text: "18"
+                    - generic [ref=e719]: products available for this filter option
+              - radio [ref=e723] [cursor=pointer]:
+                - generic [ref=e724]:
+                  - generic [ref=e725]:
+                    - generic [ref=e726]: UNO
+                    - generic [ref=e727]: filter option
+                  - generic [ref=e728]:
+                    - text: "24"
+                    - generic [ref=e729]: products available for this filter option
+              - radio [ref=e733] [cursor=pointer]:
+                - generic [ref=e734]:
+                  - generic [ref=e735]:
+                    - generic [ref=e736]: VAPOR
+                    - generic [ref=e737]: filter option
+                  - generic [ref=e738]:
+                    - text: "9"
+                    - generic [ref=e739]: products available for this filter option
+          - generic [ref=e744]:
+            - button "Fastening accordian" [ref=e745]:
+              - generic [ref=e746]:
+                - generic [ref=e747]: Fastening
+                - generic [ref=e748] [cursor=pointer]
+              - generic [ref=e749]: accordian
+            - generic [ref=e752]:
+              - radio [ref=e753] [cursor=pointer]:
+                - generic [ref=e754]:
+                  - generic [ref=e755]:
+                    - generic [ref=e756]: Lace
+                    - generic [ref=e757]: filter option
+                  - generic [ref=e758]:
+                    - text: "809"
+                    - generic [ref=e759]: products available for this filter option
+              - radio [ref=e763] [cursor=pointer]:
+                - generic [ref=e764]:
+                  - generic [ref=e765]:
+                    - generic [ref=e766]: Others
+                    - generic [ref=e767]: filter option
+                  - generic [ref=e768]:
+                    - text: "100"
+                    - generic [ref=e769]: products available for this filter option
+              - radio [ref=e773] [cursor=pointer]:
+                - generic [ref=e774]:
+                  - generic [ref=e775]:
+                    - generic [ref=e776]: Slip on
+                    - generic [ref=e777]: filter option
+                  - generic [ref=e778]:
+                    - text: "13"
+                    - generic [ref=e779]: products available for this filter option
+              - radio [ref=e783] [cursor=pointer]:
+                - generic [ref=e784]:
+                  - generic [ref=e785]:
+                    - generic [ref=e786]: Velcro
+                    - generic [ref=e787]: filter option
+                  - generic [ref=e788]:
+                    - text: "46"
+                    - generic [ref=e789]: products available for this filter option
+          - generic [ref=e794]:
+            - button "Shoe/Boot Types accordian" [ref=e795]:
+              - generic [ref=e796]:
+                - generic [ref=e797]: Shoe/Boot Types
+                - generic [ref=e798] [cursor=pointer]
+              - generic [ref=e799]: accordian
+            - generic [ref=e802]:
+              - radio [ref=e803] [cursor=pointer]:
+                - generic [ref=e804]:
+                  - generic [ref=e805]:
+                    - generic [ref=e806]: "-"
+                    - generic [ref=e807]: filter option
+                  - generic [ref=e808]:
+                    - text: "7"
+                    - generic [ref=e809]: products available for this filter option
+              - radio [ref=e813] [cursor=pointer]:
+                - generic [ref=e814]:
+                  - generic [ref=e815]:
+                    - generic [ref=e816]: Booties
+                    - generic [ref=e817]: filter option
+                  - generic [ref=e818]:
+                    - text: "1"
+                    - generic [ref=e819]: products available for this filter option
+              - radio [ref=e823] [cursor=pointer]:
+                - generic [ref=e824]:
+                  - generic [ref=e825]:
+                    - generic [ref=e826]: Derby
+                    - generic [ref=e827]: filter option
+                  - generic [ref=e828]:
+                    - text: "13"
+                    - generic [ref=e829]: products available for this filter option
+              - radio [ref=e833] [cursor=pointer]:
+                - generic [ref=e834]:
+                  - generic [ref=e835]:
+                    - generic [ref=e836]: Loafer
+                    - generic [ref=e837]: filter option
+                  - generic [ref=e838]:
+                    - text: "6"
+                    - generic [ref=e839]: products available for this filter option
+              - radio [ref=e843] [cursor=pointer]:
+                - generic [ref=e844]:
+                  - generic [ref=e845]:
+                    - generic [ref=e846]: Mary Jane
+                    - generic [ref=e847]: filter option
+                  - generic [ref=e848]:
+                    - text: "2"
+                    - generic [ref=e849]: products available for this filter option
+              - radio [ref=e853] [cursor=pointer]:
+                - generic [ref=e854]:
+                  - generic [ref=e855]:
+                    - generic [ref=e856]: Slip-On
+                    - generic [ref=e857]: filter option
+                  - generic [ref=e858]:
+                    - text: "34"
+                    - generic [ref=e859]: products available for this filter option
+              - radio [ref=e863] [cursor=pointer]:
+                - generic [ref=e864]:
+                  - generic [ref=e865]:
+                    - generic [ref=e866]: Sneaker
+                    - generic [ref=e867]: filter option
+                  - generic [ref=e868]:
+                    - text: "358"
+                    - generic [ref=e869]: products available for this filter option
+          - generic [ref=e874]:
+            - button "Heel Type accordian" [ref=e875]:
+              - generic [ref=e876]:
+                - generic [ref=e877]: Heel Type
+                - generic [ref=e878] [cursor=pointer]
+              - generic [ref=e879]: accordian
+            - generic [ref=e882]:
+              - radio [ref=e883] [cursor=pointer]:
+                - generic [ref=e884]:
+                  - generic [ref=e885]:
+                    - generic [ref=e886]: Flat
+                    - generic [ref=e887]: filter option
+                  - generic [ref=e888]:
+                    - text: "299"
+                    - generic [ref=e889]: products available for this filter option
+              - radio [ref=e893] [cursor=pointer]:
+                - generic [ref=e894]:
+                  - generic [ref=e895]:
+                    - generic [ref=e896]: Platform
+                    - generic [ref=e897]: filter option
+                  - generic [ref=e898]:
+                    - text: "1"
+                    - generic [ref=e899]: products available for this filter option
+              - radio [ref=e903] [cursor=pointer]:
+                - generic [ref=e904]:
+                  - generic [ref=e905]:
+                    - generic [ref=e906]: Wedge
+                    - generic [ref=e907]: filter option
+                  - generic [ref=e908]:
+                    - text: "23"
+                    - generic [ref=e909]: products available for this filter option
+          - generic [ref=e914]:
+            - button "Size Type accordian" [ref=e915]:
+              - generic [ref=e916]:
+                - generic [ref=e917]: Size Type
+                - generic [ref=e918] [cursor=pointer]
+              - generic [ref=e919]: accordian
+            - generic [ref=e922]:
+              - radio [ref=e923] [cursor=pointer]:
+                - generic [ref=e924]:
+                  - generic [ref=e925]:
+                    - generic [ref=e926]: UK/IND
+                    - generic [ref=e927]: filter option
+                  - generic [ref=e928]:
+                    - text: "1235"
+                    - generic [ref=e929]: products available for this filter option
+              - radio [ref=e933] [cursor=pointer]:
+                - generic [ref=e934]:
+                  - generic [ref=e935]:
+                    - generic [ref=e936]: US
+                    - generic [ref=e937]: filter option
+                  - generic [ref=e938]:
+                    - text: "22"
+                    - generic [ref=e939]: products available for this filter option
+          - generic [ref=e944]:
+            - button "Sandal Type accordian" [ref=e945]:
+              - generic [ref=e946]:
+                - generic [ref=e947]: Sandal Type
+                - generic [ref=e948] [cursor=pointer]
+              - generic [ref=e949]: accordian
+            - generic [ref=e952]:
+              - radio [ref=e953] [cursor=pointer]:
+                - generic [ref=e954]:
+                  - generic [ref=e955]:
+                    - generic [ref=e956]: Ankle Strap
+                    - generic [ref=e957]: filter option
+                  - generic [ref=e958]:
+                    - text: "2"
+                    - generic [ref=e959]: products available for this filter option
+              - radio [ref=e963] [cursor=pointer]:
+                - generic [ref=e964]:
+                  - generic [ref=e965]:
+                    - generic [ref=e966]: Back Strap
+                    - generic [ref=e967]: filter option
+                  - generic [ref=e968]:
+                    - text: "16"
+                    - generic [ref=e969]: products available for this filter option
+              - radio [ref=e973] [cursor=pointer]:
+                - generic [ref=e974]:
+                  - generic [ref=e975]:
+                    - generic [ref=e976]: Cross Strap
+                    - generic [ref=e977]: filter option
+                  - generic [ref=e978]:
+                    - text: "4"
+                    - generic [ref=e979]: products available for this filter option
+              - radio [ref=e983] [cursor=pointer]:
+                - generic [ref=e984]:
+                  - generic [ref=e985]:
+                    - generic [ref=e986]: Floater
+                    - generic [ref=e987]: filter option
+                  - generic [ref=e988]:
+                    - text: "12"
+                    - generic [ref=e989]: products available for this filter option
+              - radio [ref=e993] [cursor=pointer]:
+                - generic [ref=e994]:
+                  - generic [ref=e995]:
+                    - generic [ref=e996]: Slide
+                    - generic [ref=e997]: filter option
+                  - generic [ref=e998]:
+                    - text: "23"
+                    - generic [ref=e999]: products available for this filter option
+              - radio [ref=e1003] [cursor=pointer]:
+                - generic [ref=e1004]:
+                  - generic [ref=e1005]:
+                    - generic [ref=e1006]: Sling Back
+                    - generic [ref=e1007]: filter option
+                  - generic [ref=e1008]:
+                    - text: "15"
+                    - generic [ref=e1009]: products available for this filter option
+              - radio [ref=e1013] [cursor=pointer]:
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]:
+                    - generic [ref=e1016]: Thong
+                    - generic [ref=e1017]: filter option
+                  - generic [ref=e1018]:
+                    - text: "21"
+                    - generic [ref=e1019]: products available for this filter option
+          - generic [ref=e1024]:
+            - button "Sole Material accordian" [ref=e1025]:
+              - generic [ref=e1026]:
+                - generic [ref=e1027]: Sole Material
+                - generic [ref=e1028] [cursor=pointer]
+              - generic [ref=e1029]: accordian
+            - generic [ref=e1032]:
+              - radio [ref=e1033] [cursor=pointer]:
+                - generic [ref=e1034]:
+                  - generic [ref=e1035]:
+                    - generic [ref=e1036]: EVA
+                    - generic [ref=e1037]: filter option
+                  - generic [ref=e1038]:
+                    - text: "509"
+                    - generic [ref=e1039]: products available for this filter option
+              - radio [ref=e1043] [cursor=pointer]:
+                - generic [ref=e1044]:
+                  - generic [ref=e1045]:
+                    - generic [ref=e1046]: Leather
+                    - generic [ref=e1047]: filter option
+                  - generic [ref=e1048]:
+                    - text: "2"
+                    - generic [ref=e1049]: products available for this filter option
+              - radio [ref=e1053] [cursor=pointer]:
+                - generic [ref=e1054]:
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]: Manmade
+                    - generic [ref=e1057]: filter option
+                  - generic [ref=e1058]:
+                    - text: "14"
+                    - generic [ref=e1059]: products available for this filter option
+              - radio [ref=e1063] [cursor=pointer]:
+                - generic [ref=e1064]:
+                  - generic [ref=e1065]:
+                    - generic [ref=e1066]: Mesh
+                    - generic [ref=e1067]: filter option
+                  - generic [ref=e1068]:
+                    - text: "1"
+                    - generic [ref=e1069]: products available for this filter option
+              - radio [ref=e1073] [cursor=pointer]:
+                - generic [ref=e1074]:
+                  - generic [ref=e1075]:
+                    - generic [ref=e1076]: Others
+                    - generic [ref=e1077]: filter option
+                  - generic [ref=e1078]:
+                    - text: "80"
+                    - generic [ref=e1079]: products available for this filter option
+              - radio [ref=e1083] [cursor=pointer]:
+                - generic [ref=e1084]:
+                  - generic [ref=e1085]:
+                    - generic [ref=e1086]: PU
+                    - generic [ref=e1087]: filter option
+                  - generic [ref=e1088]:
+                    - text: "35"
+                    - generic [ref=e1089]: products available for this filter option
+              - radio [ref=e1093] [cursor=pointer]:
+                - generic [ref=e1094]:
+                  - generic [ref=e1095]:
+                    - generic [ref=e1096]: Rubber
+                    - generic [ref=e1097]: filter option
+                  - generic [ref=e1098]:
+                    - text: "563"
+                    - generic [ref=e1099]: products available for this filter option
+              - radio [ref=e1103] [cursor=pointer]:
+                - generic [ref=e1104]:
+                  - generic [ref=e1105]:
+                    - generic [ref=e1106]: Synthetic
+                    - generic [ref=e1107]: filter option
+                  - generic [ref=e1108]:
+                    - text: "14"
+                    - generic [ref=e1109]: products available for this filter option
+              - radio [ref=e1113] [cursor=pointer]:
+                - generic [ref=e1114]:
+                  - generic [ref=e1115]:
+                    - generic [ref=e1116]: TPR
+                    - generic [ref=e1117]: filter option
+                  - generic [ref=e1118]:
+                    - text: "2"
+                    - generic [ref=e1119]: products available for this filter option
+              - radio [ref=e1123] [cursor=pointer]:
+                - generic [ref=e1124]:
+                  - generic [ref=e1125]:
+                    - generic [ref=e1126]: TPU
+                    - generic [ref=e1127]: filter option
+                  - generic [ref=e1128]:
+                    - text: "26"
+                    - generic [ref=e1129]: products available for this filter option
+              - radio [ref=e1133] [cursor=pointer]:
+                - generic [ref=e1134]:
+                  - generic [ref=e1135]:
+                    - generic [ref=e1136]: Textile
+                    - generic [ref=e1137]: filter option
+                  - generic [ref=e1138]:
+                    - text: "10"
+                    - generic [ref=e1139]: products available for this filter option
+          - generic [ref=e1144]:
+            - button "Clog/Flip Flop Type accordian" [ref=e1145]:
+              - generic [ref=e1146]:
+                - generic [ref=e1147]: Clog/Flip Flop Type
+                - generic [ref=e1148] [cursor=pointer]
+              - generic [ref=e1149]: accordian
+            - generic [ref=e1152]:
+              - radio [ref=e1153] [cursor=pointer]:
+                - generic [ref=e1154]:
+                  - generic [ref=e1155]:
+                    - generic [ref=e1156]: Slide
+                    - generic [ref=e1157]: filter option
+                  - generic [ref=e1158]:
+                    - text: "2"
+                    - generic [ref=e1159]: products available for this filter option
+              - radio [ref=e1163] [cursor=pointer]:
+                - generic [ref=e1164]:
+                  - generic [ref=e1165]:
+                    - generic [ref=e1166]: Thongs
+                    - generic [ref=e1167]: filter option
+                  - generic [ref=e1168]:
+                    - text: "45"
+                    - generic [ref=e1169]: products available for this filter option
+          - generic [ref=e1174]:
+            - button "Tip Shape accordian" [ref=e1175]:
+              - generic [ref=e1176]:
+                - generic [ref=e1177]: Tip Shape
+                - generic [ref=e1178] [cursor=pointer]
+              - generic [ref=e1179]: accordian
+            - generic [ref=e1182]:
+              - radio [ref=e1183] [cursor=pointer]:
+                - generic [ref=e1184]:
+                  - generic [ref=e1185]:
+                    - generic [ref=e1186]: Round
+                    - generic [ref=e1187]: filter option
+                  - generic [ref=e1188]:
+                    - text: "1209"
+                    - generic [ref=e1189]: products available for this filter option
+              - radio [ref=e1193] [cursor=pointer]:
+                - generic [ref=e1194]:
+                  - generic [ref=e1195]:
+                    - generic [ref=e1196]: Round Toe
+                    - generic [ref=e1197]: filter option
+                  - generic [ref=e1198]:
+                    - text: "46"
+                    - generic [ref=e1199]: products available for this filter option
+          - generic [ref=e1204]:
+            - button "Heel Height accordian" [ref=e1205]:
+              - generic [ref=e1206]:
+                - generic [ref=e1207]: Heel Height
+                - generic [ref=e1208] [cursor=pointer]
+              - generic [ref=e1209]: accordian
+            - generic [ref=e1212]:
+              - radio [ref=e1213] [cursor=pointer]:
+                - generic [ref=e1214]:
+                  - generic [ref=e1215]:
+                    - generic [ref=e1216]: "0.5"
+                    - generic [ref=e1217]: filter option
+                  - generic [ref=e1218]:
+                    - text: "5"
+                    - generic [ref=e1219]: products available for this filter option
+              - radio [ref=e1223] [cursor=pointer]:
+                - generic [ref=e1224]:
+                  - generic [ref=e1225]:
+                    - generic [ref=e1226]: "1"
+                    - generic [ref=e1227]: filter option
+                  - generic [ref=e1228]:
+                    - text: "2"
+                    - generic [ref=e1229]: products available for this filter option
+              - radio [ref=e1233] [cursor=pointer]:
+                - generic [ref=e1234]:
+                  - generic [ref=e1235]:
+                    - generic [ref=e1236]: "1.0"
+                    - generic [ref=e1237]: filter option
+                  - generic [ref=e1238]:
+                    - text: "14"
+                    - generic [ref=e1239]: products available for this filter option
+              - radio [ref=e1243] [cursor=pointer]:
+                - generic [ref=e1244]:
+                  - generic [ref=e1245]:
+                    - generic [ref=e1246]: "1.5"
+                    - generic [ref=e1247]: filter option
+                  - generic [ref=e1248]:
+                    - text: "23"
+                    - generic [ref=e1249]: products available for this filter option
+              - radio [ref=e1253] [cursor=pointer]:
+                - generic [ref=e1254]:
+                  - generic [ref=e1255]:
+                    - generic [ref=e1256]: "2.0"
+                    - generic [ref=e1257]: filter option
+                  - generic [ref=e1258]:
+                    - text: "5"
+                    - generic [ref=e1259]: products available for this filter option
+              - radio [ref=e1263] [cursor=pointer]:
+                - generic [ref=e1264]:
+                  - generic [ref=e1265]:
+                    - generic [ref=e1266]: "2.5"
+                    - generic [ref=e1267]: filter option
+                  - generic [ref=e1268]:
+                    - text: "1"
+                    - generic [ref=e1269]: products available for this filter option
+          - generic [ref=e1274]:
+            - button "All Discount accordian" [ref=e1275]:
+              - generic [ref=e1276]:
+                - generic [ref=e1277]: All Discount
+                - generic [ref=e1278] [cursor=pointer]
+              - generic [ref=e1279]: accordian
+            - generic [ref=e1282]:
+              - radio [ref=e1283] [cursor=pointer]:
+                - generic [ref=e1284]:
+                  - generic [ref=e1285]:
+                    - generic [ref=e1286]: Discounted Items
+                    - generic [ref=e1287]: filter option
+                  - generic [ref=e1288]:
+                    - text: "981"
+                    - generic [ref=e1289]: products available for this filter option
+              - radio [ref=e1293] [cursor=pointer]:
+                - generic [ref=e1294]:
+                  - generic [ref=e1295]:
+                    - generic [ref=e1296]: Non - Discounted Items
+                    - generic [ref=e1297]: filter option
+                  - generic [ref=e1298]:
+                    - text: "275"
+                    - generic [ref=e1299]: products available for this filter option
+      - generic [ref=e1303]:
+        - generic [ref=e1308]:
+          - generic [ref=e1309]:
+            - generic [ref=e1312]:
+              - generic:
+                - generic [ref=e2784] [cursor=pointer]
+                - button [ref=e1314] [cursor=pointer]
+                - generic [ref=e2787] [cursor=pointer]
+              - link "Skechers" [ref=e1317] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-dynamight-2-black-slipon-shoes/p-mp000000023836036
+                - generic [ref=e1318]:
+                  - img "No Image" [ref=e2796]
+                  - generic [ref=e1326]:
+                    - generic [ref=e1327]:
+                      - heading "Skechers" [level=3] [ref=e1330]
+                      - generic [ref=e1331]:
+                        - heading "Skechers Women's DYNAMIGHT 2 Black Slip-On Shoes" [level=2] [ref=e1332]
+                        - heading "₹4999" [level=3] [ref=e1334]
+                    - generic [ref=e1336]:
+                      - generic [ref=e1337]:
+                        - text: "4.4"
+                        - img "star icon" [ref=e1338]
+                      - generic [ref=e1339]: (56)
+                - link "Skechers":
+                  - /url: /skechers-womens-dynamight-2-black-slipon-shoes/p-mp000000023836036
+            - generic [ref=e1343]:
+              - generic:
+                - generic [ref=e2797] [cursor=pointer]
+                - button [ref=e1345] [cursor=pointer]
+                - generic [ref=e2800] [cursor=pointer]
+              - link "Skechers" [ref=e1348] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-terrenex-grey-running-shoes/p-mp000000025337163
+                - generic [ref=e1349]:
+                  - img "No Image" [ref=e2809]
+                  - generic [ref=e1357]:
+                    - generic [ref=e1358]:
+                      - heading "Skechers" [level=3] [ref=e1361]
+                      - generic [ref=e1362]:
+                        - heading "Skechers Men's TERRENEX Grey Running Shoes" [level=2] [ref=e1363]
+                        - heading "₹2599" [level=3] [ref=e1365]
+                        - generic [ref=e1366]: ₹3999
+                        - generic [ref=e1368]: 35% off
+                    - generic [ref=e1370]:
+                      - generic [ref=e1371]:
+                        - text: "4.2"
+                        - img "star icon" [ref=e1372]
+                      - generic [ref=e1373]: (29)
+                - link "Skechers":
+                  - /url: /skechers-mens-terrenex-grey-running-shoes/p-mp000000025337163
+            - generic [ref=e1377]:
+              - generic:
+                - generic [ref=e2810] [cursor=pointer]
+                - button [ref=e1379] [cursor=pointer]
+                - generic [ref=e2813] [cursor=pointer]
+              - link "Skechers" [ref=e1382] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-dynamight-2-navy-slipon-shoes/p-mp000000023836043
+                - generic [ref=e1383]:
+                  - img "No Image" [ref=e2822]
+                  - generic [ref=e1391]:
+                    - generic [ref=e1392]:
+                      - heading "Skechers" [level=3] [ref=e1395]
+                      - generic [ref=e1396]:
+                        - heading "Skechers Women's DYNAMIGHT 2 Navy Slip-On Shoes" [level=2] [ref=e1397]
+                        - heading "₹4999" [level=3] [ref=e1399]
+                    - generic [ref=e1401]:
+                      - generic [ref=e1402]:
+                        - text: "4.4"
+                        - img "star icon" [ref=e1403]
+                      - generic [ref=e1404]: (58)
+                - link "Skechers":
+                  - /url: /skechers-womens-dynamight-2-navy-slipon-shoes/p-mp000000023836043
+            - generic [ref=e1408]:
+              - generic:
+                - button [ref=e1410] [cursor=pointer]
+                - generic [ref=e2823] [cursor=pointer]
+              - link "Skechers" [ref=e1413] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-court-break-double-vented-casual-slipins-shoe/p-mp000000023507480
+                - generic [ref=e1414]:
+                  - img "No Image" [ref=e2832]
+                  - generic [ref=e1422]:
+                    - generic [ref=e1423]:
+                      - heading "Skechers" [level=3] [ref=e1426]
+                      - generic [ref=e1427]:
+                        - heading "Skechers Men COURT BREAK - DOUBLE VENTED Casual Slip-Ins Shoe" [level=2] [ref=e1428]
+                        - heading "₹4399" [level=3] [ref=e1430]
+                        - generic [ref=e1431]: ₹7999
+                        - generic [ref=e1433]: 45% off
+                    - generic [ref=e1434]:
+                      - generic [ref=e1435]:
+                        - generic [ref=e1436]:
+                          - text: "4.4"
+                          - img "star icon" [ref=e1437]
+                        - generic [ref=e1438]: (8)
+                      - generic [ref=e1440]: Price dropped by ₹400
+                - link "Skechers":
+                  - /url: /skechers-men-court-break-double-vented-casual-slipins-shoe/p-mp000000023507480
+          - generic [ref=e1442]:
+            - generic [ref=e1445]:
+              - generic:
+                - generic [ref=e2833] [cursor=pointer]
+                - button [ref=e1447] [cursor=pointer]
+                - generic [ref=e2836] [cursor=pointer]
+              - link "Skechers" [ref=e1450] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-go-run-400-sole-burgundy-running-shoes/p-mp000000012690374
+                - generic [ref=e1451]:
+                  - generic [ref=e1452]:
+                    - img "No Image" [ref=e2845]
+                    - generic [ref=e1457]: GO RUN
+                  - generic [ref=e1459]:
+                    - generic [ref=e1460]:
+                      - heading "Skechers" [level=3] [ref=e1463]
+                      - generic [ref=e1464]:
+                        - heading "Skechers Women's GO RUN 400 - SOLE Burgundy Running Shoes" [level=2] [ref=e1465]
+                        - heading "₹3499" [level=3] [ref=e1467]
+                        - generic [ref=e1468]: ₹4999
+                        - generic [ref=e1470]: 30% off
+                    - generic [ref=e1472]:
+                      - generic [ref=e1473]:
+                        - text: "4.5"
+                        - img "star icon" [ref=e1474]
+                      - generic [ref=e1475]: (42)
+                - link "Skechers":
+                  - /url: /skechers-womens-go-run-400-sole-burgundy-running-shoes/p-mp000000012690374
+            - generic [ref=e1479]:
+              - generic:
+                - button [ref=e1481] [cursor=pointer]
+                - generic [ref=e2846] [cursor=pointer]
+              - link "Skechers" [ref=e1484] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-uno-stand-on-air-red-casual-sneakers/p-mp000000023507745
+                - generic [ref=e1485]:
+                  - generic [ref=e1486]:
+                    - img "No Image" [ref=e2855]
+                    - generic [ref=e1491]: UNO
+                  - generic [ref=e1493]:
+                    - generic [ref=e1494]:
+                      - heading "Skechers" [level=3] [ref=e1497]
+                      - generic [ref=e1498]:
+                        - heading "Skechers Men's UNO - STAND ON AIR Red Casual Sneakers" [level=2] [ref=e1499]
+                        - heading "₹6999" [level=3] [ref=e1501]
+                    - generic [ref=e1503]:
+                      - generic [ref=e1504]:
+                        - text: "4.3"
+                        - img "star icon" [ref=e1505]
+                      - generic [ref=e1506]: (116)
+                - link "Skechers":
+                  - /url: /skechers-mens-uno-stand-on-air-red-casual-sneakers/p-mp000000023507745
+            - generic [ref=e1510]:
+              - generic:
+                - button [ref=e1512] [cursor=pointer]
+                - generic [ref=e2856] [cursor=pointer]
+              - link "Skechers" [ref=e1515] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-aero-pulse-blue-running-shoes/p-mp000000031957957
+                - generic [ref=e1516]:
+                  - generic [ref=e1517]:
+                    - img "No Image" [ref=e2865]
+                    - generic [ref=e1522]: New
+                  - generic [ref=e1525]:
+                    - heading "Skechers" [level=3] [ref=e1528]
+                    - generic [ref=e1529]:
+                      - heading "Skechers Men's Aero Pulse Blue Running Shoes" [level=2] [ref=e1530]
+                      - heading "₹10999" [level=3] [ref=e1532]
+                - link "Skechers":
+                  - /url: /skechers-mens-aero-pulse-blue-running-shoes/p-mp000000031957957
+            - generic [ref=e1535]:
+              - generic:
+                - generic [ref=e2866] [cursor=pointer]
+                - button [ref=e1537] [cursor=pointer]
+                - generic [ref=e2869] [cursor=pointer]
+              - link "Skechers" [ref=e1540] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-400-navy-running-shoes/p-mp000000025337109
+                - generic [ref=e1541]:
+                  - generic [ref=e1542]:
+                    - img "No Image" [ref=e2878]
+                    - generic [ref=e1547]: GO RUN
+                  - generic [ref=e1549]:
+                    - generic [ref=e1550]:
+                      - heading "Skechers" [level=3] [ref=e1553]
+                      - generic [ref=e1554]:
+                        - heading "Skechers Men's GO RUN 400 Navy Running Shoes" [level=2] [ref=e1555]
+                        - heading "₹3799" [level=3] [ref=e1557]
+                        - generic [ref=e1558]: ₹3999
+                        - generic [ref=e1560]: 5% off
+                    - generic [ref=e1562]:
+                      - generic [ref=e1563]:
+                        - text: "4.3"
+                        - img "star icon" [ref=e1564]
+                      - generic [ref=e1565]: (3)
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-400-navy-running-shoes/p-mp000000025337109
+          - generic [ref=e1567]:
+            - generic [ref=e1570]:
+              - generic:
+                - generic [ref=e2879] [cursor=pointer]
+                - button [ref=e1572] [cursor=pointer]
+                - generic [ref=e2882] [cursor=pointer]
+              - link "Skechers" [ref=e1575] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-dynamight-navy-walking-shoes/p-mp000000025337226
+                - generic [ref=e1583]:
+                  - generic [ref=e1584]:
+                    - heading "Skechers" [level=3] [ref=e1587]
+                    - generic [ref=e1588]:
+                      - heading "Skechers Men's DYNAMIGHT Navy Walking Shoes" [level=2] [ref=e1589]
+                      - heading "₹3599" [level=3] [ref=e1591]
+                  - generic [ref=e1593]:
+                    - generic [ref=e1594]:
+                      - text: "5"
+                      - img "star icon" [ref=e1595]
+                    - generic [ref=e1596]: (2)
+                - link "Skechers":
+                  - /url: /skechers-mens-dynamight-navy-walking-shoes/p-mp000000025337226
+            - generic [ref=e1600]:
+              - generic:
+                - generic [ref=e2891] [cursor=pointer]
+                - button [ref=e1602] [cursor=pointer]
+                - generic [ref=e2894] [cursor=pointer]
+              - link "Skechers" [ref=e1605] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-skechair-extreme-20classic-rose-casual-lace-up-shoe/p-mp000000016991975
+                - generic [ref=e1613]:
+                  - generic [ref=e1614]:
+                    - heading "Skechers" [level=3] [ref=e1617]
+                    - generic [ref=e1618]:
+                      - heading "Skechers Women's SKECH-AIR EXTREME 2.0-CLASSIC Rose Casual Lace Up Shoe" [level=2] [ref=e1619]
+                      - heading "₹4399" [level=3] [ref=e1621]
+                      - generic [ref=e1622]: ₹7999
+                      - generic [ref=e1624]: 45% off
+                  - generic [ref=e1625]:
+                    - generic [ref=e1626]:
+                      - generic [ref=e1627]:
+                        - text: "4.3"
+                        - img "star icon" [ref=e1628]
+                      - generic [ref=e1629]: (8)
+                    - generic [ref=e1631]: Price dropped by ₹400
+                - link "Skechers":
+                  - /url: /skechers-womens-skechair-extreme-20classic-rose-casual-lace-up-shoe/p-mp000000016991975
+            - generic [ref=e1635]:
+              - generic:
+                - button [ref=e1637] [cursor=pointer]
+                - generic [ref=e2903] [cursor=pointer]
+              - link "Skechers" [ref=e1640] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-ultra-flex-2-coral-sneakers/p-mp000000023835970
+                - generic [ref=e1641]:
+                  - generic [ref=e1642]: ULTRA FLEX
+                  - generic [ref=e1649]:
+                    - generic [ref=e1650]:
+                      - heading "Skechers" [level=3] [ref=e1653]
+                      - generic [ref=e1654]:
+                        - heading "Skechers Women's ULTRA FLEX 2 Coral Sneakers" [level=2] [ref=e1655]
+                        - heading "₹3499" [level=3] [ref=e1657]
+                        - generic [ref=e1658]: ₹4999
+                        - generic [ref=e1660]: 30% off
+                    - generic [ref=e1662]:
+                      - generic [ref=e1663]:
+                        - text: "5"
+                        - img "star icon" [ref=e1664]
+                      - generic [ref=e1665]: (14)
+                - link "Skechers":
+                  - /url: /skechers-womens-ultra-flex-2-coral-sneakers/p-mp000000023835970
+            - generic [ref=e1669]:
+              - generic:
+                - button [ref=e1671] [cursor=pointer]
+                - generic [ref=e2912] [cursor=pointer]
+              - link "Skechers" [ref=e1674] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-navy-running-shoes/p-mp000000031407142
+                - generic [ref=e1682]:
+                  - generic [ref=e1683]:
+                    - heading "Skechers" [level=3] [ref=e1686]
+                    - generic [ref=e1687]:
+                      - heading "Skechers Men's Go Run Consistent Navy Running Shoes" [level=2] [ref=e1688]
+                      - heading "₹4874" [level=3] [ref=e1690]
+                      - generic [ref=e1691]: ₹6499
+                      - generic [ref=e1693]: 25% off
+                  - generic [ref=e1694]: Price dropped by ₹650
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-consistent-navy-running-shoes/p-mp000000031407142
+          - generic [ref=e1697]:
+            - generic [ref=e1700]:
+              - generic:
+                - button [ref=e1702] [cursor=pointer]
+                - generic [ref=e2921] [cursor=pointer]
+              - link "Skechers" [ref=e1705] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-seager-casually-lilac-slipon-shoes/p-mp000000023836055
+                - generic [ref=e1713]:
+                  - generic [ref=e1714]:
+                    - heading "Skechers" [level=3] [ref=e1717]
+                    - generic [ref=e1718]:
+                      - heading "Skechers Women's SEAGER - CASUALLY Lilac Slip-On Shoes" [level=2] [ref=e1719]
+                      - heading "₹3024" [level=3] [ref=e1721]
+                      - generic [ref=e1722]: ₹5499
+                      - generic [ref=e1724]: 45% off
+                  - generic [ref=e1726]:
+                    - generic [ref=e1727]:
+                      - text: "4.9"
+                      - img "star icon" [ref=e1728]
+                    - generic [ref=e1729]: (12)
+                - link "Skechers":
+                  - /url: /skechers-womens-seager-casually-lilac-slipon-shoes/p-mp000000023836055
+            - generic [ref=e1733]:
+              - generic:
+                - button [ref=e1735] [cursor=pointer]
+                - generic [ref=e2930] [cursor=pointer]
+              - link "Skechers" [ref=e1738] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-seager-casually-navy-slipon-shoes/p-mp000000023836065
+                - generic [ref=e1746]:
+                  - generic [ref=e1747]:
+                    - heading "Skechers" [level=3] [ref=e1750]
+                    - generic [ref=e1751]:
+                      - heading "Skechers Women's SEAGER - CASUALLY Navy Slip-On Shoes" [level=2] [ref=e1752]
+                      - heading "₹3024" [level=3] [ref=e1754]
+                      - generic [ref=e1755]: ₹5499
+                      - generic [ref=e1757]: 45% off
+                  - generic [ref=e1759]:
+                    - generic [ref=e1760]:
+                      - text: "4.9"
+                      - img "star icon" [ref=e1761]
+                    - generic [ref=e1762]: (12)
+                - link "Skechers":
+                  - /url: /skechers-womens-seager-casually-navy-slipon-shoes/p-mp000000023836065
+            - generic [ref=e1766]:
+              - generic:
+                - button [ref=e1768] [cursor=pointer]
+                - generic [ref=e2939] [cursor=pointer]
+              - link "Skechers" [ref=e1771] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-aero-pulse-natural-running-shoes/p-mp000000031957968
+                - generic [ref=e1779]:
+                  - generic [ref=e1780]:
+                    - heading "Skechers" [level=3] [ref=e1783]
+                    - generic [ref=e1784]:
+                      - heading "Skechers Men's Aero Pulse Natural Running Shoes" [level=2] [ref=e1785]
+                      - heading "₹10999" [level=3] [ref=e1787]
+                  - generic [ref=e1789]:
+                    - generic [ref=e1790]:
+                      - text: "5"
+                      - img "star icon" [ref=e1791]
+                    - generic [ref=e1792]: (1)
+                - link "Skechers":
+                  - /url: /skechers-mens-aero-pulse-natural-running-shoes/p-mp000000031957968
+            - generic [ref=e1796]:
+              - generic:
+                - button [ref=e1798] [cursor=pointer]
+                - generic [ref=e2948] [cursor=pointer]
+              - link "Skechers" [ref=e1801] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-aero-tempo-running-white-turquoise-running-shoess/p-mp000000031229429
+                - generic [ref=e1809]:
+                  - generic [ref=e1810]:
+                    - heading "Skechers" [level=3] [ref=e1813]
+                    - generic [ref=e1814]:
+                      - heading "Skechers Womens Aero Tempo Running White & Turquoise Running Shoess" [level=2] [ref=e1815]
+                      - heading "₹18999" [level=3] [ref=e1817]
+                  - generic [ref=e1818]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-womens-aero-tempo-running-white-turquoise-running-shoess/p-mp000000031229429
+          - generic [ref=e1820]:
+            - generic [ref=e1823]:
+              - generic:
+                - button [ref=e1825] [cursor=pointer]
+                - generic [ref=e2957] [cursor=pointer]
+              - link "Skechers" [ref=e1828] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-navy-running-shoes/p-mp000000028321338
+                - generic [ref=e1837]:
+                  - heading "Skechers" [level=3] [ref=e1840]
+                  - generic [ref=e1841]:
+                    - heading "Skechers Men's Go Run Consistent Navy Running Shoes" [level=2] [ref=e1842]
+                    - heading "₹2599" [level=3] [ref=e1844]
+                    - generic [ref=e1845]: ₹6499
+                    - generic [ref=e1847]: 60% off
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-consistent-navy-running-shoes/p-mp000000028321338
+            - generic [ref=e1850]:
+              - generic:
+                - button [ref=e1852] [cursor=pointer]
+                - generic [ref=e2966] [cursor=pointer]
+              - link "Skechers" [ref=e1855] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-dlux-vapor-gallor-black-charcoal-lace-up-casual-sneakers/p-mp000000031227459
+                - generic [ref=e1863]:
+                  - generic [ref=e1864]:
+                    - heading "Skechers" [level=3] [ref=e1867]
+                    - generic [ref=e1868]:
+                      - heading "Skechers Mens D'LUX VAPOR - GALLOR Black & Charcoal Lace Up Casual Sneakers" [level=2] [ref=e1869]
+                      - heading "₹6399" [level=3] [ref=e1871]
+                      - generic [ref=e1872]: ₹7999
+                      - generic [ref=e1874]: 20% off
+                  - generic [ref=e1875]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-mens-dlux-vapor-gallor-black-charcoal-lace-up-casual-sneakers/p-mp000000031227459
+            - generic [ref=e1879]:
+              - generic:
+                - button [ref=e1881] [cursor=pointer]
+                - generic [ref=e2975] [cursor=pointer]
+              - link "Skechers" [ref=e1884] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-indigo-running-shoes/p-mp000000031407390
+                - generic [ref=e1892]:
+                  - generic [ref=e1893]:
+                    - heading "Skechers" [level=3] [ref=e1896]
+                    - generic [ref=e1897]:
+                      - heading "Skechers Men's Go Run Consistent Indigo Running Shoes" [level=2] [ref=e1898]
+                      - heading "₹3249" [level=3] [ref=e1900]
+                      - generic [ref=e1901]: ₹6499
+                      - generic [ref=e1903]: 50% off
+                  - generic [ref=e1904]:
+                    - generic [ref=e1905]:
+                      - generic [ref=e1906]:
+                        - text: "5"
+                        - img "star icon" [ref=e1907]
+                      - generic [ref=e1908]: (1)
+                    - generic [ref=e1910]: Price dropped by ₹1300
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-consistent-indigo-running-shoes/p-mp000000031407390
+            - generic [ref=e1914]:
+              - generic:
+                - button [ref=e1916] [cursor=pointer]
+                - generic [ref=e2984] [cursor=pointer]
+              - link "Skechers" [ref=e1919] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-elevate-charcoal-running-shoes/p-mp000000028195489
+                - generic [ref=e1927]:
+                  - generic [ref=e1928]:
+                    - heading "Skechers" [level=3] [ref=e1931]
+                    - generic [ref=e1932]:
+                      - heading "Skechers Men's Go Run Elevate Charcoal Running Shoes" [level=2] [ref=e1933]
+                      - heading "₹3899" [level=3] [ref=e1935]
+                      - generic [ref=e1936]: ₹6499
+                      - generic [ref=e1938]: 40% off
+                  - generic [ref=e1940]:
+                    - generic [ref=e1941]:
+                      - text: "5"
+                      - img "star icon" [ref=e1942]
+                    - generic [ref=e1943]: (5)
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-elevate-charcoal-running-shoes/p-mp000000028195489
+          - generic [ref=e1945]:
+            - generic [ref=e1948]:
+              - generic:
+                - button [ref=e1950] [cursor=pointer]
+                - generic [ref=e2993] [cursor=pointer]
+              - link "Skechers" [ref=e1953] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-aero-burst-lace-up-running-shoes/p-mp000000028148828
+                - generic [ref=e1961]:
+                  - generic [ref=e1962]:
+                    - heading "Skechers" [level=3] [ref=e1965]
+                    - generic [ref=e1966]:
+                      - heading "Skechers Men's Aero Burst Lace Up Running Shoes" [level=2] [ref=e1967]
+                      - heading "₹17999" [level=3] [ref=e1969]
+                  - generic [ref=e1971]:
+                    - generic [ref=e1972]:
+                      - text: "5"
+                      - img "star icon" [ref=e1973]
+                    - generic [ref=e1974]: (1)
+                - link "Skechers":
+                  - /url: /skechers-mens-aero-burst-lace-up-running-shoes/p-mp000000028148828
+            - generic [ref=e1978]:
+              - generic:
+                - button [ref=e1980] [cursor=pointer]
+                - generic [ref=e3002] [cursor=pointer]
+              - link "Skechers" [ref=e1983] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-elevate-white-black-slip-on-running-shoes/p-mp000000031228225
+                - generic [ref=e1984]:
+                  - generic [ref=e1985]: New
+                  - generic [ref=e1992]:
+                    - generic [ref=e1993]:
+                      - heading "Skechers" [level=3] [ref=e1996]
+                      - generic [ref=e1997]:
+                        - heading "Skechers Mens GO RUN ELEVATE White & Black Slip On Running Shoes" [level=2] [ref=e1998]
+                        - heading "₹4224" [level=3] [ref=e2000]
+                        - generic [ref=e2001]: ₹6499
+                        - generic [ref=e2003]: 35% off
+                    - generic [ref=e2004]: Price dropped by ₹975
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-elevate-white-black-slip-on-running-shoes/p-mp000000031228225
+            - generic [ref=e2009]:
+              - generic:
+                - button [ref=e2011] [cursor=pointer]
+                - generic [ref=e3011] [cursor=pointer]
+              - link "Skechers" [ref=e2014] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-summits-grey-coral-running-shoes/p-mp000000029587397
+                - generic [ref=e2022]:
+                  - generic [ref=e2023]:
+                    - heading "Skechers" [level=3] [ref=e2026]
+                    - generic [ref=e2027]:
+                      - heading "Skechers Women's Summits Grey Coral Running Shoes" [level=2] [ref=e2028]
+                      - heading "₹2199" [level=3] [ref=e2030]
+                      - generic [ref=e2031]: ₹5499
+                      - generic [ref=e2033]: 60% off
+                  - generic [ref=e2035]:
+                    - generic [ref=e2036]:
+                      - text: "3.7"
+                      - img "star icon" [ref=e2037]
+                    - generic [ref=e2038]: (3)
+                - link "Skechers":
+                  - /url: /skechers-womens-summits-grey-coral-running-shoes/p-mp000000029587397
+            - generic [ref=e2042]:
+              - generic:
+                - button [ref=e2044] [cursor=pointer]
+                - generic [ref=e3020] [cursor=pointer]
+              - link "Skechers" [ref=e2047] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-pure-black-running-shoes/p-mp000000031080690
+                - generic [ref=e2055]:
+                  - generic [ref=e2056]:
+                    - heading "Skechers" [level=3] [ref=e2059]
+                    - generic [ref=e2060]:
+                      - heading "Skechers Men's Go Run Pure Black Running Shoes" [level=2] [ref=e2061]
+                      - heading "₹5849" [level=3] [ref=e2063]
+                      - generic [ref=e2064]: ₹6499
+                      - generic [ref=e2066]: 10% off
+                  - generic [ref=e2068]:
+                    - generic [ref=e2069]:
+                      - text: "2.5"
+                      - img "star icon" [ref=e2070]
+                    - generic [ref=e2071]: (2)
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-pure-black-running-shoes/p-mp000000031080690
+          - generic [ref=e2073]:
+            - generic [ref=e2076]:
+              - generic:
+                - button [ref=e2078] [cursor=pointer]
+                - generic [ref=e3029] [cursor=pointer]
+              - link "Skechers" [ref=e2081] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-go-run-cloud-grey-elevate-lace-up-running-shoes/p-mp000000028279917
+                - generic [ref=e2089]:
+                  - generic [ref=e2090]:
+                    - heading "Skechers" [level=3] [ref=e2093]
+                    - generic [ref=e2094]:
+                      - heading "Skechers Men Go Run Cloud Grey Elevate Lace Up Running Shoes" [level=2] [ref=e2095]
+                      - heading "₹3249" [level=3] [ref=e2097]
+                      - generic [ref=e2098]: ₹6499
+                      - generic [ref=e2100]: 50% off
+                  - generic [ref=e2101]: Price dropped by ₹1300
+                - link "Skechers":
+                  - /url: /skechers-men-go-run-cloud-grey-elevate-lace-up-running-shoes/p-mp000000028279917
+            - generic [ref=e2106]:
+              - generic:
+                - button [ref=e2108] [cursor=pointer]
+                - generic [ref=e3038] [cursor=pointer]
+              - link "Skechers" [ref=e2111] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-sport-court-92-black-sneakers/p-mp000000031406471
+                - generic [ref=e2120]:
+                  - heading "Skechers" [level=3] [ref=e2123]
+                  - generic [ref=e2124]:
+                    - heading "Skechers Men's Sport Court 92 Black Sneakers" [level=2] [ref=e2125]
+                    - heading "₹4999" [level=3] [ref=e2127]
+                - link "Skechers":
+                  - /url: /skechers-mens-sport-court-92-black-sneakers/p-mp000000031406471
+            - generic [ref=e2130]:
+              - generic:
+                - button [ref=e2132] [cursor=pointer]
+                - generic [ref=e3047] [cursor=pointer]
+              - link "Skechers" [ref=e2135] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-max-road-6-white-navy-running-shoes/p-mp000000031957913
+                - generic [ref=e2136]:
+                  - generic [ref=e2137]: New
+                  - generic [ref=e2144]:
+                    - generic [ref=e2145]:
+                      - heading "Skechers" [level=3] [ref=e2148]
+                      - generic [ref=e2149]:
+                        - heading "Skechers Men's Go Run Max Road 6 White & Navy Running Shoes" [level=2] [ref=e2150]
+                        - heading "₹12799" [level=3] [ref=e2152]
+                        - generic [ref=e2153]: ₹15999
+                        - generic [ref=e2155]: 20% off
+                    - generic [ref=e2156]: Price dropped by ₹3200
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-max-road-6-white-navy-running-shoes/p-mp000000031957913
+            - generic [ref=e2161]:
+              - generic:
+                - button [ref=e2163] [cursor=pointer]
+                - generic [ref=e3056] [cursor=pointer]
+              - link "Skechers" [ref=e2166] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-parson-ralven-casual-slipins-shoe/p-mp000000023504967
+                - generic [ref=e2174]:
+                  - generic [ref=e2175]:
+                    - heading "Skechers" [level=3] [ref=e2178]
+                    - generic [ref=e2179]:
+                      - heading "Skechers Men PARSON - RALVEN Casual Slip-Ins Shoe" [level=2] [ref=e2180]
+                      - heading "₹6649" [level=3] [ref=e2182]
+                      - generic [ref=e2183]: ₹6999
+                      - generic [ref=e2185]: 5% off
+                  - generic [ref=e2186]:
+                    - generic [ref=e2187]:
+                      - generic [ref=e2188]:
+                        - text: "4.3"
+                        - img "star icon" [ref=e2189]
+                      - generic [ref=e2190]: (25)
+                    - generic [ref=e2192]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-men-parson-ralven-casual-slipins-shoe/p-mp000000023504967
+          - generic [ref=e2193]:
+            - generic [ref=e2196]:
+              - generic:
+                - button [ref=e2198] [cursor=pointer]
+                - generic [ref=e3065] [cursor=pointer]
+              - link "Skechers" [ref=e2201] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-billion-over-the-top-black-running-shoes/p-mp000000027134316
+                - generic [ref=e2209]:
+                  - generic [ref=e2210]:
+                    - heading "Skechers" [level=3] [ref=e2213]
+                    - generic [ref=e2214]:
+                      - heading "Skechers Women's BILLION OVER THE TOP Black Running Shoes" [level=2] [ref=e2215]
+                      - heading "₹3499" [level=3] [ref=e2217]
+                      - generic [ref=e2218]: ₹6999
+                      - generic [ref=e2220]: 50% off
+                  - generic [ref=e2222]:
+                    - generic [ref=e2223]:
+                      - text: "4.7"
+                      - img "star icon" [ref=e2224]
+                    - generic [ref=e2225]: (32)
+                - link "Skechers":
+                  - /url: /skechers-womens-billion-over-the-top-black-running-shoes/p-mp000000027134316
+            - generic [ref=e2229]:
+              - generic:
+                - button [ref=e2231] [cursor=pointer]
+                - generic [ref=e3074] [cursor=pointer]
+              - link "Skechers" [ref=e2234] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-go-run-elevate-multicolor-lace-up-running-shoes/p-mp000000028279856
+                - generic [ref=e2242]:
+                  - generic [ref=e2243]:
+                    - heading "Skechers" [level=3] [ref=e2246]
+                    - generic [ref=e2247]:
+                      - heading "Skechers Men Go Run Elevate Multicolor Lace Up Running Shoes" [level=2] [ref=e2248]
+                      - heading "₹3249" [level=3] [ref=e2250]
+                      - generic [ref=e2251]: ₹6499
+                      - generic [ref=e2253]: 50% off
+                  - generic [ref=e2254]:
+                    - generic [ref=e2255]:
+                      - generic [ref=e2256]:
+                        - text: "4.5"
+                        - img "star icon" [ref=e2257]
+                      - generic [ref=e2258]: (2)
+                    - generic [ref=e2260]: Price dropped by ₹1300
+                    - generic [ref=e2262]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-men-go-run-elevate-multicolor-lace-up-running-shoes/p-mp000000028279856
+            - generic [ref=e2265]:
+              - generic:
+                - button [ref=e2267] [cursor=pointer]
+                - generic [ref=e3083] [cursor=pointer]
+              - link "Skechers" [ref=e2270] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-max-cushioning-propulsion-v-grey-slip-ins-running-shoes/p-mp000000027784550
+                - generic [ref=e2279]:
+                  - heading "Skechers" [level=3] [ref=e2282]
+                  - generic [ref=e2283]:
+                    - heading "Skechers Men's MAX CUSHIONING PROPULSION - V Grey SLIP INS Running Shoes" [level=2] [ref=e2284]
+                    - heading "₹11999" [level=3] [ref=e2286]
+                - link "Skechers":
+                  - /url: /skechers-mens-max-cushioning-propulsion-v-grey-slip-ins-running-shoes/p-mp000000027784550
+            - generic [ref=e2289]:
+              - generic:
+                - button [ref=e2291] [cursor=pointer]
+                - generic [ref=e3092] [cursor=pointer]
+              - link "Skechers" [ref=e2294] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-elevate-navy-running-shoes/p-mp000000031407140
+                - generic [ref=e2302]:
+                  - generic [ref=e2303]:
+                    - heading "Skechers" [level=3] [ref=e2306]
+                    - generic [ref=e2307]:
+                      - heading "Skechers Men's Go Run Elevate Navy Running Shoes" [level=2] [ref=e2308]
+                      - heading "₹3899" [level=3] [ref=e2310]
+                      - generic [ref=e2311]: ₹6499
+                      - generic [ref=e2313]: 40% off
+                  - generic [ref=e2314]: Price dropped by ₹325
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-elevate-navy-running-shoes/p-mp000000031407140
+          - generic [ref=e2317]:
+            - generic [ref=e2320]:
+              - generic:
+                - button [ref=e2322] [cursor=pointer]
+                - generic [ref=e3101] [cursor=pointer]
+              - link "Skechers" [ref=e2325] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-20-senna-taupe-slip-ins-running-shoes/p-mp000000027784791
+                - generic [ref=e2333]:
+                  - generic [ref=e2334]:
+                    - heading "Skechers" [level=3] [ref=e2337]
+                    - generic [ref=e2338]:
+                      - heading "Skechers Men's GO RUN CONSISTENT 2.0 - SENNA Taupe SLIP INS Running Shoes" [level=2] [ref=e2339]
+                      - heading "₹6794" [level=3] [ref=e2341]
+                      - generic [ref=e2342]: ₹8499
+                      - generic [ref=e2344]: 20% off
+                  - generic [ref=e2345]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-consistent-20-senna-taupe-slip-ins-running-shoes/p-mp000000027784791
+            - generic [ref=e2349]:
+              - generic:
+                - button [ref=e2351] [cursor=pointer]
+                - generic [ref=e3110] [cursor=pointer]
+              - link "Skechers" [ref=e2354] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-womens-summits-navy-lavender-slip-on-shoes/p-mp000000030298950
+                - generic [ref=e2363]:
+                  - heading "Skechers" [level=3] [ref=e2366]
+                  - generic [ref=e2367]:
+                    - heading "Skechers Women's Summits Navy & Lavender Slip on Shoes" [level=2] [ref=e2368]
+                    - heading "₹2914" [level=3] [ref=e2370]
+                    - generic [ref=e2371]: ₹5299
+                    - generic [ref=e2373]: 45% off
+                - link "Skechers":
+                  - /url: /skechers-womens-summits-navy-lavender-slip-on-shoes/p-mp000000030298950
+            - generic [ref=e2376]:
+              - generic:
+                - button [ref=e2378] [cursor=pointer]
+                - generic [ref=e3119] [cursor=pointer]
+              - link "Skechers" [ref=e2381] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-modern-cool-grey-sneakers/p-mp000000031406396
+                - generic [ref=e2389]:
+                  - generic [ref=e2390]:
+                    - heading "Skechers" [level=3] [ref=e2393]
+                    - generic [ref=e2394]:
+                      - heading "Skechers Men's Modern Cool Grey Sneakers" [level=2] [ref=e2395]
+                      - heading "₹3249" [level=3] [ref=e2397]
+                      - generic [ref=e2398]: ₹4999
+                      - generic [ref=e2400]: 35% off
+                  - generic [ref=e2401]: Price dropped by ₹250
+                - link "Skechers":
+                  - /url: /skechers-mens-modern-cool-grey-sneakers/p-mp000000031406396
+            - generic [ref=e2406]:
+              - generic:
+                - button [ref=e2408] [cursor=pointer]
+                - generic [ref=e3128] [cursor=pointer]
+              - link "Skechers" [ref=e2411] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-go-run-black-blue-elevate-lace-up-running-shoes/p-mp000000028279867
+                - generic [ref=e2420]:
+                  - heading "Skechers" [level=3] [ref=e2423]
+                  - generic [ref=e2424]:
+                    - heading "Skechers Men Go Run Black & Blue Elevate Lace Up Running Shoes" [level=2] [ref=e2425]
+                    - heading "₹4499" [level=3] [ref=e2427]
+                    - generic [ref=e2428]: ₹5999
+                    - generic [ref=e2430]: 25% off
+                - link "Skechers":
+                  - /url: /skechers-men-go-run-black-blue-elevate-lace-up-running-shoes/p-mp000000028279867
+          - generic [ref=e2431]:
+            - generic [ref=e2434]:
+              - generic:
+                - button [ref=e2436] [cursor=pointer]
+                - generic [ref=e3137] [cursor=pointer]
+              - link "Skechers" [ref=e2439] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-20-senna-white-slip-ins-running-shoes/p-mp000000027785110
+                - generic [ref=e2447]:
+                  - generic [ref=e2448]:
+                    - heading "Skechers" [level=3] [ref=e2451]
+                    - generic [ref=e2452]:
+                      - heading "Skechers Men's GO RUN CONSISTENT 2.0 - SENNA White SLIP INS Running Shoes" [level=2] [ref=e2453]
+                      - heading "₹6794" [level=3] [ref=e2455]
+                      - generic [ref=e2456]: ₹8499
+                      - generic [ref=e2458]: 20% off
+                  - generic [ref=e2459]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-consistent-20-senna-white-slip-ins-running-shoes/p-mp000000027785110
+            - generic [ref=e2463]:
+              - generic:
+                - button [ref=e2465] [cursor=pointer]
+                - generic [ref=e3146] [cursor=pointer]
+              - link "Skechers" [ref=e2468] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-koopa-white-sneakers/p-mp000000031406431
+                - generic [ref=e2476]:
+                  - generic [ref=e2477]:
+                    - heading "Skechers" [level=3] [ref=e2480]
+                    - generic [ref=e2481]:
+                      - heading "Skechers Men's Koopa White Sneakers" [level=2] [ref=e2482]
+                      - heading "₹2799" [level=3] [ref=e2484]
+                      - generic [ref=e2485]: ₹6999
+                      - generic [ref=e2487]: 60% off
+                  - generic [ref=e2488]:
+                    - generic [ref=e2489]: Price dropped by ₹700
+                    - generic [ref=e2491]: Limited stock!
+                - link "Skechers":
+                  - /url: /skechers-mens-koopa-white-sneakers/p-mp000000031406431
+            - generic [ref=e2494]:
+              - generic:
+                - button [ref=e2496] [cursor=pointer]
+                - generic [ref=e3155] [cursor=pointer]
+              - link "Skechers" [ref=e2499] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-glide-step-arch-fit-olive-running-shoes/p-mp000000031957873
+                - generic [ref=e2500]:
+                  - generic [ref=e2501]: New
+                  - generic [ref=e2509]:
+                    - heading "Skechers" [level=3] [ref=e2512]
+                    - generic [ref=e2513]:
+                      - heading "Skechers Men's Go Run Glide Step Arch Fit Olive Running Shoes" [level=2] [ref=e2514]
+                      - heading "₹10999" [level=3] [ref=e2516]
+                - link "Skechers":
+                  - /url: /skechers-mens-go-run-glide-step-arch-fit-olive-running-shoes/p-mp000000031957873
+            - generic [ref=e2519]:
+              - generic:
+                - button [ref=e2521] [cursor=pointer]
+                - generic [ref=e3164] [cursor=pointer]
+              - link "Skechers" [ref=e2524] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-men-go-run-abbey-black-consistent-lace-up-running-shoes/p-mp000000028279890
+                - generic [ref=e2533]:
+                  - heading "Skechers" [level=3] [ref=e2536]
+                  - generic [ref=e2537]:
+                    - heading "Skechers Men Go Run Abbey & Black Consistent Lace Up Running Shoes" [level=2] [ref=e2538]
+                    - heading "₹4874" [level=3] [ref=e2540]
+                    - generic [ref=e2541]: ₹6499
+                    - generic [ref=e2543]: 25% off
+                - link "Skechers":
+                  - /url: /skechers-men-go-run-abbey-black-consistent-lace-up-running-shoes/p-mp000000028279890
+          - generic [ref=e2544] [cursor=pointer]:
+            - generic [ref=e2545]:
+              - img "Thumbs Up Icon" [ref=e2546]
+              - strong [ref=e2547]: We'd love to hear from you
+            - strong [ref=e2549]: Give Feedback >
+            - generic [ref=e2550]: This will just take 2 minutes of your time
+            - img "Feedback Widget Banner" [ref=e2551]
+        - generic [ref=e2553]:
+          - generic [ref=e2554]: You've viewed 40/1254 products
+          - button "Show More Products" [ref=e2560] [cursor=pointer]
+  - generic [ref=e2561]:
+    - img "Tata Trust" [ref=e2565]
+    - generic [ref=e2567]:
+      - generic [ref=e2568]:
+        - generic [ref=e2569]:
+          - generic [ref=e2570]: Tata MarketPlace
+          - link "About Us" [ref=e2571] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/aboutus
+          - link "Careers" [ref=e2572] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/careers
+          - link "Terms of Use" [ref=e2573] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/terms-of-use
+          - link "Privacy Policy" [ref=e2574] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/privacy-policy
+          - link "Affiliates" [ref=e2575] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/affiliates
+          - link "Sitemap" [ref=e2576] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/sitemap
+          - link "Blog" [ref=e2577] [cursor=pointer]:
+            - /url: https://blog.tatacliq.com/
+        - generic [ref=e2578]:
+          - generic [ref=e2579]: Customer Service
+          - link "Shopping" [ref=e2580] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/shopping-faq
+          - link "Offers & Promotions" [ref=e2581] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+          - link "Payments" [ref=e2582] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/payments-faq
+          - link "Cancellation" [ref=e2583] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/cancellation-faq
+          - link "Returns & Refunds" [ref=e2584] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-faq
+          - link "Returns Policy" [ref=e2585] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-policy
+          - link "Electronics Return Policy" [ref=e2586] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/electronics-return-policy
+          - link "Contact Us" [ref=e2587] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/contactus
+          - link "Reviews Guidelines" [ref=e2588] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/reviews-guidelines
+          - link "Home & Furniture Return Policy" [ref=e2589] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/furniture-return-policy
+          - link "Replacement Policy" [ref=e2590] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+        - generic [ref=e2591]:
+          - generic [ref=e2592]: My Tata CLiQ
+          - link "My Account" [ref=e2593] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account
+          - link "My Orders" [ref=e2594] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account/orders
+          - link "My Shopping Bag" [ref=e2595] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/cart
+          - link "My Wishlist" [ref=e2596] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/wishlist
+      - generic [ref=e2598]:
+        - heading "Tata CLiQ Offerings" [level=5] [ref=e2599]
+        - link "Liberty Women Slippers" [ref=e2600] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/force10-online/liberty-women-slippers
+        - text: "|"
+        - link "Casual Shoes For Women" [ref=e2601] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/casual-shoes-for-women
+        - text: "|"
+        - link "Blue Boots" [ref=e2602] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/blue-boots
+        - text: "|"
+        - link "New Balance Shoes For Women" [ref=e2603] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/newbalance-online/new-balance-shoes-for-women
+        - text: "|"
+        - link "Orange Heels" [ref=e2604] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/orange-heels
+        - text: "|"
+        - link "White Puma Shoes Women" [ref=e2605] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-puma-shoes-women
+        - text: "|"
+        - link "Campus Shoes For Women" [ref=e2606] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/campus-online/campus-shoes-for-women
+        - text: "|"
+        - link "Orange Boots" [ref=e2607] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/orange-boots
+        - text: "|"
+        - link "Monte Carlo Coats For Women" [ref=e2608] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/monte-carlo-coats-for-women
+        - text: "|"
+        - link "Ankle Shoes For Women" [ref=e2609] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/ankle-shoes-for-women
+        - text: "|"
+        - link "Copper Heels" [ref=e2610] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/copper-heels
+        - text: "|"
+        - link "Black Loafers For Men" [ref=e2611] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/black-loafers-for-men
+        - text: "|"
+        - link "Puma Pink Shoes For Women" [ref=e2612] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-pink-shoes-for-women
+        - text: "|"
+        - link "Burgundy Heels" [ref=e2613] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/burgundy-heels
+        - text: "|"
+        - link "Flats For Women" [ref=e2614] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/flats-for-women
+        - text: "|"
+        - link "Maroon Heels" [ref=e2615] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/maroon-heels
+        - text: "|"
+        - link "Cream Heels" [ref=e2616] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/cream-heels
+        - text: "|"
+        - link "Red Shoes For Women" [ref=e2617] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/red-shoes-for-women
+        - text: "|"
+        - link "Lilac Heels" [ref=e2618] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/lilac-heels
+        - text: "|"
+        - link "Pink Shoes For Women" [ref=e2619] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/pink-shoes-for-women
+        - text: "|"
+        - link "Puma High Top" [ref=e2620] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-high-top
+        - text: "|"
+        - link "Fila Shoes Women" [ref=e2621] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/fila-online/fila-shoes-women
+        - text: "|"
+        - link "Slip On Sneakers For Women" [ref=e2622] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/slip-on-sneakers-for-women
+        - text: "|"
+        - link "Burgundy Boots" [ref=e2623] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/burgundy-boots
+        - text: "|"
+        - link "Puma Slippers For Women" [ref=e2624] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-slippers-for-women
+        - text: "|"
+        - link "Loafers For Women" [ref=e2625] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/loafers-for-women
+        - text: "|"
+        - link "High Top Sneakers For Women" [ref=e2626] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/high-top-sneakers-for-women
+        - text: "|"
+        - link "Metallic Boots" [ref=e2627] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/metallic-boots
+        - text: "|"
+        - link "Metallic Heels" [ref=e2628] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/metallic-heels
+        - text: "|"
+        - link "Silver Jutti" [ref=e2629] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/silver-jutti
+        - text: "|"
+        - link "White Sandals For Women" [ref=e2630] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-sandals-for-women
+        - text: "|"
+        - link "Puma White Sneakers Women" [ref=e2631] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-white-sneakers-women
+        - text: "|"
+        - link "Nude Boots" [ref=e2632] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/nude-boots
+        - text: "|"
+        - link "White Footwear" [ref=e2633] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/white-footwear
+        - text: "|"
+        - link "Woodland Boots For Women" [ref=e2634] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/woodland-online/woodland-boots-for-women
+        - text: "|"
+        - link "Grey Heels" [ref=e2635] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/grey-heels
+        - text: "|"
+        - link "Clogs For Women" [ref=e2636] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/crocs-online/clogs-for-women
+        - text: "|"
+        - link "Puma Sports Shoes For Women" [ref=e2637] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-sports-shoes-for-women
+        - text: "|"
+        - link "Silver Boots" [ref=e2638] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/silver-boots
+        - text: "|"
+        - link "Basketball Shoes For Women" [ref=e2639] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/basketball-shoes-for-women
+        - text: "|"
+        - link "White Loafers For Men" [ref=e2640] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/white-loafers-for-men
+        - text: "|"
+        - link "New Balance 550" [ref=e2641] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/newbalance-online/new-balance-550
+        - text: "|"
+        - link "Tan Heels" [ref=e2642] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/tan-heels
+        - text: "|"
+        - link "Liberty Footwear" [ref=e2643] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/force10-online/liberty-footwear
+        - text: "|"
+        - link "Purple Heels" [ref=e2644] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/purple-heels
+        - text: "|"
+        - link "Maroon Boots" [ref=e2645] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/shoes-online/maroon-boots
+        - text: "|"
+        - link "Flat Shoes For Women" [ref=e2646] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/flat-shoes-for-women
+        - text: "|"
+        - link "Sports Sandals For Women" [ref=e2647] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/sports-sandals-for-women
+        - text: "|"
+        - link "Puma Running Shoes For Women" [ref=e2648] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/puma-online/puma-running-shoes-for-women
+        - text: "|"
+        - link "Black Loafers For Women" [ref=e2649] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/footwear-online/black-loafers-for-women
+    - generic [ref=e2651]:
+      - generic [ref=e2652]:
+        - generic [ref=e2653]: Download App
+        - link "Download App" [ref=e2654] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=e2658] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=e2662]:
+        - link "Social Media Links" [ref=e2663] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=e2667] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=e2671] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=e2675] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=e2679] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=e2683]: © 2026 Tata CLiQ | All rights reserved
+    - generic [ref=e2684]: More about online shopping at Tata CLiQ
+    - generic [ref=e2685]:
+      - generic [ref=e2687]:
+        - paragraph
+        - heading "Shop Online for Skechers Shoes Online at Tata CLiQ" [level=2] [ref=e2688]
+        - paragraph
+        - paragraph [ref=e2690]: Do you believe that your feet deserve the best? Are you looking for an excellent pair of shoes that will go well with the various outfits that you wear so that you can make heads turn with your amazing sense of style? Then, look no further and take a glance at these Skechers shoes which have been designed keeping in mind the modern fashion trends.
+        - paragraph [ref=e2691]: Here at Tata CLiQ, you can browse through a wide range of shoes, which are among the best the brand has to give you. These shoes will give a nice boost to your shoe cabinet and will make others envy your collection.
+        - paragraph
+        - 'heading "Lace-up or Slip-on, You Choose: Latest Collection of Skechers Shoes" [level=2] [ref=e2692]'
+        - paragraph
+        - paragraph [ref=e2694]: For all the fashionable men out there, we have a wide range of Skechers’ shoes for men at Tata CLiQ. On the other hand, we can also find a huge range of Skechers’ shoes for women that will satiate the need for all the women out there who want to stay ahead of the fashion-forward crowd. You can find a wide range of lace-up shoes such as, sneakers, running shoes and training shoes that will provide you with a snug fit while doing your favourite activities or when you go for a casual outing with friends or family. On the other hand, you can browse through a wide range of slip-on shoes available here that promise you with convenience when you are in a hurry. In addition, the Skechers India shoes come with different patterns such as, perforated and printed that will further earn you appreciations for your choice.
+        - paragraph
+        - 'heading "Your Favourite Skechers Shoes are One Click Away: Brand New Tata CLiQ Range" [level=2] [ref=e2695]'
+        - paragraph
+        - paragraph [ref=e2697]: Now, you do not need to walk down to the market to buy your sneakers, training shoes or running shoes as you can do that sitting in front of your desktop or laptop. You can choose from a wide range of designs and you just need to click on ‘buy now’ to receive that at your doorstep. Hence, you can save yourself from all the hassles that you might experience when you buy it from an offline shop.
+        - paragraph [ref=e2698]: So, say goodbye to the old ways of shopping and say yes to this new one to buy any of these Skechers shoes that are available in India. On the other hand, you can also avail various discounts to make the price seem all the more reasonable.
+        - paragraph [ref=e2699]: So, wait no further and order your favourite shoes from Tata CLiQ today.
+        - paragraph [ref=e2700]
+      - generic [ref=e2703]:
+        - generic [ref=e2704]: Skechers Price List
+        - generic [ref=e2705]:
+          - generic [ref=e2706]:
+            - generic [ref=e2707]: Skechers
+            - generic [ref=e2708]: Price
+          - generic [ref=e2709]:
+            - generic [ref=e2710]:
+              - generic [ref=e2711] [cursor=pointer]:
+                - generic [ref=e2712]: "1."
+                - link "Skechers Women's DYNAMIGHT 2 Black Slip-On Shoes" [ref=e2713]:
+                  - /url: https://www.tatacliq.com/skechers-womens-dynamight-2-black-slipon-shoes/p-mp000000023836036
+              - generic [ref=e2714]: ₹4999
+            - generic [ref=e2715]:
+              - generic [ref=e2716] [cursor=pointer]:
+                - generic [ref=e2717]: "2."
+                - link "Skechers Men's TERRENEX Grey Running Shoes" [ref=e2718]:
+                  - /url: https://www.tatacliq.com/skechers-mens-terrenex-grey-running-shoes/p-mp000000025337163
+              - generic [ref=e2719]: ₹2599
+            - generic [ref=e2720]:
+              - generic [ref=e2721] [cursor=pointer]:
+                - generic [ref=e2722]: "3."
+                - link "Skechers Women's DYNAMIGHT 2 Navy Slip-On Shoes" [ref=e2723]:
+                  - /url: https://www.tatacliq.com/skechers-womens-dynamight-2-navy-slipon-shoes/p-mp000000023836043
+              - generic [ref=e2724]: ₹4999
+            - generic [ref=e2725]:
+              - generic [ref=e2726] [cursor=pointer]:
+                - generic [ref=e2727]: "4."
+                - link "Skechers Men COURT BREAK - DOUBLE VENTED Casual Slip-Ins Shoe" [ref=e2728]:
+                  - /url: https://www.tatacliq.com/skechers-men-court-break-double-vented-casual-slipins-shoe/p-mp000000023507480
+              - generic [ref=e2729]: ₹4399
+            - generic [ref=e2730]:
+              - generic [ref=e2731] [cursor=pointer]:
+                - generic [ref=e2732]: "5."
+                - link "Skechers Women's GO RUN 400 - SOLE Burgundy Running Shoes" [ref=e2733]:
+                  - /url: https://www.tatacliq.com/skechers-womens-go-run-400-sole-burgundy-running-shoes/p-mp000000012690374
+              - generic [ref=e2734]: ₹3499
+            - generic [ref=e2735]:
+              - generic [ref=e2736] [cursor=pointer]:
+                - generic [ref=e2737]: "6."
+                - link "Skechers Men's UNO - STAND ON AIR Red Casual Sneakers" [ref=e2738]:
+                  - /url: https://www.tatacliq.com/skechers-mens-uno-stand-on-air-red-casual-sneakers/p-mp000000023507745
+              - generic [ref=e2739]: ₹6999
+            - generic [ref=e2740]:
+              - generic [ref=e2741] [cursor=pointer]:
+                - generic [ref=e2742]: "7."
+                - link "Skechers Men's Aero Pulse Blue Running Shoes" [ref=e2743]:
+                  - /url: https://www.tatacliq.com/skechers-mens-aero-pulse-blue-running-shoes/p-mp000000031957957
+              - generic [ref=e2744]: ₹10999
+            - generic [ref=e2745]:
+              - generic [ref=e2746] [cursor=pointer]:
+                - generic [ref=e2747]: "8."
+                - link "Skechers Men's GO RUN 400 Navy Running Shoes" [ref=e2748]:
+                  - /url: https://www.tatacliq.com/skechers-mens-go-run-400-navy-running-shoes/p-mp000000025337109
+              - generic [ref=e2749]: ₹3799
+            - generic [ref=e2750]:
+              - generic [ref=e2751] [cursor=pointer]:
+                - generic [ref=e2752]: "9."
+                - link "Skechers Men's DYNAMIGHT Navy Walking Shoes" [ref=e2753]:
+                  - /url: https://www.tatacliq.com/skechers-mens-dynamight-navy-walking-shoes/p-mp000000025337226
+              - generic [ref=e2754]: ₹3599
+            - generic [ref=e2755]:
+              - generic [ref=e2756] [cursor=pointer]:
+                - generic [ref=e2757]: "10."
+                - link "Skechers Women's SKECH-AIR EXTREME 2.0-CLASSIC Rose Casual Lace Up Shoe" [ref=e2758]:
+                  - /url: https://www.tatacliq.com/skechers-womens-skechair-extreme-20classic-rose-casual-lace-up-shoe/p-mp000000016991975
+              - generic [ref=e2759]: ₹4399
+        - generic [ref=e2760]: This data was last updated on 2026/12/8

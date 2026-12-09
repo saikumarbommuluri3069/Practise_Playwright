@@ -1,0 +1,285 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=e12]:
+          - button "Sign in / Sign Up" [ref=e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - button "Categories" [ref=e22] [cursor=pointer]
+          - button "Brands" [ref=e24] [cursor=pointer]
+        - generic [ref=e31]:
+          - button "search" [ref=e32] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - paragraph [ref=e38]: Search for
+              - generic [ref=e39]: Products
+              - generic [ref=e40]: Brands
+              - generic [ref=e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=e45]
+        - generic [ref=e46]:
+          - 'button "Go to Wishlist}" [ref=e47] [cursor=pointer]'
+          - button "Go to Cart" [ref=e48] [cursor=pointer]
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - generic [ref=e54]:
+        - img "Skechers Men Running Sports Shoes" [ref=e56] [cursor=pointer]
+        - img "Skechers Navy Running Sports Shoes" [ref=e58] [cursor=pointer]
+        - img "Skechers Men Navy Running Sports Shoes" [ref=e60] [cursor=pointer]
+        - img "Skechers Men Running Sports Shoes with Rubber Sole" [ref=e62] [cursor=pointer]
+        - img "Navy Running Sports Shoes for Men by Skechers" [ref=e64] [cursor=pointer]
+      - generic: 25% off
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - navigation "breadcrumb" [ref=e67]:
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - link "Home" [ref=e70] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e71]:
+              - link "Footwear" [ref=e72] [cursor=pointer]:
+                - /url: /footwear/c-msh13
+            - listitem [ref=e73]:
+              - link "Men" [ref=e74] [cursor=pointer]:
+                - /url: /men/c-msh1311
+            - listitem [ref=e75]:
+              - link "Sports Shoes" [ref=e76] [cursor=pointer]:
+                - /url: /men-sports-shoes/c-msh1311128
+            - listitem [ref=e77]:
+              - link "Running" [ref=e78] [cursor=pointer]:
+                - /url: /men-sports-shoes-running/c-msh1311128100
+            - listitem "Skechers Men's Go Run Consistent Navy Running Shoes" [ref=e79]
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - link [ref=e85]:
+                - /url: https://www.tatacliq.com/skechers-mens-go-run-consistent-navy-running-shoes/p-mp000000031407142
+                - heading "Skechers Men's Go Run Consistent Navy Running Shoes" [level=1] [ref=e87]
+              - button [ref=e88]:
+                - button "Skechers" [ref=e89]
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - heading "₹4874" [level=3] [ref=e93]
+                - generic [ref=e94]:
+                  - generic [ref=e95]: "MRP:"
+                  - generic [ref=e96]: ₹6499
+                  - generic [ref=e97]: 25% Off
+              - generic [ref=e98]: Inclusive of all taxes
+          - generic [ref=e99] [cursor=pointer]: Share your opinion
+      - generic [ref=e101]:
+        - separator [ref=e102]
+        - text: EMI Starting from ₹171/month | Debit Card EMI Available
+        - generic [ref=e103] [cursor=pointer]: View plans
+        - separator [ref=e104]
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: Select Size
+          - button "Size Guide" [ref=e111] [cursor=pointer]
+        - generic [ref=e112]:
+          - radio "UK/IND-6" [ref=e114] [cursor=pointer]
+          - radio "UK/IND-7" [ref=e118] [cursor=pointer]
+          - radio "UK/IND-8" [ref=e122] [cursor=pointer]
+          - radio "UK/IND-9" [ref=e126] [cursor=pointer]
+          - radio "UK/IND-10" [ref=e130] [cursor=pointer]
+      - generic [ref=e133]: To check for delivery options please enter your pincode above
+      - generic [ref=e138]: Sold By 1 LSD Lifestyles Pvt Ltd
+      - generic [ref=e148]:
+        - button "Product Details accordian" [ref=e149]:
+          - heading "Product Details" [level=2] [ref=e151] [cursor=pointer]
+          - generic [ref=e153]: accordian
+        - generic [ref=e154]:
+          - generic [ref=e155]: Appear effortlessly smart by wearing these running shoes from Skechers. It features a relaxing synthetic upper that provides comfort and enhances the pair's overall look. The slip-resistant rubber sole ensures great traction on any surface. It features an ultra light midsole that delivers responsive support and smooth transitions.
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: Sole Material
+              - generic [ref=e159]: Rubber
+            - generic [ref=e160]:
+              - generic [ref=e161]: Color Family
+              - generic [ref=e162]: Navy
+        - generic [ref=e164]:
+          - text: Appear effortlessly smart by wearing these running shoes from Skechers. It features a relaxing synthetic upper that provides comfort and enhances the pair's overall look. The slip-resistant rubber sole ensures great traction on any surface. It features an ultra light midsole that delivers responsive support and smooth transitions.
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - generic [ref=e167]: Sole Material
+              - generic [ref=e168]: Rubber
+            - generic [ref=e169]:
+              - generic [ref=e170]: Color Family
+              - generic [ref=e171]: Navy
+            - generic [ref=e172]:
+              - generic [ref=e173]: Upper Material
+              - generic [ref=e174]: Synthetic
+            - generic [ref=e175]:
+              - generic [ref=e176]: Net Quantity
+              - generic [ref=e177]: 1 Pair
+      - generic [ref=e183] [cursor=pointer]:
+        - generic [ref=e184]: More Product Information
+        - generic [ref=e185]: Manufacturing, Packaging & Import info
+      - heading "From The Brand" [level=2] [ref=e190]
+      - generic [ref=e192]:
+        - generic [ref=e193]:
+          - img "Skechers" [ref=e195]
+          - generic [ref=e196]: Skechers
+        - generic [ref=e197]: Skechers
+        - button "Visit Store" [ref=e198] [cursor=pointer]
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - button "Share" [ref=e203] [cursor=pointer]:
+            - button "Share" [ref=e204]
+          - button "Wishlist" [ref=e206] [cursor=pointer]
+        - generic [ref=e210]:
+          - button "Buy Now"
+        - generic [ref=e212]:
+          - button "Add To Bag"
+  - generic [ref=e218]:
+    - generic [ref=e219]:
+      - img "Tata Trust" [ref=e222]
+      - generic [ref=e225]:
+        - generic [ref=e230]:
+          - generic [ref=e231]: Let us Know how you feel
+          - generic [ref=e232]: It’ll only take 2 minutes
+        - button "Give Feedback" [ref=e234] [cursor=pointer]
+    - generic [ref=e236]:
+      - generic [ref=e237]:
+        - generic [ref=e238]: Tata MarketPlace
+        - link "About Us" [ref=e239] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/aboutus
+        - link "Careers" [ref=e240] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/careers
+        - link "Terms of Use" [ref=e241] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/terms-of-use
+        - link "Privacy Policy" [ref=e242] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/privacy-policy
+        - link "Affiliates" [ref=e243] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/affiliates
+        - link "Sitemap" [ref=e244] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/sitemap
+        - link "Blog" [ref=e245] [cursor=pointer]:
+          - /url: https://blog.tatacliq.com/
+      - generic [ref=e246]:
+        - generic [ref=e247]: Customer Service
+        - link "Shopping" [ref=e248] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/shopping-faq
+        - link "Offers & Promotions" [ref=e249] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+        - link "Payments" [ref=e250] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/payments-faq
+        - link "Cancellation" [ref=e251] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/cancellation-faq
+        - link "Returns & Refunds" [ref=e252] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/returns-faq
+        - link "Returns Policy" [ref=e253] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/returns-policy
+        - link "Electronics Return Policy" [ref=e254] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/electronics-return-policy
+        - link "Contact Us" [ref=e255] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/contactus
+        - link "Reviews Guidelines" [ref=e256] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/reviews-guidelines
+        - link "Home & Furniture Return Policy" [ref=e257] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/furniture-return-policy
+        - link "Replacement Policy" [ref=e258] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+      - generic [ref=e259]:
+        - generic [ref=e260]: My Tata CLiQ
+        - link "My Account" [ref=e261] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/my-account
+        - link "My Orders" [ref=e262] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/my-account/orders
+        - link "My Shopping Bag" [ref=e263] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/cart
+        - link "My Wishlist" [ref=e264] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/wishlist
+    - generic [ref=e267]:
+      - generic [ref=e268]:
+        - generic [ref=e269]: Download App
+        - link "Download App" [ref=e270] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=e274] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=e278]:
+        - link "Social Media Links" [ref=e279] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=e283] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=e287] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=e291] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=e295] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=e299]: © 2026 Tata CLiQ | All rights reserved
+    - generic [ref=e300]:
+      - heading "Online Fashion & Lifestyle Shopping for Women, Men & Kids in India - Tata CLiQ" [level=2]
+      - generic [ref=e301]:
+        - 'heading "Tata CLiQ FASHION: Shop Online with India''s most trusted destination" [level=2] [ref=e302]'
+        - generic [ref=e305]:
+          - text: Genuine products from all the top brands get delivered right to your doorstep. Our sleek, immersive design allows you to easily navigate between categories and brand stores so that you can find a wide selection of
+          - link "womenswear" [ref=e306] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/womenswear-clp
+          - text: ","
+          - link "menswear" [ref=e307] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/menswear-clp-new
+          - text: ","
+          - link "kidswear" [ref=e308] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/kids-clp
+          - text: ","
+          - link "footwear" [ref=e309] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/footwear-store-new
+          - text: ","
+          - link "watches" [ref=e310] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/watches/c-msh15
+          - text: ","
+          - link "accessories" [ref=e311] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/accessories/c-msh16
+          - text: ","
+          - link "footwear" [ref=e312] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/footwear/c-msh13
+          - text: ","
+          - link "watches" [ref=e313] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/watches/c-msh15
+          - text: and
+          - link "accessories" [ref=e314] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/accessories/c-msh16
+          - text: online. You can also check our great offers and get the best prices on various products across lifestyle, fashion, and more.
+        - 'heading "Online Shopping: Fast & convenient with the click of a button" [level=2] [ref=e315]'
+        - generic [ref=e317]: The upside of online shopping at
+        - text: Tata
+        - generic [ref=e318]: CLiQ
+        - text: FASHION
+        - generic [ref=e319]: online store, is that you'll save on time and most importantly money with Tata Cliq
+        - text: FASHION
+        - generic [ref=e320]: "offers. It's as simple as comparing products and prices online before making the right buy. What's more, you also have the option to pay for your favourite brands and products using our easy EMI options. Of course, you can buy and try - in the convenience of your home. Returns are easy too: We'll pick up your returns for free or you can also drop off the goods at the nearest brand store."
+        - 'heading "Tata CLiQ FASHION Shopping App: just a few clicks on Android & iOS" [level=2] [ref=e321]'
+        - generic [ref=e324]:
+          - text: Download the Android app from the
+          - link "Play Store" [ref=e325] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+          - text: or the iOS app from
+          - link "Apple App Store" [ref=e326] [cursor=pointer]:
+            - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+          - text: and get set to enjoy a range of benefits. Apart from the best deals, amazing offers and the latest styles online, the app also gives you the flexibility to shop at your convenience. Use the easy share options to share your shopping with your friends and family to ensure you're buying something perfect. With constant updates and a host of new features being introduced constantly, enjoy a shopping experience that you'll love.
+        - 'heading "Tata CLiQ FASHION: The most genuine place for Fashion and Lifestyle" [level=2] [ref=e327]'
+        - generic [ref=e330]:
+          - text: With an exclusive Brand Store for
+          - link "Westside Online" [ref=e331] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/westside/c-mbh11a00004
+          - text: we have most of your trendy shopping needs taken care of. Make Tata CLiQ
+        - text: FASHION
+        - generic [ref=e332]: your online shopping destination and get the best deals on your favourite brands, with 100% genuine products. Be it jewellery or makeup, you can count on Tata CLiQ
+        - text: FASHION
+        - generic [ref=e333]: for receiving only the most authentic products.

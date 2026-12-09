@@ -1,0 +1,524 @@
+- generic [ref=f14e3]:
+  - generic [ref=f14e7]:
+    - generic [ref=f14e8] [cursor=pointer]
+    - generic [ref=f14e9]:
+      - generic [ref=f14e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=f14e12]:
+          - button "Sign in / Sign Up" [ref=f14e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=f14e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=f14e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=f14e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=f14e18] [cursor=pointer]
+      - generic [ref=f14e19]:
+        - generic [ref=f14e20]:
+          - button "Categories" [ref=f14e22] [cursor=pointer]
+          - button "Brands" [ref=f14e24] [cursor=pointer]
+        - generic [ref=f14e31]:
+          - button "search" [ref=f14e32] [cursor=pointer]
+          - generic [ref=f14e36]:
+            - generic [ref=f14e37]:
+              - paragraph [ref=f14e38]: Search for
+              - generic [ref=f14e39]: Products
+              - generic [ref=f14e40]: Brands
+              - generic [ref=f14e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=f14e45]
+          - img "microphone" [ref=f14e47] [cursor=pointer]
+        - generic [ref=f14e48]:
+          - button "Alerts and Coupons" [ref=f14e49] [cursor=pointer]
+          - 'button "Go to Wishlist}" [ref=f14e50] [cursor=pointer]'
+          - button "Go to Cart" [ref=f14e51] [cursor=pointer]
+  - generic [ref=f14e53]:
+    - generic [ref=f14e54]:
+      - generic [ref=f14e55]:
+        - generic [ref=f14e57]:
+          - img "Skechers Men Sneakers" [ref=f14e59] [cursor=pointer]
+          - generic [ref=f14e60] [cursor=pointer]:
+            - img "Skechers Navy Sneakers" [ref=f14e61]
+            - button "View finer product details" [ref=f14e62]:
+              - generic [ref=f14e63]: Finer Details
+          - img "Skechers Men Navy Sneakers" [ref=f14e68] [cursor=pointer]
+          - img "Skechers Men Sneakers with Rubber Sole" [ref=f14e70] [cursor=pointer]
+          - img "Navy Sneakers for Men by Skechers" [ref=f14e72] [cursor=pointer]
+        - generic: 45% off
+      - generic [ref=f14e73]:
+        - generic [ref=f14e74]:
+          - navigation "breadcrumb" [ref=f14e75]:
+            - list [ref=f14e76]:
+              - listitem [ref=f14e77]:
+                - link "Home" [ref=f14e78] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f14e79]:
+                - link "Footwear" [ref=f14e80] [cursor=pointer]:
+                  - /url: /footwear/c-msh13
+              - listitem [ref=f14e81]:
+                - link "Men" [ref=f14e82] [cursor=pointer]:
+                  - /url: /men/c-msh1311
+              - listitem [ref=f14e83]:
+                - link "Sneakers" [ref=f14e84] [cursor=pointer]:
+                  - /url: /men-sneakers/c-msh1311115
+              - listitem "Skechers Men COURT BREAK - DOUBLE VENTED Casual Slip-Ins Shoe" [ref=f14e85]
+          - generic [ref=f14e88]:
+            - generic [ref=f14e89]:
+              - generic [ref=f14e90]:
+                - link [ref=f14e91]:
+                  - /url: https://www.tatacliq.com/skechers-men-court-break-double-vented-casual-slipins-shoe/p-mp000000023507480
+                  - heading "Skechers Men COURT BREAK - DOUBLE VENTED Casual Slip-Ins Shoe" [level=1] [ref=f14e93]
+                - button [ref=f14e94]:
+                  - button "Skechers" [ref=f14e95]
+              - generic [ref=f14e96]:
+                - generic [ref=f14e97]:
+                  - heading "₹4399" [level=3] [ref=f14e99]
+                  - generic [ref=f14e100]:
+                    - generic [ref=f14e101]: "MRP:"
+                    - generic [ref=f14e102]: ₹7999
+                    - generic [ref=f14e103]: 45% Off
+                - generic [ref=f14e104]: Inclusive of all taxes
+            - generic [ref=f14e106] [cursor=pointer]:
+              - generic [ref=f14e107]: 4.2 Rating & 2 Reviews
+              - generic [ref=f14e108]: "4.2"
+              - generic [ref=f14e113]: 11Ratings &2Reviews
+          - generic [ref=f14e115] [cursor=pointer]:
+            - generic [ref=f14e116]:
+              - img "Logo" [ref=f14e117]
+              - generic [ref=f14e118]: CLiQ Perks | Login to view your benefits
+            - img "chevron" [ref=f14e120]
+        - generic [ref=f14e122]:
+          - separator [ref=f14e123]
+          - text: EMI Starting from ₹155/month | Debit Card EMI Available
+          - generic [ref=f14e124] [cursor=pointer]: View plans
+          - separator [ref=f14e125]
+        - generic [ref=f14e127]:
+          - generic [ref=f14e128]: Get this for only ₹3519
+          - button "View Offers" [ref=f14e131] [cursor=pointer]
+        - generic [ref=f14e132]:
+          - generic [ref=f14e134]:
+            - generic [ref=f14e135]:
+              - heading "Colour :" [level=3] [ref=f14e136]
+              - heading "Navy" [level=4] [ref=f14e137]
+            - generic [ref=f14e138]:
+              - generic [ref=f14e141] [cursor=pointer]:
+                - img "Colour Variant" [ref=f14e142]
+                - generic [ref=f14e143]: Black colour
+              - generic [ref=f14e146] [cursor=pointer]:
+                - img "Colour Variant" [ref=f14e147]
+                - generic [ref=f14e148]: Cognac colour
+              - generic [ref=f14e151] [cursor=pointer]:
+                - img "Colour Variant" [ref=f14e152]
+                - generic [ref=f14e153]: Navy colour
+              - generic [ref=f14e156] [cursor=pointer]:
+                - img "Colour Variant" [ref=f14e157]
+                - generic [ref=f14e158]: White colour
+          - generic [ref=f14e161]:
+            - generic [ref=f14e162]:
+              - generic [ref=f14e163]: Select Size
+              - button "Size Guide" [ref=f14e164] [cursor=pointer]
+            - generic [ref=f14e165]:
+              - radio "UK/IND-6" [ref=f14e167] [cursor=pointer]
+              - radio "UK/IND-7" [ref=f14e171] [cursor=pointer]
+              - radio "UK/IND-8" [ref=f14e175] [cursor=pointer]
+              - radio "UK/IND-9" [ref=f14e179] [cursor=pointer]
+              - radio "UK/IND-10" [ref=f14e183] [cursor=pointer]
+              - radio "UK/IND-11" [ref=f14e187] [cursor=pointer]
+        - generic [ref=f14e192]:
+          - heading "Available Offers" [level=3] [ref=f14e194]
+          - list [ref=f14e195]:
+            - listitem [ref=f14e196]:
+              - img "Get 8% off" [ref=f14e198]
+              - generic [ref=f14e199]:
+                - generic [ref=f14e200]:
+                  - generic [ref=f14e201]: Get 8% off
+                  - button "more" [ref=f14e202] [cursor=pointer]
+                - generic [ref=f14e203]:
+                  - generic [ref=f14e204]: Offer Price
+                  - generic [ref=f14e205]: ₹3959
+                - generic [ref=f14e206]:
+                  - generic [ref=f14e207]:
+                    - text: "Use Code:"
+                    - generic [ref=f14e208]:
+                      - text: CLIQDEAL
+                      - generic [ref=f14e209]: "|"
+                  - generic [ref=f14e210]: "Min Purchase: ₹2399"
+            - listitem [ref=f14e211]:
+              - img "Flat Rs.400 Off" [ref=f14e213]
+              - generic [ref=f14e214]:
+                - generic [ref=f14e215]:
+                  - generic [ref=f14e216]: Flat Rs.400 Off
+                  - button "more" [ref=f14e217] [cursor=pointer]
+                - generic [ref=f14e218]:
+                  - generic [ref=f14e219]: Offer Price
+                  - generic [ref=f14e220]: ₹3999
+                - generic [ref=f14e221]:
+                  - generic [ref=f14e222]:
+                    - text: "Use Code:"
+                    - generic [ref=f14e223]:
+                      - text: NEW400
+                      - generic [ref=f14e224]: "|"
+                  - generic [ref=f14e225]: "Min Purchase: ₹2599"
+            - listitem [ref=f14e226]:
+              - img "Flat 10% OFF. Applying this coupon makes eligible products non-returnable, exchange allowed." [ref=f14e228]
+              - generic [ref=f14e229]:
+                - generic [ref=f14e230]:
+                  - generic [ref=f14e231]: Flat 10% OFF. Applying this coupon makes eligible products non-returnable, exchange allowed.
+                  - button "more" [ref=f14e232] [cursor=pointer]
+                - generic [ref=f14e233]:
+                  - generic [ref=f14e234]: Offer Price
+                  - generic [ref=f14e235]: ₹3959
+                - generic [ref=f14e236]:
+                  - generic [ref=f14e237]:
+                    - text: "Use Code:"
+                    - generic [ref=f14e238]:
+                      - text: NORETURN
+                      - generic [ref=f14e239]: "|"
+                  - generic [ref=f14e240]: "Min Purchase: ₹1999"
+            - listitem [ref=f14e241]:
+              - img "Get 10% Discount on AU Bank Credit Cards" [ref=f14e243]
+              - generic [ref=f14e244]:
+                - generic [ref=f14e245]:
+                  - generic [ref=f14e246]: Get 10% Discount on AU Bank Credit Cards
+                  - button "more" [ref=f14e247] [cursor=pointer]
+                - generic [ref=f14e248]:
+                  - generic [ref=f14e249]: Offer Price
+                  - generic [ref=f14e250]: ₹3959
+                - generic [ref=f14e251]:
+                  - generic [ref=f14e252]:
+                    - text: "Use Code:"
+                    - generic [ref=f14e253]:
+                      - text: AUTCF
+                      - generic [ref=f14e254]: "|"
+                  - generic [ref=f14e255]: "Min Purchase: ₹3000"
+          - generic [ref=f14e256] [cursor=pointer]: See 4 More Offers
+        - generic [ref=f14e257]:
+          - generic [ref=f14e260]:
+            - paragraph [ref=f14e261]: Ship To
+            - generic [ref=f14e262]:
+              - textbox "Pincode Field" [ref=f14e268]: 110001, Delhi
+              - generic [ref=f14e269]: Change Pincode
+          - generic [ref=f14e272]:
+            - generic [ref=f14e273]:
+              - generic [ref=f14e283]:
+                - text: Delivery by
+                - generic [ref=f14e284]: 14th Dec
+              - generic [ref=f14e293]:
+                - generic [ref=f14e294]: Cash on Delivery
+                - generic [ref=f14e295]: "| Available"
+            - generic [ref=f14e304]:
+              - generic [ref=f14e305]: 7 Days Return and Replacement available
+              - generic [ref=f14e307] [cursor=pointer]: "| Know More"
+        - generic [ref=f14e308]: Sold By 1 LSD Lifestyles Pvt Ltd
+        - generic [ref=f14e318]:
+          - button "Product Details accordian" [ref=f14e319]:
+            - heading "Product Details" [level=2] [ref=f14e321] [cursor=pointer]
+            - generic [ref=f14e323]: accordian
+          - generic [ref=f14e324]:
+            - generic [ref=f14e325]: Push the boundaries in these sneakers from Skechers. Its premium-quality upper is both stylish and scores high on comfort. The rubber sole ensures optimum surface traction. It comes with a hands-free Skechers Slip-ins molded heel panel, stretch laces and a cushioned Skechers Air-Cooled Memory Foam insole.
+            - generic [ref=f14e326]:
+              - generic [ref=f14e327]:
+                - generic [ref=f14e328]: Sole Material
+                - generic [ref=f14e329]: Rubber
+              - generic [ref=f14e330]:
+                - generic [ref=f14e331]: Color Family
+                - generic [ref=f14e332]: Navy
+          - generic [ref=f14e334]:
+            - text: Push the boundaries in these sneakers from Skechers. Its premium-quality upper is both stylish and scores high on comfort. The rubber sole ensures optimum surface traction. It comes with a hands-free Skechers Slip-ins molded heel panel, stretch laces and a cushioned Skechers Air-Cooled Memory Foam insole.
+            - generic [ref=f14e335]:
+              - generic [ref=f14e336]:
+                - generic [ref=f14e337]: Sole Material
+                - generic [ref=f14e338]: Rubber
+              - generic [ref=f14e339]:
+                - generic [ref=f14e340]: Color Family
+                - generic [ref=f14e341]: Navy
+              - generic [ref=f14e342]:
+                - generic [ref=f14e343]: Upper Material
+                - generic [ref=f14e344]: Synthetic
+              - generic [ref=f14e345]:
+                - generic [ref=f14e346]: Net Quantity
+                - generic [ref=f14e347]: "1"
+        - generic [ref=f14e353] [cursor=pointer]:
+          - generic [ref=f14e354]: More Product Information
+          - generic [ref=f14e355]: Manufacturing, Packaging & Import info
+        - generic [ref=f14e360]:
+          - paragraph [ref=f14e361]: Customers thought the product's fit was
+          - generic [ref=f14e362]:
+            - paragraph [ref=f14e364]: As expected (98%)
+            - paragraph [ref=f14e368]: Too tight (2%)
+            - paragraph [ref=f14e372]: Too loose (0%)
+        - heading "From The Brand" [level=2] [ref=f14e375]
+        - generic [ref=f14e377]:
+          - generic [ref=f14e378]:
+            - img "Skechers" [ref=f14e380]
+            - generic [ref=f14e381]: Skechers
+          - generic [ref=f14e382]: Skechers
+          - button "Visit Store" [ref=f14e383] [cursor=pointer]
+        - generic [ref=f14e385]:
+          - button "Share" [ref=f14e388] [cursor=pointer]:
+            - button "Share" [ref=f14e389]
+          - button "Wishlist" [ref=f14e390]
+          - button "Add To Bag" [ref=f14e396] [cursor=pointer]
+    - generic [ref=f14e406]:
+      - generic [ref=f14e407]:
+        - heading "More From Skechers" [level=2] [ref=f14e408]
+        - link "View All Products" [ref=f14e410] [cursor=pointer]:
+          - /url: /search/?q=:relevance:inStockFlag:true:category:MSH1311115:brand:MBH13F00073&from=viewall
+      - generic [ref=f14e413]:
+        - generic [ref=f14e415] [cursor=pointer]
+        - group "more_from_brand" [ref=f14e416]:
+          - generic [ref=f14e417]:
+            - generic "Slide 1 of 10" [ref=f14e418]:
+              - link "Skechers Men's UNO - STAND ON AIR Red Casual Sneakers" [ref=f14e419] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-uno-stand-on-air-red-casual-sneakers/p-mp000000023507745
+                - generic [ref=f14e420]:
+                  - generic [ref=f14e421]: UNO
+                  - generic [ref=f14e429]:
+                    - heading "Skechers Men's UNO - STAND ON AIR Red Casual Sneakers" [level=3] [ref=f14e431]
+                    - generic [ref=f14e432]:
+                      - heading "₹6999.00" [level=3] [ref=f14e434]
+                      - generic [ref=f14e435]:
+                        - generic [ref=f14e436]: "4.3"
+                        - generic [ref=f14e440]: (116)
+                - link "Skechers Men's UNO - STAND ON AIR Red Casual Sneakers":
+                  - /url: /skechers-mens-uno-stand-on-air-red-casual-sneakers/p-mp000000023507745
+            - generic "Slide 2 of 10" [ref=f14e441]:
+              - link "Skechers Mens D'LUX VAPOR - GALLOR Black & Charcoal Lace Up Casual Sneakers" [ref=f14e442] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-dlux-vapor-gallor-black-charcoal-lace-up-casual-sneakers/p-mp000000031227459
+                - generic [ref=f14e451]:
+                  - heading "Skechers Mens D'LUX VAPOR - GALLOR Black & Charcoal Lace Up Casual Sneakers" [level=3] [ref=f14e453]
+                  - generic [ref=f14e454]:
+                    - heading "₹6399.00" [level=3] [ref=f14e456]
+                    - generic [ref=f14e457]: ₹7999.00
+                    - generic [ref=f14e459]: 20% off
+                - link "Skechers Mens D'LUX VAPOR - GALLOR Black & Charcoal Lace Up Casual Sneakers":
+                  - /url: /skechers-mens-dlux-vapor-gallor-black-charcoal-lace-up-casual-sneakers/p-mp000000031227459
+            - generic "Slide 3 of 10" [ref=f14e460]:
+              - link "Skechers Men's Sport Court 92 Black Sneakers" [ref=f14e461] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-sport-court-92-black-sneakers/p-mp000000031406471
+                - generic [ref=f14e470]:
+                  - heading "Skechers Men's Sport Court 92 Black Sneakers" [level=3] [ref=f14e472]
+                  - heading "₹4999.00" [level=3] [ref=f14e475]
+                - link "Skechers Men's Sport Court 92 Black Sneakers":
+                  - /url: /skechers-mens-sport-court-92-black-sneakers/p-mp000000031406471
+            - generic "Slide 4 of 10" [ref=f14e476]:
+              - link "Skechers Men's Modern Cool Grey Sneakers" [ref=f14e477] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-modern-cool-grey-sneakers/p-mp000000031406396
+                - generic [ref=f14e486]:
+                  - heading "Skechers Men's Modern Cool Grey Sneakers" [level=3] [ref=f14e488]
+                  - generic [ref=f14e489]:
+                    - heading "₹3249.00" [level=3] [ref=f14e491]
+                    - generic [ref=f14e492]: ₹4999.00
+                    - generic [ref=f14e494]: 35% off
+                - link "Skechers Men's Modern Cool Grey Sneakers":
+                  - /url: /skechers-mens-modern-cool-grey-sneakers/p-mp000000031406396
+            - generic "Slide 5 of 10" [ref=f14e495]:
+              - link "Skechers Men's Koopa White Sneakers" [ref=f14e496] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-koopa-white-sneakers/p-mp000000031406431
+                - generic [ref=f14e505]:
+                  - heading "Skechers Men's Koopa White Sneakers" [level=3] [ref=f14e507]
+                  - generic [ref=f14e508]:
+                    - heading "₹2799.00" [level=3] [ref=f14e510]
+                    - generic [ref=f14e511]: ₹6999.00
+                    - generic [ref=f14e513]: 60% off
+                - link "Skechers Men's Koopa White Sneakers":
+                  - /url: /skechers-mens-koopa-white-sneakers/p-mp000000031406431
+            - generic "Slide 6 of 10" [ref=f14e514]:
+              - link "Skechers Men's Bobs Skillz Fully Vital Black Sneakers" [ref=f14e515] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-bobs-skillz-fully-vital-black-sneakers/p-mp000000031957734
+                - generic [ref=f14e516]:
+                  - generic [ref=f14e517]: New
+                  - generic [ref=f14e525]:
+                    - heading "Skechers Men's Bobs Skillz Fully Vital Black Sneakers" [level=3] [ref=f14e527]
+                    - heading "₹5999.00" [level=3] [ref=f14e530]
+                - link "Skechers Men's Bobs Skillz Fully Vital Black Sneakers":
+                  - /url: /skechers-mens-bobs-skillz-fully-vital-black-sneakers/p-mp000000031957734
+            - generic "Slide 7 of 10" [ref=f14e531]:
+              - link "Skechers Men's Summits Black Sneakers" [ref=f14e532] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-summits-black-sneakers/p-mp000000031080420
+                - generic [ref=f14e541]:
+                  - heading "Skechers Men's Summits Black Sneakers" [level=3] [ref=f14e543]
+                  - generic [ref=f14e544]:
+                    - heading "₹2749.00" [level=3] [ref=f14e546]
+                    - generic [ref=f14e547]: ₹4999.00
+                    - generic [ref=f14e549]: 45% off
+                - link "Skechers Men's Summits Black Sneakers":
+                  - /url: /skechers-mens-summits-black-sneakers/p-mp000000031080420
+            - generic "Slide 8 of 10" [ref=f14e550]:
+              - link "Skechers Men's Bobs Skillz Fully Vital Gray Sneakers" [ref=f14e551] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-bobs-skillz-fully-vital-gray-sneakers/p-mp000000031957778
+                - generic [ref=f14e552]:
+                  - generic [ref=f14e553]: New
+                  - generic [ref=f14e561]:
+                    - heading "Skechers Men's Bobs Skillz Fully Vital Gray Sneakers" [level=3] [ref=f14e563]
+                    - heading "₹5999.00" [level=3] [ref=f14e566]
+                - link "Skechers Men's Bobs Skillz Fully Vital Gray Sneakers":
+                  - /url: /skechers-mens-bobs-skillz-fully-vital-gray-sneakers/p-mp000000031957778
+            - generic "Slide 9 of 10" [ref=f14e567]:
+              - link "Skechers Men's Dynamight Navy & Lime Sneakers" [ref=f14e568] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-dynamight-navy-lime-sneakers/p-mp000000028195408
+                - generic [ref=f14e577]:
+                  - heading "Skechers Men's Dynamight Navy & Lime Sneakers" [level=3] [ref=f14e579]
+                  - generic [ref=f14e580]:
+                    - heading "₹3359.00" [level=3] [ref=f14e582]
+                    - generic [ref=f14e583]: ₹4799.00
+                    - generic [ref=f14e585]: 30% off
+                    - generic [ref=f14e586]:
+                      - generic [ref=f14e587]: "4.4"
+                      - generic [ref=f14e591]: (145)
+                - link "Skechers Men's Dynamight Navy & Lime Sneakers":
+                  - /url: /skechers-mens-dynamight-navy-lime-sneakers/p-mp000000028195408
+            - generic "Slide 10 of 10" [ref=f14e592]:
+              - link "Skechers Men's Koopa Snow White Sneakers" [ref=f14e593] [cursor=pointer]:
+                - /url: https://www.tatacliq.com/skechers-mens-koopa-snow-white-sneakers/p-mp000000031407020
+                - generic [ref=f14e602]:
+                  - heading "Skechers Men's Koopa Snow White Sneakers" [level=3] [ref=f14e604]
+                  - generic [ref=f14e605]:
+                    - heading "₹2799.00" [level=3] [ref=f14e607]
+                    - generic [ref=f14e608]: ₹6999.00
+                    - generic [ref=f14e610]: 60% off
+                - link "Skechers Men's Koopa Snow White Sneakers":
+                  - /url: /skechers-mens-koopa-snow-white-sneakers/p-mp000000031407020
+  - generic [ref=f14e611]:
+    - generic [ref=f14e612]:
+      - img "Tata Trust" [ref=f14e615]
+      - generic [ref=f14e618]:
+        - generic [ref=f14e623]:
+          - generic [ref=f14e624]: Let us Know how you feel
+          - generic [ref=f14e625]: It’ll only take 2 minutes
+        - button "Give Feedback" [ref=f14e627] [cursor=pointer]
+    - generic [ref=f14e629]:
+      - generic [ref=f14e630]:
+        - generic [ref=f14e631]: Tata MarketPlace
+        - link "About Us" [ref=f14e632] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/aboutus
+        - link "Careers" [ref=f14e633] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/careers
+        - link "Terms of Use" [ref=f14e634] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/terms-of-use
+        - link "Privacy Policy" [ref=f14e635] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/privacy-policy
+        - link "Affiliates" [ref=f14e636] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/affiliates
+        - link "Sitemap" [ref=f14e637] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/sitemap
+        - link "Blog" [ref=f14e638] [cursor=pointer]:
+          - /url: https://blog.tatacliq.com/
+      - generic [ref=f14e639]:
+        - generic [ref=f14e640]: Customer Service
+        - link "Shopping" [ref=f14e641] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/shopping-faq
+        - link "Offers & Promotions" [ref=f14e642] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+        - link "Payments" [ref=f14e643] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/payments-faq
+        - link "Cancellation" [ref=f14e644] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/cancellation-faq
+        - link "Returns & Refunds" [ref=f14e645] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/returns-faq
+        - link "Returns Policy" [ref=f14e646] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/returns-policy
+        - link "Electronics Return Policy" [ref=f14e647] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/electronics-return-policy
+        - link "Contact Us" [ref=f14e648] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/contactus
+        - link "Reviews Guidelines" [ref=f14e649] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/reviews-guidelines
+        - link "Home & Furniture Return Policy" [ref=f14e650] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/furniture-return-policy
+        - link "Replacement Policy" [ref=f14e651] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+      - generic [ref=f14e652]:
+        - generic [ref=f14e653]: My Tata CLiQ
+        - link "My Account" [ref=f14e654] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/my-account
+        - link "My Orders" [ref=f14e655] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/my-account/orders
+        - link "My Shopping Bag" [ref=f14e656] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/cart
+        - link "My Wishlist" [ref=f14e657] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/wishlist
+    - generic [ref=f14e660]:
+      - generic [ref=f14e661]:
+        - generic [ref=f14e662]: Download App
+        - link "Download App" [ref=f14e663] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=f14e667] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=f14e671]:
+        - link "Social Media Links" [ref=f14e672] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=f14e676] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=f14e680] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=f14e684] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=f14e688] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=f14e692]: © 2026 Tata CLiQ | All rights reserved
+    - generic [ref=f14e693]:
+      - heading "Online Fashion & Lifestyle Shopping for Women, Men & Kids in India - Tata CLiQ" [level=2]
+      - generic [ref=f14e694]:
+        - 'heading "Tata CLiQ FASHION: Shop Online with India''s most trusted destination" [level=2] [ref=f14e695]'
+        - generic [ref=f14e698]:
+          - text: Genuine products from all the top brands get delivered right to your doorstep. Our sleek, immersive design allows you to easily navigate between categories and brand stores so that you can find a wide selection of
+          - link "womenswear" [ref=f14e699] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/womenswear-clp
+          - text: ","
+          - link "menswear" [ref=f14e700] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/menswear-clp-new
+          - text: ","
+          - link "kidswear" [ref=f14e701] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/kids-clp
+          - text: ","
+          - link "footwear" [ref=f14e702] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/footwear-store-new
+          - text: ","
+          - link "watches" [ref=f14e703] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/watches/c-msh15
+          - text: ","
+          - link "accessories" [ref=f14e704] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/accessories/c-msh16
+          - text: ","
+          - link "footwear" [ref=f14e705] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/footwear/c-msh13
+          - text: ","
+          - link "watches" [ref=f14e706] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/watches/c-msh15
+          - text: and
+          - link "accessories" [ref=f14e707] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/accessories/c-msh16
+          - text: online. You can also check our great offers and get the best prices on various products across lifestyle, fashion, and more.
+        - 'heading "Online Shopping: Fast & convenient with the click of a button" [level=2] [ref=f14e708]'
+        - generic [ref=f14e710]: The upside of online shopping at
+        - text: Tata
+        - generic [ref=f14e711]: CLiQ
+        - text: FASHION
+        - generic [ref=f14e712]: online store, is that you'll save on time and most importantly money with Tata Cliq
+        - text: FASHION
+        - generic [ref=f14e713]: "offers. It's as simple as comparing products and prices online before making the right buy. What's more, you also have the option to pay for your favourite brands and products using our easy EMI options. Of course, you can buy and try - in the convenience of your home. Returns are easy too: We'll pick up your returns for free or you can also drop off the goods at the nearest brand store."
+        - 'heading "Tata CLiQ FASHION Shopping App: just a few clicks on Android & iOS" [level=2] [ref=f14e714]'
+        - generic [ref=f14e717]:
+          - text: Download the Android app from the
+          - link "Play Store" [ref=f14e718] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+          - text: or the iOS app from
+          - link "Apple App Store" [ref=f14e719] [cursor=pointer]:
+            - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+          - text: and get set to enjoy a range of benefits. Apart from the best deals, amazing offers and the latest styles online, the app also gives you the flexibility to shop at your convenience. Use the easy share options to share your shopping with your friends and family to ensure you're buying something perfect. With constant updates and a host of new features being introduced constantly, enjoy a shopping experience that you'll love.
+        - 'heading "Tata CLiQ FASHION: The most genuine place for Fashion and Lifestyle" [level=2] [ref=f14e720]'
+        - generic [ref=f14e723]:
+          - text: With an exclusive Brand Store for
+          - link "Westside Online" [ref=f14e724] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/westside/c-mbh11a00004
+          - text: we have most of your trendy shopping needs taken care of. Make Tata CLiQ
+        - text: FASHION
+        - generic [ref=f14e725]: your online shopping destination and get the best deals on your favourite brands, with 100% genuine products. Be it jewellery or makeup, you can count on Tata CLiQ
+        - text: FASHION
+        - generic [ref=f14e726]: for receiving only the most authentic products.
