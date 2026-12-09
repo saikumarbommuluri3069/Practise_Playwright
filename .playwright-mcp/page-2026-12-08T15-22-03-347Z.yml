@@ -1,0 +1,157 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=e12]:
+          - button "Sign in / Sign Up" [ref=e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - button "Categories" [ref=e22] [cursor=pointer]
+          - button "Brands" [ref=e24] [cursor=pointer]
+        - generic [ref=e31]:
+          - button "search" [ref=e32] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - paragraph [ref=e38]: Search for
+              - generic [ref=e39]: Products
+              - generic [ref=e40]: Brands
+              - generic [ref=e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=e45]
+        - generic [ref=e46]:
+          - 'button "Go to Wishlist}" [ref=e47] [cursor=pointer]'
+          - button "Go to Cart" [ref=e48] [cursor=pointer]
+  - generic [ref=e67]:
+    - img "Tata Trust" [ref=e71]
+    - generic [ref=e76]:
+      - heading "Tata CLiQ Offerings" [level=1] [ref=e77]
+      - link "Watches for Men" [ref=e78] [cursor=pointer]:
+        - /url: /watches-men/c-msh1500
+      - text: "|"
+      - link "Campus Shoes" [ref=e79] [cursor=pointer]:
+        - /url: /campus/c-mbh13b10665/page-1
+      - text: "|"
+      - link "Sandals for Men" [ref=e80] [cursor=pointer]:
+        - /url: /men-sandals-floaters/c-msh1311127
+      - text: "|"
+      - link "Sneakers for Men" [ref=e81] [cursor=pointer]:
+        - /url: /men-sneakers/c-msh1311115
+      - text: "|"
+      - link "Reebok Shoes" [ref=e82] [cursor=pointer]:
+        - /url: /reebok/c-mbh13a00099
+      - text: "|"
+      - link "Cotton Kurtis" [ref=e83] [cursor=pointer]:
+        - /url: /womens-clothing-ethnic-wear-kurtis-kurtas/c-msh1012100
+      - text: "|"
+      - link "Woodland Shoes" [ref=e84] [cursor=pointer]:
+        - /url: /woodland/c-mbh13f00086
+      - text: "|"
+      - link "Jumpsuits" [ref=e85] [cursor=pointer]:
+        - /url: /womens-clothing-western-wear-jumpsuits/c-msh1016108
+      - text: "|"
+      - link "Allen Solly" [ref=e86] [cursor=pointer]:
+        - /url: /allen-solly/c-mbh11a00023
+      - text: "|"
+      - link "Sparx Shoes" [ref=e87] [cursor=pointer]:
+        - /url: /sparx/c-mbh13f00116
+      - text: "|"
+      - link "Gold Rings" [ref=e88] [cursor=pointer]:
+        - /url: /jewellery-gold-rings/c-msh2012111
+      - text: "|"
+      - link "Formal Shoes for Men" [ref=e89] [cursor=pointer]:
+        - /url: /men-formal/c-msh1311112
+      - text: "|"
+      - link "Sports Shoes for Men" [ref=e90] [cursor=pointer]:
+        - /url: /men-sports-shoes/c-msh1311128
+      - text: "|"
+      - link "Wallets for Men" [ref=e91] [cursor=pointer]:
+        - /url: /accessories-mens-bags-wallets/c-msh1604000
+      - text: "|"
+      - link "Ladies Watches" [ref=e92] [cursor=pointer]:
+        - /url: /watches-women/c-msh1501
+      - text: "|"
+      - link "Trolley Bags" [ref=e93] [cursor=pointer]:
+        - /url: /accessories-mens-bags-luggage-trolley/c-msh1604007
+      - text: "|"
+      - link "Handbags for Women" [ref=e94] [cursor=pointer]:
+        - /url: /accessories-women-bags/c-msh1600
+      - text: "|"
+      - link "Sling Bags for Women" [ref=e95] [cursor=pointer]:
+        - /url: /accessories-women-bags-sling-bags/c-msh1600000
+      - text: "|"
+      - link "Casual Shoes for Men" [ref=e96] [cursor=pointer]:
+        - /url: /men-casual/c-msh1311113
+      - text: "|"
+      - link "Boots for Men" [ref=e97] [cursor=pointer]:
+        - /url: /men-boots/c-msh1311114
+      - text: "|"
+      - link "Digital Watches" [ref=e98] [cursor=pointer]:
+        - /url: /watches-men-digital/c-msh1500001
+      - text: "|"
+      - link "Sonata Watches" [ref=e99] [cursor=pointer]:
+        - /url: /sonata/c-mbh15w00181/page-1
+      - text: "|"
+      - link "Sneakers for Women" [ref=e100] [cursor=pointer]:
+        - /url: /footwear-women-sneakers/c-msh1310115
+      - text: "|"
+      - link "Running Shoes" [ref=e101] [cursor=pointer]:
+        - /url: /men-sports-shoes-running/c-msh1311128100
+      - text: "|"
+      - link "Puma Shoes" [ref=e102] [cursor=pointer]:
+        - /url: /puma/c-mbh13a00168
+      - text: "|"
+      - link "Boots for Women" [ref=e103] [cursor=pointer]:
+        - /url: /footwear-women-boots/c-msh1310114
+      - text: "|"
+      - link "Skechers" [ref=e104] [cursor=pointer]:
+        - /url: /skechers/c-mbh13f00073
+      - text: "|"
+      - link "Malabargold" [ref=e105] [cursor=pointer]:
+        - /url: /malabar-gold-and-diamonds/c-mbh19b10147/page-1
+      - text: "|"
+      - link "Fabindia" [ref=e106] [cursor=pointer]:
+        - /url: /fabindia/c-mbh11a00198
+      - text: "|"
+      - link "Utsa" [ref=e107] [cursor=pointer]:
+        - /url: /utsa/c-mbh11a00191
+      - text: "|"
+      - link "Vark" [ref=e108] [cursor=pointer]:
+        - /url: /vark/c-mbh11a00269/page-1
+      - text: "|"
+      - link "Gia" [ref=e109] [cursor=pointer]:
+        - /url: /gia/c-mbh11a00187/page-1
+      - text: "|"
+      - link "LOV" [ref=e110] [cursor=pointer]:
+        - /url: /lov/c-mbh11a00177/page-1
+      - text: "|"
+      - link "Sitemap" [ref=e111] [cursor=pointer]:
+        - /url: /sitemap
+      - text: "|"
+      - link "Mens sports" [ref=e112] [cursor=pointer]:
+        - /url: /sports-wear/c-msh1118
+      - text: "|"
+      - link "Mens formal" [ref=e113] [cursor=pointer]:
+        - /url: /formal-wear/c-msh1117
+      - text: "|"
+      - link "Mens casual" [ref=e114] [cursor=pointer]:
+        - /url: /casual-wear/c-msh1116
+      - text: "|"
+      - link "Mens innerwear" [ref=e115] [cursor=pointer]:
+        - /url: mens-clothing-inner-nightwear/c-msh1114
+    - generic [ref=e116]: © 2026 Tata CLiQ | All rights reserved
+    - generic:
+      - heading "Online Fashion & Lifestyle Shopping for Women, Men & Kids in India - Tata CLiQ" [level=2]

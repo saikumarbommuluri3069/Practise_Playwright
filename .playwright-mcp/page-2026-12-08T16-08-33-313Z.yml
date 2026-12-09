@@ -1,0 +1,119 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e7]:
+      - generic [ref=e8] [cursor=pointer]
+      - button "My account menu" [ref=e838] [cursor=pointer]
+    - generic [ref=e839]:
+      - generic [ref=e843]:
+        - generic [ref=e844]: My Bag
+        - generic [ref=e845]:
+          - generic [ref=e847]:
+            - generic [ref=e850]:
+              - img "percentageIcon" [ref=e852]
+              - text: Get this order at
+              - generic [ref=e853]: ₹7999
+              - generic [ref=e854]:
+                - generic [ref=e855]: ₹4428
+                - text: only!
+            - generic [ref=e858]:
+              - img "deliveryIcon" [ref=e860]
+              - generic [ref=e861]: Review your cart summary for the final amount and any eligible shipping discounts.
+          - generic [ref=e864]:
+            - img "No Image" [ref=e870] [cursor=pointer]
+            - generic [ref=e871]:
+              - generic [ref=e873]:
+                - generic [ref=e874]: Skechers Men COURT BREAK - DOUBLE VENTED Casual Slip-Ins Shoe
+                - generic [ref=e875]:
+                  - generic [ref=e876]: ₹4399.00
+                  - generic [ref=e877]: ₹7999.00
+                  - generic [ref=e878]: ₹3600.00 Off
+                - generic [ref=e879]: "Color: Navy"
+              - generic [ref=e882]:
+                - generic [ref=e883]: 7 Days Return & Replacement
+                - generic [ref=e898]:
+                  - text: Delivery by
+                  - generic [ref=e899]: 14th Dec
+              - generic [ref=e900]:
+                - generic [ref=e902] [cursor=pointer]:
+                  - generic [ref=e903]: Size
+                  - generic [ref=e904]: UK/IND-6
+                - generic [ref=e909] [cursor=pointer]:
+                  - generic [ref=e910]: Qty
+                  - generic [ref=e911]: "1"
+              - generic [ref=e916]:
+                - button "Save to wishlist" [ref=e918] [cursor=pointer]
+                - button "Remove" [ref=e923] [cursor=pointer]
+        - generic [ref=e925]:
+          - generic [ref=e926]:
+            - generic [ref=e927]:
+              - text: Deliver To
+              - button "Change" [ref=e928] [cursor=pointer]
+            - generic [ref=e929]:
+              - text: 110001, Delhi
+              - button "Log In to Select/Add Address" [ref=e931] [cursor=pointer]
+          - button "Check for Coupons" [ref=e936] [cursor=pointer]
+          - generic [ref=e948]:
+            - generic [ref=e949]:
+              - generic [ref=e950]:
+                - generic [ref=e951] [cursor=pointer]: Bag Total
+                - generic [ref=e952] [cursor=pointer]: ₹7999.00
+              - generic [ref=e953]:
+                - generic [ref=e954] [cursor=pointer]: Processing Fee
+                - generic [ref=e955]:
+                  - generic [ref=e956]: ₹99.00
+                  - text: ₹29.00
+              - generic [ref=e957]:
+                - generic [ref=e958]:
+                  - generic [ref=e959] [cursor=pointer]: See how this is calculated
+                  - link "Know More" [ref=e962] [cursor=pointer]:
+                    - /url: https://www.tatacliq.com/know-more
+                - generic [ref=e964]:
+                  - generic [ref=e965]:
+                    - generic [ref=e966]: Platform Fee
+                    - generic [ref=e967]: ₹29.00
+                  - generic [ref=e968]:
+                    - generic [ref=e969]: Shipping Fee
+                    - generic [ref=e970]: FREE
+                  - generic [ref=e972]:
+                    - generic [ref=e973]: Packaging Fee
+                    - generic [ref=e974]: FREE
+              - generic [ref=e975]:
+                - generic [ref=e976] [cursor=pointer]: Bag Subtotal
+                - generic [ref=e977] [cursor=pointer]: ₹8028.00
+              - generic [ref=e978]:
+                - generic [ref=e979] [cursor=pointer]: Product Discount(s)
+                - generic [ref=e980] [cursor=pointer]: "-₹3600.00"
+              - generic [ref=e981]: You will save ₹3600.00 on this order
+            - generic [ref=e983] [cursor=pointer]:
+              - generic [ref=e984]:
+                - img "Logo" [ref=e985]
+                - generic [ref=e986]: CLiQ Perks | Login to view your benefits
+              - img "chevron" [ref=e988]
+            - generic [ref=e989]:
+              - generic [ref=e990]:
+                - generic [ref=e991] [cursor=pointer]: Total
+                - generic [ref=e992]: ₹ 4428
+              - button "Checkout" [ref=e994] [cursor=pointer]
+          - generic [ref=e996]: Safe and secure payments. Easy returns. 100% Authentic products.
+      - generic [ref=e998]:
+        - generic [ref=e1012]:
+          - generic [ref=e1013]: SSL SECURED PAYMENT
+          - generic [ref=e1014]: Your information is protected by 256-bit SSL encryption
+        - generic [ref=e1015]: Need Help ?Contact Us|FAQ
+  - generic [ref=e1023]:
+    - generic [ref=e1024]: Select Size:UK/IND-6
+    - generic [ref=e1025]:
+      - generic [ref=e1026] [cursor=pointer]: UK/IND-6
+      - generic [ref=e1027] [cursor=pointer]: UK/IND-7
+      - generic [ref=e1028] [cursor=pointer]: UK/IND-8
+      - generic [ref=e1029] [cursor=pointer]: UK/IND-9
+      - generic [ref=e1030] [cursor=pointer]: UK/IND-10
+      - generic [ref=e1031] [cursor=pointer]: UK/IND-11
+    - generic [ref=e1033]: "Select Quantity: 1"
+    - generic [ref=e1035]:
+      - generic [ref=e1036] [cursor=pointer]: "1"
+      - generic [ref=e1037] [cursor=pointer]: "2"
+      - generic [ref=e1038] [cursor=pointer]: "3"
+      - generic [ref=e1039] [cursor=pointer]: "4"
+      - generic [ref=e1040] [cursor=pointer]: "5"
+    - button "Done" [ref=e1041] [cursor=pointer]

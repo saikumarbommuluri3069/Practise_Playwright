@@ -1,0 +1,441 @@
+- generic [ref=f15e1]:
+  - generic [ref=f15e3]:
+    - generic [ref=f15e7]:
+      - generic [ref=f15e8] [cursor=pointer]
+      - generic [ref=f15e9]:
+        - generic [ref=f15e10]:
+          - link "Tata CLiQ Luxury":
+            - /url: https://luxury.tatacliq.com/
+          - generic [ref=f15e12]:
+            - button "Sign in / Sign Up" [ref=f15e14] [cursor=pointer]
+            - link "Track Orders":
+              - /url: /my-account/orders
+              - button "Track Orders" [ref=f15e15] [cursor=pointer]
+            - link "CLiQ Care":
+              - /url: /my-account/cliq-care
+              - button "CLiQ Care" [ref=f15e16] [cursor=pointer]
+            - link "Gift Card":
+              - /url: /gift-cards
+              - button "Gift Card" [ref=f15e17] [cursor=pointer]
+            - link "CLiQ Cash":
+              - /url: /my-account/cliq-cash
+              - button "CLiQ Cash" [ref=f15e18] [cursor=pointer]
+        - generic [ref=f15e19]:
+          - generic [ref=f15e20]:
+            - button "Categories" [ref=f15e22] [cursor=pointer]
+            - button "Brands" [ref=f15e24] [cursor=pointer]
+          - generic [ref=f15e31]:
+            - button "search" [ref=f15e32] [cursor=pointer]
+            - generic [ref=f15e36]:
+              - generic [ref=f15e37]:
+                - paragraph [ref=f15e38]: Search for
+                - generic [ref=f15e39]: Products
+                - generic [ref=f15e40]: Brands
+                - generic [ref=f15e41]: Categories
+              - searchbox "Search for Products, Brands, Categories and more..." [ref=f15e45]
+            - img "microphone" [ref=f15e47] [cursor=pointer]
+          - generic [ref=f15e48]:
+            - button "Alerts and Coupons" [ref=f15e49] [cursor=pointer]
+            - 'button "Go to Wishlist}" [ref=f15e50] [cursor=pointer]'
+            - button "Go to Cart" [ref=f15e51] [cursor=pointer]
+    - generic [ref=f15e53]:
+      - generic [ref=f15e54]:
+        - generic [ref=f15e57]:
+          - img "Women's Clothing Western wear Jackets & Blazers by LOV" [ref=f15e59] [cursor=pointer]
+          - generic [ref=f15e60] [cursor=pointer]:
+            - img "Women's Clothing LOV Tan Jackets & Blazers" [ref=f15e61]
+            - button "View finer product details" [ref=f15e62]:
+              - generic [ref=f15e63]: Finer Details
+          - img "Women's Clothing LOV Western wear Tan Jackets & Blazers" [ref=f15e68] [cursor=pointer]
+          - img "Women's Clothing LOV Western wear Jackets & Blazers with 100% Suede Fabric" [ref=f15e70] [cursor=pointer]
+        - generic [ref=f15e71]:
+          - generic [ref=f15e72]:
+            - navigation "breadcrumb" [ref=f15e73]:
+              - list [ref=f15e74]:
+                - listitem [ref=f15e75]:
+                  - link "Home" [ref=f15e76] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=f15e77]:
+                  - link "Women's Clothing" [ref=f15e78] [cursor=pointer]:
+                    - /url: /womens-clothing/c-msh10
+                - listitem [ref=f15e79]:
+                  - link "Western wear" [ref=f15e80] [cursor=pointer]:
+                    - /url: /womens-clothing-western-wear/c-msh1016
+                - listitem [ref=f15e81]:
+                  - link "Jackets & Blazers" [ref=f15e82] [cursor=pointer]:
+                    - /url: /womens-clothing-western-wear-jackets-blazers/c-msh1016101
+                - listitem "LOV by Westside Tan Solid Suede Jacket" [ref=f15e83]
+            - generic [ref=f15e84]:
+              - img "Nudge Icon" [ref=f15e86]
+              - generic [ref=f15e87]: "Popular: Recently wishlisted 508 times"
+            - generic [ref=f15e90]:
+              - generic [ref=f15e91]:
+                - generic [ref=f15e92]:
+                  - link [ref=f15e93]:
+                    - /url: https://www.tatacliq.com/lov-by-westside-tan-solid-suede-jacket/p-mp000000032014682
+                    - heading "LOV by Westside Tan Solid Suede Jacket" [level=1] [ref=f15e95]
+                  - button [ref=f15e96]:
+                    - button "LOV" [ref=f15e97]
+                - generic [ref=f15e98]:
+                  - 'heading "MRP: ₹1999" [level=3] [ref=f15e101]'
+                  - generic [ref=f15e102]: Inclusive of all taxes
+              - generic [ref=f15e104] [cursor=pointer]:
+                - generic [ref=f15e105]: 4 Rating & 1 Review
+                - generic [ref=f15e106]: "4"
+                - generic [ref=f15e111]: 5Ratings &1Review
+            - generic [ref=f15e113] [cursor=pointer]:
+              - generic [ref=f15e114]:
+                - img "Logo" [ref=f15e115]
+                - generic [ref=f15e116]: CLiQ Perks | Login to view your benefits
+              - img "chevron" [ref=f15e118]
+          - generic [ref=f15e122]:
+            - generic [ref=f15e123]:
+              - generic [ref=f15e124]: Select Size
+              - button "Size Guide" [ref=f15e125] [cursor=pointer]
+            - generic [ref=f15e126]:
+              - radio "XS" [ref=f15e128] [cursor=pointer]
+              - radio "S" [ref=f15e132] [cursor=pointer]
+              - radio "M" [ref=f15e136] [cursor=pointer]
+              - radio "L" [ref=f15e140] [cursor=pointer]
+              - radio "XL" [ref=f15e144] [cursor=pointer]
+          - generic [ref=f15e147]: Model is 5ft 10 inches and wearing a size S
+          - generic [ref=f15e150]:
+            - generic [ref=f15e153]:
+              - paragraph [ref=f15e154]: Ship To
+              - generic [ref=f15e155]:
+                - textbox "Pincode Field" [ref=f15e161]: 110001, Delhi
+                - generic [ref=f15e162]: Change Pincode
+            - generic [ref=f15e165]:
+              - generic [ref=f15e166]:
+                - generic [ref=f15e176]:
+                  - text: Delivery by
+                  - generic [ref=f15e177]: 14th Dec
+                - generic [ref=f15e186]:
+                  - generic [ref=f15e187]: Cash on Delivery
+                  - generic [ref=f15e188]: "| Available"
+              - generic [ref=f15e197]:
+                - generic [ref=f15e198]: 7 Days Return and Replacement available
+                - generic [ref=f15e200] [cursor=pointer]: "| Know More"
+          - generic [ref=f15e201]: Sold By 1 Trent Limited
+          - generic [ref=f15e211]:
+            - button "Product Details accordian" [ref=f15e212]:
+              - heading "Product Details" [level=2] [ref=f15e214] [cursor=pointer]
+              - generic [ref=f15e216]: accordian
+            - generic [ref=f15e217]:
+              - generic [ref=f15e218]: LOV brings a luxe layer to everyday dressing with this tan jacket. The cropped silhouette is framed by an oversized notched lapel, an open front design and spacious patch pockets, while layered detailing at the back adds more definition. Its suede texture is spun from a smooth fabric composition for a soft and comfortable feel for long hours of wear.
+              - generic [ref=f15e219]:
+                - generic [ref=f15e220]:
+                  - generic [ref=f15e221]: Fit
+                  - generic [ref=f15e222]: Regular Fit
+                - generic [ref=f15e223]:
+                  - generic [ref=f15e224]: Pattern
+                  - generic [ref=f15e225]: Solid
+            - generic [ref=f15e227]:
+              - text: LOV brings a luxe layer to everyday dressing with this tan jacket. The cropped silhouette is framed by an oversized notched lapel, an open front design and spacious patch pockets, while layered detailing at the back adds more definition. Its suede texture is spun from a smooth fabric composition for a soft and comfortable feel for long hours of wear.
+              - generic [ref=f15e228]:
+                - generic [ref=f15e229]:
+                  - generic [ref=f15e230]: Fit
+                  - generic [ref=f15e231]: Regular Fit
+                - generic [ref=f15e232]:
+                  - generic [ref=f15e233]: Pattern
+                  - generic [ref=f15e234]: Solid
+                - generic [ref=f15e235]:
+                  - generic [ref=f15e236]: Wash
+                  - generic [ref=f15e237]: Machine Wash
+                - generic [ref=f15e238]:
+                  - generic [ref=f15e239]: Color
+                  - generic [ref=f15e240]: Tan
+                - generic [ref=f15e241]:
+                  - generic [ref=f15e242]: Model fit
+                  - generic [ref=f15e243]: Model is 5ft 10 inches and wearing a size S
+                - generic [ref=f15e244]:
+                  - generic [ref=f15e245]: Neck/Collar
+                  - generic [ref=f15e246]: Lapel Collar
+                - generic [ref=f15e247]:
+                  - generic [ref=f15e248]: Sleeve
+                  - generic [ref=f15e249]: Full Sleeves
+                - generic [ref=f15e250]:
+                  - generic [ref=f15e251]: Net Quantity
+                  - generic [ref=f15e252]: 1N
+                - generic [ref=f15e253]:
+                  - generic [ref=f15e254]: Fabric
+                  - generic [ref=f15e255]: 100% Suede
+          - generic [ref=f15e261] [cursor=pointer]:
+            - generic [ref=f15e262]: More Product Information
+            - generic [ref=f15e263]: Manufacturing, Packaging & Import info
+          - generic [ref=f15e268]:
+            - paragraph [ref=f15e269]: Customers thought the product's fit was
+            - generic [ref=f15e270]:
+              - paragraph [ref=f15e272]: As expected (84%)
+              - paragraph [ref=f15e276]: Too loose (16%)
+              - paragraph [ref=f15e280]: Too tight (0%)
+          - heading "From The Brand" [level=2] [ref=f15e283]
+          - generic [ref=f15e285]:
+            - generic [ref=f15e286]:
+              - img "LOV" [ref=f15e288]
+              - generic [ref=f15e289]: LOV
+            - generic [ref=f15e290]: Harmony of flowy fabrics, refined fits, pretty prints and contemporary silhouettes to let you stay gorgeous everyday
+            - button "Visit Store" [ref=f15e291] [cursor=pointer]
+          - generic [ref=f15e293]:
+            - generic [ref=f15e294]:
+              - button "Share" [ref=f15e296] [cursor=pointer]:
+                - button "Share" [ref=f15e297]
+              - button "Wishlist" [ref=f15e299] [cursor=pointer]
+            - button "Buy Now" [ref=f15e304] [cursor=pointer]
+            - button "Add To Bag" [active] [ref=f15e307] [cursor=pointer]
+      - generic [ref=f15e317]:
+        - generic [ref=f15e318]:
+          - heading "More From LOV" [level=2] [ref=f15e319]
+          - link "View All Products" [ref=f15e321] [cursor=pointer]:
+            - /url: /search/?q=:relevance:inStockFlag:true:category:MSH1016101:brand:MBH11A00177&from=viewall
+        - generic [ref=f15e324]:
+          - generic [ref=f15e326] [cursor=pointer]
+          - group "more_from_brand" [ref=f15e327]:
+            - generic [ref=f15e328]:
+              - generic "Slide 1 of 10" [ref=f15e329]:
+                - link "LOV by Westside Khaki Embellished Denim Jacket" [ref=f15e330] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-khaki-embellished-denim-jacket/p-mp000000032859681
+                  - generic [ref=f15e331]:
+                    - generic [ref=f15e332]: New Arrivals
+                    - generic [ref=f15e340]:
+                      - heading "LOV by Westside Khaki Embellished Denim Jacket" [level=3] [ref=f15e342]
+                      - heading "₹1999.00" [level=3] [ref=f15e345]
+                  - link "LOV by Westside Khaki Embellished Denim Jacket":
+                    - /url: /lov-by-westside-khaki-embellished-denim-jacket/p-mp000000032859681
+              - generic "Slide 2 of 10" [ref=f15e346]:
+                - link "LOV by Westside Brown Floral Embroidered Suede Jacket" [ref=f15e347] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-brown-floral-embroidered-suede-jacket/p-mp000000032478417
+                  - generic [ref=f15e348]:
+                    - generic [ref=f15e349]: New Arrivals
+                    - generic [ref=f15e357]:
+                      - heading "LOV by Westside Brown Floral Embroidered Suede Jacket" [level=3] [ref=f15e359]
+                      - generic [ref=f15e360]:
+                        - heading "₹2299.00" [level=3] [ref=f15e362]
+                        - generic [ref=f15e363]:
+                          - generic [ref=f15e364]: "5"
+                          - generic [ref=f15e368]: (1)
+                  - link "LOV by Westside Brown Floral Embroidered Suede Jacket":
+                    - /url: /lov-by-westside-brown-floral-embroidered-suede-jacket/p-mp000000032478417
+              - generic "Slide 3 of 10" [ref=f15e369]:
+                - link "LOV by Westside Black Stud-Detail Suede Jacket" [ref=f15e370] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-black-studdetail-suede-jacket/p-mp000000032587252
+                  - generic [ref=f15e371]:
+                    - generic [ref=f15e372]: New Arrivals
+                    - generic [ref=f15e380]:
+                      - heading "LOV by Westside Black Stud-Detail Suede Jacket" [level=3] [ref=f15e382]
+                      - heading "₹2299.00" [level=3] [ref=f15e385]
+                  - link "LOV by Westside Black Stud-Detail Suede Jacket":
+                    - /url: /lov-by-westside-black-studdetail-suede-jacket/p-mp000000032587252
+              - generic "Slide 4 of 10" [ref=f15e386]:
+                - link "LOV by Westside Dark Brown Crinkle-Textured Faux Leather Jacket" [ref=f15e387] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-dark-brown-crinkletextured-faux-leather-jacket/p-mp000000032130549
+                  - generic [ref=f15e388]:
+                    - generic [ref=f15e389]: Westside
+                    - generic [ref=f15e397]:
+                      - heading "LOV by Westside Dark Brown Crinkle-Textured Faux Leather Jacket" [level=3] [ref=f15e399]
+                      - generic [ref=f15e400]:
+                        - heading "₹1999.00" [level=3] [ref=f15e402]
+                        - generic [ref=f15e403]:
+                          - generic [ref=f15e404]: "5"
+                          - generic [ref=f15e408]: (3)
+                  - link "LOV by Westside Dark Brown Crinkle-Textured Faux Leather Jacket":
+                    - /url: /lov-by-westside-dark-brown-crinkletextured-faux-leather-jacket/p-mp000000032130549
+              - generic "Slide 5 of 10" [ref=f15e409]:
+                - link "LOV by Westside Dark Brown Longline Suede Jacket with Belt" [ref=f15e410] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-dark-brown-longline-suede-jacket-with-belt/p-mp000000032656498
+                  - generic [ref=f15e411]:
+                    - generic [ref=f15e412]: New Arrivals
+                    - generic [ref=f15e420]:
+                      - heading "LOV by Westside Dark Brown Longline Suede Jacket with Belt" [level=3] [ref=f15e422]
+                      - heading "₹2999.00" [level=3] [ref=f15e425]
+                  - link "LOV by Westside Dark Brown Longline Suede Jacket with Belt":
+                    - /url: /lov-by-westside-dark-brown-longline-suede-jacket-with-belt/p-mp000000032656498
+              - generic "Slide 6 of 10" [ref=f15e426]:
+                - link "LOV by Westside Navy Solid Double-Breasted Jacket" [ref=f15e427] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-navy-solid-doublebreasted-jacket/p-mp000000032965411
+                  - generic [ref=f15e428]:
+                    - generic [ref=f15e429]: New Arrivals
+                    - generic [ref=f15e437]:
+                      - heading "LOV by Westside Navy Solid Double-Breasted Jacket" [level=3] [ref=f15e439]
+                      - heading "₹2299.00" [level=3] [ref=f15e442]
+                  - link "LOV by Westside Navy Solid Double-Breasted Jacket":
+                    - /url: /lov-by-westside-navy-solid-doublebreasted-jacket/p-mp000000032965411
+              - generic "Slide 7 of 10" [ref=f15e443]:
+                - link "LOV by Westside Brown Suede Jacket" [ref=f15e444] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-brown-suede-jacket/p-mp000000032716977
+                  - generic [ref=f15e445]:
+                    - generic [ref=f15e446]: New Arrivals
+                    - generic [ref=f15e454]:
+                      - heading "LOV by Westside Brown Suede Jacket" [level=3] [ref=f15e456]
+                      - heading "₹1999.00" [level=3] [ref=f15e459]
+                  - link "LOV by Westside Brown Suede Jacket":
+                    - /url: /lov-by-westside-brown-suede-jacket/p-mp000000032716977
+              - generic "Slide 8 of 10" [ref=f15e460]:
+                - link "LOV by Westside Olive Suede Jacket" [ref=f15e461] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-olive-suede-jacket/p-mp000000032859669
+                  - generic [ref=f15e462]:
+                    - generic [ref=f15e463]: New Arrivals
+                    - generic [ref=f15e471]:
+                      - heading "LOV by Westside Olive Suede Jacket" [level=3] [ref=f15e473]
+                      - heading "₹2299.00" [level=3] [ref=f15e476]
+                  - link "LOV by Westside Olive Suede Jacket":
+                    - /url: /lov-by-westside-olive-suede-jacket/p-mp000000032859669
+              - generic "Slide 9 of 10" [ref=f15e477]:
+                - link "LOV by Westside Burgundy Fur Trimmed Faux-Leather Longline Jacket with Belt" [ref=f15e478] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-burgundy-fur-trimmed-fauxleather-longline-jacket-with-belt/p-mp000000033191322
+                  - generic [ref=f15e479]:
+                    - generic [ref=f15e480]: New
+                    - generic [ref=f15e488]:
+                      - heading "LOV by Westside Burgundy Fur Trimmed Faux-Leather Longline Jacket with Belt" [level=3] [ref=f15e490]
+                      - heading "₹3499.00" [level=3] [ref=f15e493]
+                  - link "LOV by Westside Burgundy Fur Trimmed Faux-Leather Longline Jacket with Belt":
+                    - /url: /lov-by-westside-burgundy-fur-trimmed-fauxleather-longline-jacket-with-belt/p-mp000000033191322
+              - generic "Slide 10 of 10" [ref=f15e494]:
+                - link "LOV by Westside Off-White Suede Jacket" [ref=f15e495] [cursor=pointer]:
+                  - /url: https://www.tatacliq.com/lov-by-westside-offwhite-suede-jacket/p-mp000000032587241
+                  - generic [ref=f15e496]:
+                    - generic [ref=f15e497]: New Arrivals
+                    - generic [ref=f15e505]:
+                      - heading "LOV by Westside Off-White Suede Jacket" [level=3] [ref=f15e507]
+                      - heading "₹1999.00" [level=3] [ref=f15e510]
+                  - link "LOV by Westside Off-White Suede Jacket":
+                    - /url: /lov-by-westside-offwhite-suede-jacket/p-mp000000032587241
+    - generic [ref=f15e511]:
+      - generic [ref=f15e512]:
+        - img "Tata Trust" [ref=f15e515]
+        - generic [ref=f15e518]:
+          - generic [ref=f15e523]:
+            - generic [ref=f15e524]: Let us Know how you feel
+            - generic [ref=f15e525]: It’ll only take 2 minutes
+          - button "Give Feedback" [ref=f15e527] [cursor=pointer]
+      - generic [ref=f15e529]:
+        - generic [ref=f15e530]:
+          - generic [ref=f15e531]: Tata MarketPlace
+          - link "About Us" [ref=f15e532] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/aboutus
+          - link "Careers" [ref=f15e533] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/careers
+          - link "Terms of Use" [ref=f15e534] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/terms-of-use
+          - link "Privacy Policy" [ref=f15e535] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/privacy-policy
+          - link "Affiliates" [ref=f15e536] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/affiliates
+          - link "Sitemap" [ref=f15e537] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/sitemap
+          - link "Blog" [ref=f15e538] [cursor=pointer]:
+            - /url: https://blog.tatacliq.com/
+        - generic [ref=f15e539]:
+          - generic [ref=f15e540]: Customer Service
+          - link "Shopping" [ref=f15e541] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/shopping-faq
+          - link "Offers & Promotions" [ref=f15e542] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+          - link "Payments" [ref=f15e543] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/payments-faq
+          - link "Cancellation" [ref=f15e544] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/cancellation-faq
+          - link "Returns & Refunds" [ref=f15e545] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-faq
+          - link "Returns Policy" [ref=f15e546] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-policy
+          - link "Electronics Return Policy" [ref=f15e547] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/electronics-return-policy
+          - link "Contact Us" [ref=f15e548] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/contactus
+          - link "Reviews Guidelines" [ref=f15e549] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/reviews-guidelines
+          - link "Home & Furniture Return Policy" [ref=f15e550] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/furniture-return-policy
+          - link "Replacement Policy" [ref=f15e551] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+        - generic [ref=f15e552]:
+          - generic [ref=f15e553]: My Tata CLiQ
+          - link "My Account" [ref=f15e554] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account
+          - link "My Orders" [ref=f15e555] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account/orders
+          - link "My Shopping Bag" [ref=f15e556] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/cart
+          - link "My Wishlist" [ref=f15e557] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/wishlist
+      - generic [ref=f15e560]:
+        - generic [ref=f15e561]:
+          - generic [ref=f15e562]: Download App
+          - link "Download App" [ref=f15e563] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+          - link "Download App" [ref=f15e567] [cursor=pointer]:
+            - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+        - generic [ref=f15e571]:
+          - link "Social Media Links" [ref=f15e572] [cursor=pointer]:
+            - /url: https://www.facebook.com/TataCLiQ/
+          - link "Social Media Links" [ref=f15e576] [cursor=pointer]:
+            - /url: https://x.com/TataCLiQFashion
+          - link "Social Media Links" [ref=f15e580] [cursor=pointer]:
+            - /url: https://www.instagram.com/tatacliqfashion/
+          - link "Social Media Links" [ref=f15e584] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+          - link "Social Media Links" [ref=f15e588] [cursor=pointer]:
+            - /url: https://in.linkedin.com/company/tatacliq
+        - generic [ref=f15e592]: © 2026 Tata CLiQ | All rights reserved
+      - generic [ref=f15e593]:
+        - heading "Online Fashion & Lifestyle Shopping for Women, Men & Kids in India - Tata CLiQ" [level=2]
+        - generic [ref=f15e594]:
+          - 'heading "Tata CLiQ FASHION: Shop Online with India''s most trusted destination" [level=2] [ref=f15e595]'
+          - generic [ref=f15e598]:
+            - text: Genuine products from all the top brands get delivered right to your doorstep. Our sleek, immersive design allows you to easily navigate between categories and brand stores so that you can find a wide selection of
+            - link "womenswear" [ref=f15e599] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/womenswear-clp
+            - text: ","
+            - link "menswear" [ref=f15e600] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/menswear-clp-new
+            - text: ","
+            - link "kidswear" [ref=f15e601] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/kids-clp
+            - text: ","
+            - link "footwear" [ref=f15e602] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/footwear-store-new
+            - text: ","
+            - link "watches" [ref=f15e603] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/watches/c-msh15
+            - text: ","
+            - link "accessories" [ref=f15e604] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/accessories/c-msh16
+            - text: ","
+            - link "footwear" [ref=f15e605] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/footwear/c-msh13
+            - text: ","
+            - link "watches" [ref=f15e606] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/watches/c-msh15
+            - text: and
+            - link "accessories" [ref=f15e607] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/accessories/c-msh16
+            - text: online. You can also check our great offers and get the best prices on various products across lifestyle, fashion, and more.
+          - 'heading "Online Shopping: Fast & convenient with the click of a button" [level=2] [ref=f15e608]'
+          - generic [ref=f15e610]: The upside of online shopping at
+          - text: Tata
+          - generic [ref=f15e611]: CLiQ
+          - text: FASHION
+          - generic [ref=f15e612]: online store, is that you'll save on time and most importantly money with Tata Cliq
+          - text: FASHION
+          - generic [ref=f15e613]: "offers. It's as simple as comparing products and prices online before making the right buy. What's more, you also have the option to pay for your favourite brands and products using our easy EMI options. Of course, you can buy and try - in the convenience of your home. Returns are easy too: We'll pick up your returns for free or you can also drop off the goods at the nearest brand store."
+          - 'heading "Tata CLiQ FASHION Shopping App: just a few clicks on Android & iOS" [level=2] [ref=f15e614]'
+          - generic [ref=f15e617]:
+            - text: Download the Android app from the
+            - link "Play Store" [ref=f15e618] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+            - text: or the iOS app from
+            - link "Apple App Store" [ref=f15e619] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+            - text: and get set to enjoy a range of benefits. Apart from the best deals, amazing offers and the latest styles online, the app also gives you the flexibility to shop at your convenience. Use the easy share options to share your shopping with your friends and family to ensure you're buying something perfect. With constant updates and a host of new features being introduced constantly, enjoy a shopping experience that you'll love.
+          - 'heading "Tata CLiQ FASHION: The most genuine place for Fashion and Lifestyle" [level=2] [ref=f15e620]'
+          - generic [ref=f15e623]:
+            - text: With an exclusive Brand Store for
+            - link "Westside Online" [ref=f15e624] [cursor=pointer]:
+              - /url: https://www.tatacliq.com/westside/c-mbh11a00004
+            - text: we have most of your trendy shopping needs taken care of. Make Tata CLiQ
+          - text: FASHION
+          - generic [ref=f15e625]: your online shopping destination and get the best deals on your favourite brands, with 100% genuine products. Be it jewellery or makeup, you can count on Tata CLiQ
+          - text: FASHION
+          - generic [ref=f15e626]: for receiving only the most authentic products.
+  - generic: Please select a size to continue

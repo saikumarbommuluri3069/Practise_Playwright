@@ -1,0 +1,245 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=e12]:
+          - button "Sign in / Sign Up" [ref=e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - button "Categories" [ref=e22] [cursor=pointer]
+          - button "Brands" [ref=e24] [cursor=pointer]
+        - generic [ref=e31]:
+          - button "search" [ref=e32] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - paragraph [ref=e38]: Search for
+              - generic [ref=e39]: Products
+              - generic [ref=e40]: Brands
+              - generic [ref=e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=e45]
+        - generic [ref=e46]:
+          - 'button "Go to Wishlist}" [ref=e47] [cursor=pointer]'
+          - button "Go to Cart" [ref=e48] [cursor=pointer]
+  - generic [ref=e51]:
+    - region [ref=e54]:
+      - heading [level=2] [ref=e55] [cursor=pointer]:
+        - text: Frequently Asked Questions
+        - img "FAQs Toggle" [ref=e56]
+    - img "Tata Trust" [ref=e60]
+    - generic [ref=e62]:
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]: Tata MarketPlace
+          - link "About Us" [ref=e66] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/aboutus
+          - link "Careers" [ref=e67] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/careers
+          - link "Terms of Use" [ref=e68] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/terms-of-use
+          - link "Privacy Policy" [ref=e69] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/privacy-policy
+          - link "Affiliates" [ref=e70] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/affiliates
+          - link "Sitemap" [ref=e71] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/sitemap
+          - link "Blog" [ref=e72] [cursor=pointer]:
+            - /url: https://blog.tatacliq.com/
+        - generic [ref=e73]:
+          - generic [ref=e74]: Customer Service
+          - link "Shopping" [ref=e75] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/shopping-faq
+          - link "Offers & Promotions" [ref=e76] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+          - link "Payments" [ref=e77] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/payments-faq
+          - link "Cancellation" [ref=e78] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/cancellation-faq
+          - link "Returns & Refunds" [ref=e79] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-faq
+          - link "Returns Policy" [ref=e80] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-policy
+          - link "Electronics Return Policy" [ref=e81] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/electronics-return-policy
+          - link "Contact Us" [ref=e82] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/contactus
+          - link "Reviews Guidelines" [ref=e83] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/reviews-guidelines
+          - link "Home & Furniture Return Policy" [ref=e84] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/furniture-return-policy
+          - link "Replacement Policy" [ref=e85] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+        - generic [ref=e86]:
+          - generic [ref=e87]: My Tata CLiQ
+          - link "My Account" [ref=e88] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account
+          - link "My Orders" [ref=e89] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account/orders
+          - link "My Shopping Bag" [ref=e90] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/cart
+          - link "My Wishlist" [ref=e91] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/wishlist
+      - generic [ref=e93]:
+        - heading "Tata CLiQ Offerings" [level=5] [ref=e94]
+        - link "Hoodies For Women" [ref=e95] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/hoodies-for-women
+        - text: "|"
+        - link "Jumpsuits For Women" [ref=e96] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-jumpsuits/c-msh1016108
+        - text: "|"
+        - link "Trousers For Women" [ref=e97] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-trousers/c-msh1016104
+        - text: "|"
+        - link "Indo Western Dresses For Women" [ref=e98] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/indo-western-dresses-for-women
+        - text: "|"
+        - link "Shorts For Women" [ref=e99] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-shorts/c-msh1016109
+        - text: "|"
+        - link "White Shirts For Women" [ref=e100] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/white-shirts-for-women
+        - text: "|"
+        - link "Tshirt Dresses Women" [ref=e101] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-apparel-online/tshirt-dresses-women
+        - text: "|"
+        - link "Tops For Women" [ref=e102] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/tops-for-women
+        - text: "|"
+        - link "Skirts" [ref=e103] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-skirts/c-msh1016105
+        - text: "|"
+        - link "Sweaters For Women" [ref=e104] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-sweaters/c-msh1016110
+        - text: "|"
+        - link "Vero Moda" [ref=e105] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-online/vero-moda
+        - text: "|"
+        - link "Shrugs For Women" [ref=e106] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-shrugs/c-msh1016114
+        - text: "|"
+        - link "Leggings For Women" [ref=e107] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-leggings/c-msh1016107
+        - text: "|"
+        - link "Sweatshirts For Women" [ref=e108] [cursor=pointer]:
+          - /url: https://www.tatacliq.com/womens-clothing-western-wear-sweatshirts/c-msh1016113
+    - generic [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]: Download App
+        - link "Download App" [ref=e113] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=e117] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=e121]:
+        - link "Social Media Links" [ref=e122] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=e126] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=e130] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=e134] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=e138] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=e142]: © 2026 Tata CLiQ | All rights reserved
+    - generic [ref=e143]: More about online shopping at Tata CLiQ
+    - generic [ref=e146]:
+      - heading [level=2] [ref=e147]:
+        - strong [ref=e148]: Shop Women's Western Wear on TATA CLiQ FASHION
+      - paragraph [ref=e149]: Discover modern style made effortless with Women's Western Wear that blends trend-forward silhouettes, versatile basics and elevated everyday pieces. Whether you're building a work-ready wardrobe, curating weekend essentials or refreshing your seasonal staples, TATA CLiQ FASHION brings you a wide assortment designed to suit every mood, moment and personal aesthetic.
+      - paragraph [ref=e150]: Here, finding the right style is quick and intuitive. Smart filters let you refine thousands of options by size, fit, fabric, sleeve style, rise, occasion and more. From denim and dresses to shirts, jackets and co-ords, explore curated edits that make shopping feel seamless. High-quality imagery, precise descriptions and reliable sizing guidance ensure you shop with confidence across every price range and category. With top brands and trend-led collections updated constantly, TATA CLiQ FASHION lets you stay ahead of what's new while still giving you timeless staples you'll reach for on repeat.
+      - heading [level=3] [ref=e151]:
+        - strong [ref=e152]: Explore Women's Western Wear Categories
+      - paragraph [ref=e153]: Find every wardrobe essential in one place with categories built for all-season styling.
+      - list [ref=e154]:
+        - listitem [ref=e155]:
+          - strong [ref=e156]: Dresses
+          - text: From casual day dresses to elegant evening options, dresses offer easy one-and-done outfits. Expect fits like A-line, bodycon, midi and maxi across breathable cottons, fluid satin and playful prints that work from brunch to date night.
+        - listitem [ref=e157]:
+          - strong [ref=e158]: Tops and T-shirts
+          - text: Your everyday essentials come alive with modern necklines, relaxed fits, cropped shapes and textured fabrics. These pieces pair effortlessly with denim, skirts or trousers, making them the backbone of smart-casual dressing.
+        - listitem [ref=e159]:
+          - strong [ref=e160]: Jeans
+          - text: A staple in every Western wear wardrobe, jeans come in high-rise, straight-fit, wide-leg and relaxed silhouettes. With washes ranging from raw denim to light distressing, they adapt to both minimal and statement looks.
+        - listitem [ref=e161]:
+          - strong [ref=e162]: Jackets and Blazers
+          - text: Layering becomes effortless with sharp blazers, biker jackets, puffers and lightweight shackets. Ideal for elevating officewear or adding structure to casual outfits, they bring instant polish.
+        - listitem [ref=e163]:
+          - strong [ref=e164]: Skirts
+          - text: Playful minis, refined midis and breezy maxi skirts help you shift between weekend casual and dressed-up chic. Pair them with tucked-in shirts or cropped tops for balanced styling.
+        - listitem [ref=e165]:
+          - strong [ref=e166]: Trousers
+          - text: From tailored fits to wide-leg silhouettes, trousers offer structure and versatility. They're perfect for work, travel and evenings when you want something elevated yet comfortable.
+        - listitem [ref=e167]:
+          - strong [ref=e168]: Jumpsuits
+          - text: A sleek alternative to dresses, jumpsuits bring contemporary flair. With wrap, halter, wide-leg or tailored designs, they deliver standout style with minimal effort.
+        - listitem [ref=e169]:
+          - strong [ref=e170]: Co-ords
+          - text: Matching sets remain a top trend. Whether it's a blazer-and-trouser pair or a top-and-skirt duo, co-ords create a cohesive, fashion-forward look in seconds.
+      - heading [level=3] [ref=e171]:
+        - strong [ref=e172]: Shop by Popular Brands
+      - paragraph [ref=e173]: Choose from labels that define modern Western wear with elevated silhouettes, premium fabrics and season-ready designs.
+      - list [ref=e174]:
+        - listitem [ref=e175]:
+          - strong [ref=e176]: Vero Moda
+          - text: Known for refined European-inspired styles, Vero Moda delivers clean tailoring, sleek dresses and versatile tops. Their collections balance timeless cuts with subtle trends, making them ideal for workwear and polished day outfits.
+        - listitem [ref=e177]:
+          - strong [ref=e178]: ONLY
+          - text: ONLY offers youthful, trend-led pieces across denim, tops and outerwear. Expect bold colours, playful prints and everyday staples that bring personality to your wardrobe without compromising comfort.
+        - listitem [ref=e179]:
+          - strong [ref=e180]: LOV
+          - text: LOV stands out for feminine detailing, soft textures and flattering fits. The brand excels in dresses, trousers and shirts crafted for women who appreciate subtle sophistication and easy elegance.
+        - listitem [ref=e181]:
+          - strong [ref=e182]: Nuon Women
+          - text: Modern, edgy and denim-driven, Nuon is perfect for statement-making Western Wear. Explore high-rise jeans, crop tops, shirt dresses and jackets that lean into contemporary streetwear styling.
+        - listitem [ref=e183]:
+          - strong [ref=e184]: Gia
+          - text: Focused on plus-size fashion, Gia offers silhouettes that blend comfort and confidence. Expect wide-leg trousers, chic tops and occasion-ready jackets designed with thoughtful proportions.
+      - heading [level=3] [ref=e185]:
+        - strong [ref=e186]: Style Yourself with Women's Western Wear
+      - paragraph [ref=e187]: Here's how to build versatile looks for every part of your week.
+      - list [ref=e188]:
+        - listitem [ref=e189]:
+          - strong [ref=e190]: Work
+          - text: Choose tailored trousers, crisp shirts and structured blazers for a polished office look. Neutral tones help anchor your outfit, while subtle prints elevate without overpowering.
+        - listitem [ref=e191]:
+          - strong [ref=e192]: Weekends
+          - text: Opt for relaxed jeans, graphic tees, lightweight jackets or breezy dresses that balance comfort and style for brunches, shopping or casual plans.
+        - listitem [ref=e193]:
+          - strong [ref=e194]: Travel
+          - text: Pick wrinkle-free trousers, roomy jumpsuits or layered knits that make movement easy. Neutral basics allow for mix-and-match outfits across the trip.
+        - listitem [ref=e195]:
+          - strong [ref=e196]: Evenings
+          - text: Go for bodycon dresses, satin tops, midi skirts or a sharp blazer. Metallic accessories and textured fabrics add instant evening sophistication.
+      - heading [level=3] [ref=e197]:
+        - strong [ref=e198]: Choosing the Right Fit
+      - paragraph [ref=e199]: Fit shapes your comfort, movement and overall style.
+      - list [ref=e200]:
+        - listitem [ref=e201]:
+          - strong [ref=e202]: Size
+          - text: Refer to brand size charts for bust, waist and hip measurements. Measure comfortably over undergarments to find your closest match.
+        - listitem [ref=e203]:
+          - strong [ref=e204]: Fit
+          - text: Slim fits offer a defined shape; regular fits balance ease and structure; relaxed fits bring an effortless, casual feel. Choose according to the occasion and your comfort preference.
+        - listitem [ref=e205]:
+          - strong [ref=e206]: Material
+          - text: Cotton and linen keep things breathable, polyester blends ensure durability and structure, and denim adds everyday versatility. Pick fabrics based on weather, stretch and drape.
+      - heading [level=3] [ref=e207]:
+        - strong [ref=e208]: Why Online Shopping Is Better with TATA CLiQ FASHION
+      - paragraph [ref=e209]: TATA CLiQ FASHION delivers a curated, style-forward shopping experience that makes exploring Women's Western Wear effortless. Clear categories, sharp product imagery and intuitive filters allow you to compare fits, fabrics and silhouettes with ease, helping you find pieces that match your taste and lifestyle. Every listing is thoughtfully selected, offering a mix of value-friendly essentials, premium options and new-season drops you can trust. Whether you're updating everyday basics or searching for standout outfits, the platform helps you discover, shortlist and decide with confidence. With reliable delivery, authentic products and hassle-free returns, TATA CLiQ FASHION ensures a smooth, secure and convenient way to refresh your Western wardrobe anytime.
+      - heading [level=3] [ref=e210]:
+        - strong [ref=e211]: Your Style Journey with TATA CLiQ FASHION Starts Now
+      - paragraph [ref=e212]: Your style journey with TATA CLiQ FASHION begins right here. Explore fresh arrivals, revisit timeless wardrobe staples and try silhouettes that reflect your personal aesthetic. With a wide selection of Women's Western Wear available in every fit, fabric and trend, discovering your next standout outfit becomes effortless. Find pieces that inspire confidence and elevate your everyday dressing, all in one seamless shopping experience.

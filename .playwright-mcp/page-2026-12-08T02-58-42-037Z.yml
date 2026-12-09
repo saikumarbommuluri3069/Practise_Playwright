@@ -1,0 +1,1006 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - link "Tata CLiQ Luxury":
+          - /url: https://luxury.tatacliq.com/
+        - generic [ref=e12]:
+          - button "Sign in / Sign Up" [ref=e14] [cursor=pointer]
+          - link "Track Orders":
+            - /url: /my-account/orders
+            - button "Track Orders" [ref=e15] [cursor=pointer]
+          - link "CLiQ Care":
+            - /url: /my-account/cliq-care
+            - button "CLiQ Care" [ref=e16] [cursor=pointer]
+          - link "Gift Card":
+            - /url: /gift-cards
+            - button "Gift Card" [ref=e17] [cursor=pointer]
+          - link "CLiQ Cash":
+            - /url: /my-account/cliq-cash
+            - button "CLiQ Cash" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - button "Categories" [ref=e22] [cursor=pointer]
+          - button "Brands" [ref=e24] [cursor=pointer]
+        - generic [ref=e31]:
+          - button "search" [ref=e32] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - paragraph [ref=e38]: Search for
+              - generic [ref=e39]: Products
+              - generic [ref=e40]: Brands
+              - generic [ref=e41]: Categories
+            - searchbox "Search for Products, Brands, Categories and more..." [ref=e45]
+          - img "microphone" [ref=e189] [cursor=pointer]
+        - generic [ref=e46]:
+          - button "Alerts and Coupons" [ref=e190] [cursor=pointer]
+          - 'button "Go to Wishlist}" [ref=e47] [cursor=pointer]'
+          - button "Go to Cart" [ref=e48] [cursor=pointer]
+  - generic [ref=e191]:
+    - generic [ref=e194]:
+      - generic [ref=e195]:
+        - link [ref=e198] [cursor=pointer]:
+          - /url: /search?text=Handbags:relevance:list:listId_74febffc3c844a85a6c35a2c952c9588
+          - img "image" [ref=e200]
+        - link [ref=e203] [cursor=pointer]:
+          - /url: /search?q=sneaker%3Arelevance%3Alist%3AlistId_edf2e003c6e54bceb490727f23ba0db5%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted%2BItems
+          - img "image" [ref=e205]
+        - link [ref=e208] [cursor=pointer]:
+          - /url: /search?q=casual+wear+for+men%3Arelevance%3Alist%3AlistId_fff67c5f1147479baf12bb4a333f756e%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - img "image" [ref=e210]
+        - link [ref=e213] [cursor=pointer]:
+          - /url: /search?q=party+dresses%3Arelevance%3Alist%3AlistId_430a36e0b35241628521731c39da8061%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00050%3Abrand%3AMBH11B10350%3Abrand%3AMBH11A00628%3Abrand%3AMBH11B10366%3Abrand%3AMBH11B15567%3Abrand%3AMBH11B15566%3Abrand%3AMBH11B10349%3Abrand%3AMBH11A00348%3Abrand%3AMBH11B25851%3Abrand%3AMBH11B10417%3Abrand%3AMBH11B28775%3Abrand%3AMBH11A00023%3Abrand%3AMBH11B10514%3Abrand%3AMBH11B26517%3Abrand%3AMBH11B10071%3Abrand%3AMBH11B15203%3Abrand%3AMBH11B29143%3Abrand%3AMBH11B11773%3Abrand%3AMBH11B28709%3Abrand%3AMBH11B10516%3Abrand%3AMBH11A00019
+          - img "image" [ref=e215]
+        - link [ref=e218] [cursor=pointer]:
+          - /url: /search/page-1?q=indianwear+best+brands+%3Arelevance%3Alist%3AlistId_0e21ea8f5fd44409a23dc63d33881c9d%3AinStockFlag%3Atrue%3AOccasion%3Aoccasionfestive%3Apattern-classification%3AEmbellished%3Apattern-classification%3AEmbroidered%3Apattern-classification%3AWoven+Design%3Apattern-classification%3ASolid%3Aprice%3A%E2%82%B91%2C000-%E2%82%B95%2C000%3Abrand%3AMBH11B26501%3Abrand%3AMBH11A00002%3Abrand%3AMBH11B26938%3Abrand%3AMBH11B26826%3Abrand%3AMBH11B27858%3Abrand%3AMBH11A00367%3Abrand%3AMBH11B26999%3Abrand%3AMBH11A00041%3Abrand%3AMBH11B15231%3Abrand%3AMBH11B10328%3Abrand%3AMBH11A00438%3Abrand%3AMBH11A00006%3AFabric-family-kidswear%3ABlended%3AFabric-family-kidswear%3AChanderi%3AFabric-family-kidswear%3AViscose%3AFabric-family-kidswear%3ASilk%3AFabric-family-kidswear%3ASilk+Blend%3AFabric-family-kidswear%3ATissue%3AFabric-family-kidswear%3APolyester%3AFabric-family-kidswear%3AOrganza%3AFabric-family-kidswear%3AGeorgette%3AFabric-family-kidswear%3ACotton%3AFabric-family-kidswear%3AArt+Silk%3AFabric-family-kidswear%3ACrepe%3AFabric-family-kidswear%3ASatin%3Abrand%3AMBH11B29192%3Abrand%3AMBH11B26376%3AFabric-family-kidswear%3ABrocade%3Abrand%3AMBH11B15127%3Apattern-classification%3AFloral%3Apattern-classification%3AMetallic%3AFabric-family-kidswear%3AVelvet
+          - img "image" [ref=e220]
+        - link [ref=e223] [cursor=pointer]:
+          - /url: /search/page-1?q=watches%3Arelevance%3Alist%3AlistId_89e76c1c864c40a8ae3c174f693abdaa%3AinStockFlag%3Atrue
+          - img "image" [ref=e225]
+        - link [ref=e228] [cursor=pointer]:
+          - /url: /search?text=Beauty%20%26%20Grooming:relevance:list:listId_f85af50f07e3403fad46f51ee3d568d0
+          - img "image" [ref=e230]
+        - link [ref=e233] [cursor=pointer]:
+          - /url: /search?text=Handbags:relevance:list:listId_74febffc3c844a85a6c35a2c952c9588
+          - img "image" [ref=e235]
+        - link [ref=e238] [cursor=pointer]:
+          - /url: /search?q=sneaker%3Arelevance%3Alist%3AlistId_edf2e003c6e54bceb490727f23ba0db5%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted%2BItems
+          - img "image" [ref=e240]
+      - button [ref=e241] [cursor=pointer]
+      - button [ref=e245] [cursor=pointer]
+      - generic [ref=e249]:
+        - button [ref=e250]
+        - button [ref=e251]
+        - button [ref=e252]
+        - button [ref=e253]
+        - button [ref=e254]
+        - button [ref=e255]
+        - button [ref=e256]
+    - generic [ref=e257]:
+      - heading "Shop Drop" [level=2] [ref=e259]
+      - generic [ref=e260]:
+        - link [ref=e262] [cursor=pointer]:
+          - /url: /westside?cms=cft
+          - img "image" [ref=e265]
+        - link [ref=e267] [cursor=pointer]:
+          - /url: /search?text=Ethnic%20Wear%20-%20Shop%20all%20:relevance:list:listId_ea75fe58ecdf4058898f36e03c8ab3d3&richplp=indian-wear-overall-hybrid-plp
+          - img "image" [ref=e270]
+        - link [ref=e272] [cursor=pointer]:
+          - /url: /search?text=Western%20Wear:relevance:list:listId_5ae0bf04a4fa4ba2b182a72589301580&richplp=women-western-hybrid-plp&rcms=cft
+          - img "image" [ref=e275]
+        - link [ref=e277] [cursor=pointer]:
+          - /url: /search/page-1?q=men+shirt%3Arelevance%3Alist%3AlistId_aea769684fe945b98713444bf3a9e942%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%25+and+more
+          - img "image" [ref=e280]
+        - link [ref=e282] [cursor=pointer]:
+          - /url: /kids/c-msh21/page-1?q=%3Arelevance%3Acategory%3AMSH21%3AinStockFlag%3Atrue&icid2=quic:qul:main:hmp:m21:mulb:best:08:R1:clp:Bx:010
+          - img "image" [ref=e285]
+        - link [ref=e287] [cursor=pointer]:
+          - /url: /search?text=Footwear%20Men:relevance:list:listId_4c36d5da26a94b1a8f7fb1df194699a8
+          - img "image" [ref=e290]
+        - link [ref=e292] [cursor=pointer]:
+          - /url: /search?text=Footwear%20Women:relevance:list:listId_1eecaa08fc1947aebcbe4b1b14ca0735
+          - img "image" [ref=e295]
+        - link [ref=e297] [cursor=pointer]:
+          - /url: /search?text=Watches:relevance:list:listId_89e76c1c864c40a8ae3c174f693abdaa
+          - img "image" [ref=e300]
+        - link [ref=e302] [cursor=pointer]:
+          - /url: /search?q=handbags+overall%3Arelevance%3Alist%3AlistId_5b36e0e2d638405f8732f32b1138995d%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - img "image" [ref=e305]
+        - link [ref=e307] [cursor=pointer]:
+          - /url: /search?text=Coins,%20Bars,%20Stones-Gold:relevance:list:listId_9b76631e219841459f507c6d3c376cc6&richplp=coins-hybrid-plp&rcms=cft
+          - img "image" [ref=e310]
+        - link [ref=e312] [cursor=pointer]:
+          - /url: /search?text=Health%20%26%20Wellness:relevance:list:listId_ff9a805ea90241df9bea518a0e3b0690
+          - img "image" [ref=e315]
+        - link [ref=e317] [cursor=pointer]:
+          - /url: /search?text=Jewellery:relevance:list:listId_5c7bbb367ae24e669c55c201b83ae782
+          - img "image" [ref=e320]
+        - link [ref=e322] [cursor=pointer]:
+          - /url: /home/c-msh22/page-1?q=%3Arelevance%3Acategory%3AMSH22%3AinStockFlag%3Atrue
+          - img "image" [ref=e325]
+        - link [ref=e327] [cursor=pointer]:
+          - /url: /beauty-&-grooming/c-msh25/page-1?q=%3Arelevance%3Acategory%3AMSH25%3AinStockFlag%3Atrue%3AisLuxuryProduct%3Afalse
+          - img "image" [ref=e330]
+        - link [ref=e332] [cursor=pointer]:
+          - /url: /search/page-1?q=eyewear-overall%3Arelevance%3Alist%3AlistId_5b0b69794b724be9ac8a3f27a7a9ad08%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted+Items%3Acategory%3AMSH2416%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%25+and+more%3AdiscountFlag%3A30%2525%2B-%2B50%2525
+          - img "image" [ref=e335]
+        - link [ref=e337] [cursor=pointer]:
+          - /url: /search?text=Lingerie%20Fest:relevance:list:listId_00c9e9b38477446ba48f281aa8259f8f
+          - img "image" [ref=e340]
+        - link [ref=e342] [cursor=pointer]:
+          - /url: /search?text=Luggage%20Trolley%20and%20Backpack:relevance:list:listId_6ab64e3f38ce42a7826bfe5a4cdd64b1
+          - img "image" [ref=e345]
+        - link [ref=e347] [cursor=pointer]:
+          - /url: /search?text=Gadgets:relevance:list:listId_8989ae6f077b42bda42f80caaa428754
+          - img "image" [ref=e350]
+    - generic [ref=e352]:
+      - link [ref=e354] [cursor=pointer]:
+        - /url: /terms/kotak-tnc-offer
+        - img "image" [ref=e357]
+      - link [ref=e359] [cursor=pointer]:
+        - /url: /terms/au-bank-tnc
+        - img "image" [ref=e362]
+      - link [ref=e364] [cursor=pointer]:
+        - /url: /terms/hdfc-sale-tnc
+        - img "image" [ref=e367]
+      - link [ref=e369] [cursor=pointer]:
+        - /url: /terms/deutsche-tnc
+        - img "image" [ref=e372]
+      - link [ref=e374] [cursor=pointer]:
+        - /url: /terms/jandk-bank-tnc
+        - img "image" [ref=e377]
+    - generic [ref=e378]:
+      - heading "Brand Spotlight" [level=2] [ref=e380]
+      - generic [ref=e381]:
+        - generic [ref=e382]:
+          - link "image MIN. 50% + 12% OFF*" [ref=e384] [cursor=pointer]:
+            - /url: /search?text=Daali:relevance:list:listId_023876147fff4f1189c287ec09c939df
+            - generic [ref=e385]:
+              - img "image" [ref=e387]
+              - generic [ref=e388]: MIN. 50% + 12% OFF*
+          - link "image MIN. 50% OFF" [ref=e391] [cursor=pointer]:
+            - /url: /search/page-1?q=best%20deals%20-libas%3Arelevance%3Alist%3AlistId_7efb7f10cd5340febf29c4e5cb9e3c43%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25%20-%2070%25%3AdiscountFlag%3A70%25%20and%20more%3Adisplay-classification%3AAnarkali%20Set%3Adisplay-classification%3AAnarkali%20Sets%3Adisplay-classification%3AKurta%20Bottom%20Dupatta%20Set%3Adisplay-classification%3AKurta%20Bottom%20Set%3Adisplay-classification%3AKurta%20Set%3Adisplay-classification%3AKurta%20Sets%3Adisplay-classification%3AKurta%20set%3Adisplay-classification%3AKurta%20and%20Pant%20Set%20With%20Dupatta%3Adisplay-classification%3AKurta%20and%20Pant%20with%20Dupatta%3Adisplay-classification%3AKurta%3Adisplay-classification%3AKurtas%3Adisplay-classification%3AKurti%3Adisplay-classification%3AKurtis%3Adisplay-classification%3ASaree%20with%20Unstitched%20Blouse%3Adisplay-classification%3APalazzo%20Sets%3Adisplay-classification%3AKurta%20and%20Palazzo%20with%20Dupatta%3Adisplay-classification%3ADress
+            - generic [ref=e392]:
+              - img "image" [ref=e394]
+              - generic [ref=e395]: MIN. 50% OFF
+          - link "image UNDER ₹999" [ref=e398] [cursor=pointer]:
+            - /url: /search?text=Rangmanch%20By%20Pantaloons:relevance:list:listId_04ec08db7f624dd1abd8938acd83bbb4
+            - generic [ref=e399]:
+              - img "image" [ref=e401]
+              - generic [ref=e402]: UNDER ₹999
+          - link "image UP TO 40% + 12% OFF*" [ref=e405] [cursor=pointer]:
+            - /url: /search?q=titan:relevance:list:listId_5d73effae36a4d298170f1094f46acfa:inStockFlag:true:category:MSH1500
+            - generic [ref=e406]:
+              - img "image" [ref=e408]
+              - generic [ref=e409]: UP TO 40% + 12% OFF*
+          - link "image UP TO 40% + 12% OFF*" [ref=e412] [cursor=pointer]:
+            - /url: /search/page-1?q=watches+eoss%3Arelevance%3Alist%3AlistId_c729b9dd2d574f72826dba1938dadb2c%3AinStockFlag%3Atrue%3Acategory%3AMSH1501%3Abrand%3AMBH15B12822%3Abrand%3AMBH15W00206
+            - generic [ref=e413]:
+              - img "image" [ref=e415]
+              - generic [ref=e416]: UP TO 40% + 12% OFF*
+          - link "image UP TO 50% OFF" [ref=e419] [cursor=pointer]:
+            - /url: /beauty-&-grooming/c-msh25/page-1?q=%3Arelevance%3Acategory%3AMSH25%3AinStockFlag%3Atrue%3AisLuxuryProduct%3Afalse%3Abrand%3AMBH22B12699%3Abrand%3AMBH22B12700
+            - generic [ref=e420]:
+              - img "image" [ref=e422]
+              - generic [ref=e423]: UP TO 50% OFF
+          - link "image MIN. 30% OFF" [ref=e426] [cursor=pointer]:
+            - /url: /search?q=w+aurelia+curated+link%3Arelevance%3Alist%3AlistId_d481c3d7d13742219d8af1a2947ae092%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A10%25+-+30%25%3AdiscountFlag%3AUpto%2B10%2525
+            - generic [ref=e427]:
+              - img "image" [ref=e429]
+              - generic [ref=e430]: MIN. 30% OFF
+          - link "image UP TO 20% OFF" [ref=e433] [cursor=pointer]:
+            - /url: /search?text=Bioderma:relevance:list:listId_c523519acf544edb91ed7780bce74ce3
+            - generic [ref=e434]:
+              - img "image" [ref=e436]
+              - generic [ref=e437]: UP TO 20% OFF
+          - link "image MIN. 40% OFF" [ref=e440] [cursor=pointer]:
+            - /url: /search?text=Vero%20Moda:relevance:list:listId_43ec9d77e89640a8944ca7a92adf975b%3AisDiscountedPrice%3A%25E2%2582%25B939%252E5-%25E2%2582%25B9100
+            - generic [ref=e441]:
+              - img "image" [ref=e443]
+              - generic [ref=e444]: MIN. 40% OFF
+          - link "image EXPLORE NOW" [ref=e447] [cursor=pointer]:
+            - /url: /search?text=Enamor%20Lingerie:relevance:list:listId_1e4130e226b245e39ad24e6b5dcc8c76
+            - generic [ref=e448]:
+              - img "image" [ref=e450]
+              - generic [ref=e451]: EXPLORE NOW
+          - link "image UP TO 50% OFF" [ref=e454] [cursor=pointer]:
+            - /url: /search?text=Aldo%20and%20Guess:relevance:list:listId_98e66304ec4045c7a62e40262b97443a
+            - generic [ref=e455]:
+              - img "image" [ref=e457]
+              - generic [ref=e458]: UP TO 50% OFF
+          - link "image UP TO 85% OFF" [ref=e461] [cursor=pointer]:
+            - /url: /search?text=Zavya:relevance:list:listId_b359cd5a6302404d9f3a5b217bb8e36f
+            - generic [ref=e462]:
+              - img "image" [ref=e464]
+              - generic [ref=e465]: UP TO 85% OFF
+          - link "image UP TO 40% OFF" [ref=e468] [cursor=pointer]:
+            - /url: /hair/c-msh2513/?q=%3Arelevance%3Acategory%3AMSH2513%3AinStockFlag%3Atrue%3AisLuxuryProduct%3Afalse%3Abrand%3AMBH22B12320%3Abrand%3AMBH22B12887
+            - generic [ref=e469]:
+              - img "image" [ref=e471]
+              - generic [ref=e472]: UP TO 40% OFF
+          - link "image MIN. 50% OFF" [ref=e475] [cursor=pointer]:
+            - /url: /search?q=inc%205%20footwear:relevance:list:listId_984cfba80c3c4da383308d9a07798e3a:inStockFlag:true:discountFlag:50%25%20-%2070%25:discountFlag:70%25%20and+more:category:MSH1310
+            - generic [ref=e476]:
+              - img "image" [ref=e478]
+              - generic [ref=e479]: MIN. 50% OFF
+          - link "image UP TO 65% + 5% OFF*" [ref=e482] [cursor=pointer]:
+            - /url: /search?text=PRESTIGE%20%26%20BERGNER:relevance:list:listId_3674ae3ee2304131bcf12c08c2ad7d5a
+            - generic [ref=e483]:
+              - img "image" [ref=e485]
+              - generic [ref=e486]: UP TO 65% + 5% OFF*
+        - button [ref=e488] [cursor=pointer]
+    - generic [ref=e493]:
+      - generic [ref=e494]:
+        - link "image MIN. 40% + 10% OFF*" [ref=e496] [cursor=pointer]:
+          - /url: /search?q=uspa:relevance:list:listId_91076a7886f54abba4595fb890d3eac1:inStockFlag:true:category:MSH1116:isDiscountedPrice:%E2%82%B929.5-%E2%82%B9100
+          - generic [ref=e497]:
+            - img "image" [ref=e499]
+            - generic [ref=e500]: MIN. 40% + 10% OFF*
+        - link "image MIN. 40% + 12% OFF*" [ref=e503] [cursor=pointer]:
+          - /url: /search?text=Hoversoul:relevance:list:listId_b7761ead036b46fba18d377f93e00eee
+          - generic [ref=e504]:
+            - img "image" [ref=e506]
+            - generic [ref=e507]: MIN. 40% + 12% OFF*
+        - link "image MIN. 60% OFF" [ref=e510] [cursor=pointer]:
+          - /url: /search?text=Levis:relevance:list:listId_982c6952f1b64c12a0708e4bed46eeb2%3AisDiscountedPrice%3A%25E2%2582%25B959%252E5-%25E2%2582%25B9100
+          - generic [ref=e511]:
+            - img "image" [ref=e513]
+            - generic [ref=e514]: MIN. 60% OFF
+        - link "image UP TO 40% + 12% OFF*" [ref=e517] [cursor=pointer]:
+          - /url: /search?q=fossil:relevance:list:listId_37e9b51b1e9049e89d3f4f87ba1e50b5:inStockFlag:true:category:MSH1500
+          - generic [ref=e518]:
+            - img "image" [ref=e520]
+            - generic [ref=e521]: UP TO 40% + 12% OFF*
+        - link "image UP TO 30% OFF" [ref=e524] [cursor=pointer]:
+          - /url: /search?q=nike%20footwear:relevance:list:listId_7bd910a92737426980b3fd5ec30a86d0:inStockFlag:true:category:MSH1311
+          - generic [ref=e525]:
+            - img "image" [ref=e527]
+            - generic [ref=e528]: UP TO 30% OFF
+        - link "image MIN. 55% OFF" [ref=e531] [cursor=pointer]:
+          - /url: /search?q=wrogn%3Arelevance%3Alist%3AlistId_1212de068484421a941436388093e4de%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+          - generic [ref=e532]:
+            - img "image" [ref=e534]
+            - generic [ref=e535]: MIN. 55% OFF
+        - link "image 30% - 60% OFF" [ref=e538] [cursor=pointer]:
+          - /url: /search?q=adidas+footwear%3Arelevance%3Alist%3AlistId_e82c9d4e982b4ce9bb37e4aa263e759b%3AinStockFlag%3Atrue%3Acategory%3AMSH13%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+          - generic [ref=e539]:
+            - img "image" [ref=e541]
+            - generic [ref=e542]: 30% - 60% OFF
+        - link "image UP TO 25% OFF" [ref=e545] [cursor=pointer]:
+          - /url: /search?q=overall+fragrance%3Arelevance%3Alist%3AlistId_f4e7e37fd55946cda13ba146851e902a%3AinStockFlag%3Atrue%3Agenderbeauty-classification%3AMen%3Agenderbeauty-classification%3AUnisex
+          - generic [ref=e546]:
+            - img "image" [ref=e548]
+            - generic [ref=e549]: UP TO 25% OFF
+        - generic "Click to view more" [ref=e552]:
+          - generic [ref=e553]:
+            - img "image" [ref=e555]
+            - generic [ref=e556]: UP TO 50% OFF
+        - link "image UP TO 40% OFF" [ref=e559] [cursor=pointer]:
+          - /url: /search?q=asics+shoes%3Arelevance%3Alist%3AlistId_4cf8d18b1bb941ea8fe408293b3805b5%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted%2BItems
+          - generic [ref=e560]:
+            - img "image" [ref=e562]
+            - generic [ref=e563]: UP TO 40% OFF
+        - link "image UP TO 20% OFF" [ref=e566] [cursor=pointer]:
+          - /url: /search/?searchCategory=all&text=Kimirica
+          - generic [ref=e567]:
+            - img "image" [ref=e569]
+            - generic [ref=e570]: UP TO 20% OFF
+        - link "image MIN. 30% OFF" [ref=e573] [cursor=pointer]:
+          - /url: /search?q=tommy+hilfiger+ucb+aeropostale%3Arelevance%3Alist%3AlistId_3c70298cbe0541a28fbd7f4658221635%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+          - generic [ref=e574]:
+            - img "image" [ref=e576]
+            - generic [ref=e577]: MIN. 30% OFF
+        - link "image UP TO 40% OFF" [ref=e580] [cursor=pointer]:
+          - /url: /search/?q=asbah%20professional:relevance:inStockFlag:true:category:MSH2517100
+          - generic [ref=e581]:
+            - img "image" [ref=e583]
+            - generic [ref=e584]: UP TO 40% OFF
+        - link "image UP TO 25% + 10% OFF*" [ref=e587] [cursor=pointer]:
+          - /url: /search?text=DDecor:relevance:list:listId_91b5ce2f47004848a7e2e24683aab139&richplp=home-ddecor-hybrid-plp
+          - generic [ref=e588]:
+            - img "image" [ref=e590]
+            - generic [ref=e591]: UP TO 25% + 10% OFF*
+      - button [ref=e593] [cursor=pointer]
+    - generic [ref=e597]:
+      - heading "Flex O'Clock" [level=2] [ref=e599]
+      - generic [ref=e601]:
+        - link "image UP TO 40% + 12% OFF*" [ref=e603] [cursor=pointer]:
+          - /url: /search/page-1?q=watches+eoss%3Arelevance%3Alist%3AlistId_c729b9dd2d574f72826dba1938dadb2c%3AinStockFlag%3Atrue%3Acategory%3AMSH1500%3Abrand%3AMBH15B11035%3Abrand%3AMBH15W00279
+          - generic [ref=e604]:
+            - img "image" [ref=e606]
+            - generic [ref=e607]: UP TO 40% + 12% OFF*
+        - link "image MIN. 75% + 12% OFF*" [ref=e610] [cursor=pointer]:
+          - /url: /search/page-1?q=watches+eoss%3Arelevance%3Alist%3AlistId_c729b9dd2d574f72826dba1938dadb2c%3AinStockFlag%3Atrue%3Acategory%3AMSH1501%3Abrand%3AMBH15B10732%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - generic [ref=e611]:
+            - img "image" [ref=e613]
+            - generic [ref=e614]: MIN. 75% + 12% OFF*
+        - link "image UP TO 40% + 12% OFF*" [ref=e617] [cursor=pointer]:
+          - /url: /search/page-1?q=watches%20eoss:relevance:list:listId_c729b9dd2d574f72826dba1938dadb2c:inStockFlag:true:category:MSH1500:brand:MBH15B10871
+          - generic [ref=e618]:
+            - img "image" [ref=e620]
+            - generic [ref=e621]: UP TO 40% + 12% OFF*
+        - link "image UP TO 55% + 12% OFF*" [ref=e624] [cursor=pointer]:
+          - /url: /search/page-1?q=watches+eoss%3Arelevance%3Alist%3AlistId_c729b9dd2d574f72826dba1938dadb2c%3AinStockFlag%3Atrue%3Acategory%3AMSH15%3Abrand%3AMBH15B10683
+          - generic [ref=e625]:
+            - img "image" [ref=e627]
+            - generic [ref=e628]: UP TO 55% + 12% OFF*
+        - link "image UP TO 40% + 12% OFF*" [ref=e631] [cursor=pointer]:
+          - /url: /search/page-1?q=watches+eoss%3Arelevance%3Alist%3AlistId_c729b9dd2d574f72826dba1938dadb2c%3AinStockFlag%3Atrue%3Acategory%3AMSH15%3Abrand%3AMBH15F00052
+          - generic [ref=e632]:
+            - img "image" [ref=e634]
+            - generic [ref=e635]: UP TO 40% + 12% OFF*
+    - generic [ref=e637]:
+      - heading "Her Indianwear Era" [level=2] [ref=e639]
+      - generic [ref=e641]:
+        - link "image MIN. 30% OFF" [ref=e643] [cursor=pointer]:
+          - /url: /search?q=biba+soch+curated+link%3Arelevance%3Alist%3AlistId_288552ed342540208d47feb0ba2be649%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - generic [ref=e644]:
+            - img "image" [ref=e646]
+            - generic [ref=e647]: MIN. 30% OFF
+        - link "image MIN. 50% OFF" [ref=e650] [cursor=pointer]:
+          - /url: /search?text=Daali%20Eid%20Special:relevance:list:listId_aaee564b2a6449a2a68b9bb979887261&richplp=daali-hybrid&rcms=cft
+          - generic [ref=e651]:
+            - img "image" [ref=e653]
+            - generic [ref=e654]: MIN. 50% OFF
+        - link "image MIN. 60% OFF" [ref=e657] [cursor=pointer]:
+          - /url: /search?q=varanga%3Arelevance%3Alist%3AlistId_12b83614e65645aabfa6f05bbc06bde8%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - generic [ref=e658]:
+            - img "image" [ref=e660]
+            - generic [ref=e661]: MIN. 60% OFF
+        - link "image MIN. 30% OFF" [ref=e664] [cursor=pointer]:
+          - /url: /search?q=w+aurelia+curated+link%3Arelevance%3Alist%3AlistId_d481c3d7d13742219d8af1a2947ae092%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A10%25+-+30%25%3AdiscountFlag%3AUpto%2B10%2525
+          - generic [ref=e665]:
+            - img "image" [ref=e667]
+            - generic [ref=e668]: MIN. 30% OFF
+        - link "image UNDER ₹999" [ref=e671] [cursor=pointer]:
+          - /url: /search?text=Rangmanch%20By%20Pantaloons:relevance:list:listId_04ec08db7f624dd1abd8938acd83bbb4
+          - generic [ref=e672]:
+            - img "image" [ref=e674]
+            - generic [ref=e675]: UNDER ₹999
+    - generic [ref=e677]:
+      - heading "The Fashion Forecast" [level=2] [ref=e679]
+      - generic [ref=e680]:
+        - generic [ref=e681]:
+          - link "image UP TO 60% + 10% OFF*" [ref=e683] [cursor=pointer]:
+            - /url: /search?q=forever+new%3Arelevance%3Alist%3AlistId_738782a1d5d846aa88c3314b630bbdae%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted%2BItems&richplp=forever-new-hybrid-plp&rcms=cft
+            - generic [ref=e684]:
+              - img "image" [ref=e686]
+              - generic [ref=e687]: UP TO 60% + 10% OFF*
+          - link "image FLAT 35% + 10% OFF*" [ref=e690] [cursor=pointer]:
+            - /url: /womens-clothing-western-wear/c-msh1016?q=%3Arelevance%3Acategory%3AMSH1016%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00077
+            - generic [ref=e691]:
+              - img "image" [ref=e693]
+              - generic [ref=e694]: FLAT 35% + 10% OFF*
+          - link "image MIN. 30% + 10% OFF*" [ref=e697] [cursor=pointer]:
+            - /url: /womens-clothing-western-wear/c-msh1016?q=%3Arelevance%3Acategory%3AMSH1016%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10366
+            - generic [ref=e698]:
+              - img "image" [ref=e700]
+              - generic [ref=e701]: MIN. 30% + 10% OFF*
+          - link "image UNDER ₹999" [ref=e704] [cursor=pointer]:
+            - /url: /search?q=pantaloons%3Arelevance%3Alist%3AlistId_c0b38eb1f1db46a9ad365c09d86c5a51%3AinStockFlag%3Atrue%3Acategory%3AMSH1016%3Aprice%3A%E2%82%B90-%E2%82%B9999
+            - generic [ref=e705]:
+              - img "image" [ref=e707]
+              - generic [ref=e708]: UNDER ₹999
+          - link "image MIN. 30% + 10% OFF*" [ref=e711] [cursor=pointer]:
+            - /url: /search/page-1?q=u.s.polo%20assn:relevance:list:listId_2d1a0728a88a4a9893c9f3eef33e527a:inStockFlag:true:category:MSH1016
+            - generic [ref=e712]:
+              - img "image" [ref=e714]
+              - generic [ref=e715]: MIN. 30% + 10% OFF*
+          - link "image UP TO 50% OFF" [ref=e718] [cursor=pointer]:
+            - /url: /women's-clothing/c-msh10?q=%3Arelevance%3Acategory%3AMSH10%3AinStockFlag%3Atrue%3Abrand%3AMBH11B28752%3AdiscountAll%3ADiscounted%2BItems
+            - generic [ref=e719]:
+              - img "image" [ref=e721]
+              - generic [ref=e722]: UP TO 50% OFF
+        - button [ref=e724] [cursor=pointer]
+    - generic [ref=e728]:
+      - heading "The Men’s Edit" [level=2] [ref=e730]
+      - generic [ref=e731]:
+        - generic [ref=e732]:
+          - link "image MIN. 40% OFF" [ref=e734] [cursor=pointer]:
+            - /url: /search?q=louis+philippe%3Arelevance%3Alist%3AlistId_6f1f6f198e1749148953a97833517ca1%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%C2%A0%3AdiscountFlag%3A50%25+-+70%25%C2%A0%3Abrand%3AMBH11A00078%3Abrand%3AMBH11B10859%3Abrand%3AMBH11B10860%C2%A0%3Abrand%3AMBH11B10860%3AdiscountFlag%3A50%2525%2B-%2B70%2525&richplp=louis-philippe-hybrid-plp
+            - generic [ref=e735]:
+              - img "image" [ref=e737]
+              - generic [ref=e738]: MIN. 40% OFF
+          - link "image MIN. 40% OFF" [ref=e741] [cursor=pointer]:
+            - /url: /search?q=the+bear+house%3Arelevance%3Alist%3AlistId_b9635f5fe89b44bc8d5a893c99599544%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10247%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A30%2525%2B-%2B50%2525&richplp=the-bear-house-hybrid
+            - generic [ref=e742]:
+              - img "image" [ref=e744]
+              - generic [ref=e745]: MIN. 40% OFF
+          - link "image MIN. 40% + 20% OFF*" [ref=e748] [cursor=pointer]:
+            - /url: /search/page-1?q=arrow:relevance:list:listId_b155c42c95174636a7a1ad729b58ddea:inStockFlag:true:category:MSH11:isDiscountedPrice:%E2%82%B939.5-%E2%82%B9100:discountAll:Discounted%20Items
+            - generic [ref=e749]:
+              - img "image" [ref=e751]
+              - generic [ref=e752]: MIN. 40% + 20% OFF*
+          - link "image MIN. 50% + 10% OFF*" [ref=e755] [cursor=pointer]:
+            - /url: /search?q=puma%3Arelevance%3Alist%3AlistId_37f4cd2bcc6c4f8fbbc2b7ce7c9c8d03%3AinStockFlag%3Atrue%3Acategory%3AMSH11%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore&richplp=puma-hybrid&rcms=cft
+            - generic [ref=e756]:
+              - img "image" [ref=e758]
+              - generic [ref=e759]: MIN. 50% + 10% OFF*
+          - link "image MIN. 60% OFF" [ref=e762] [cursor=pointer]:
+            - /url: /search?q=spykar%3Arelevance%3Alist%3AlistId_b7a726ec52b8473ba3b774775ccc11b9%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00100%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+            - generic [ref=e763]:
+              - img "image" [ref=e765]
+              - generic [ref=e766]: MIN. 60% OFF
+          - link "image UNDER ₹2,499 + 15% OFF*" [ref=e769] [cursor=pointer]:
+            - /url: /search?q=united%20colours%20of%20benetton%3Arelevance%3Alist%3AlistId_0b42458094674ecb9468b1d48bcc782d%3AinStockFlag%3Atrue%3Acategory%3AMSH11%3AdiscountAll%3ADiscounted%20Items%3Aprice%3A%E2%82%B90-%E2%82%B92%2C499
+            - generic [ref=e770]:
+              - img "image" [ref=e772]
+              - generic [ref=e773]: UNDER ₹2,499 + 15% OFF*
+          - link "image UP TO 30% OFF" [ref=e776] [cursor=pointer]:
+            - /url: /search?q=damensch%3Arelevance%3Alist%3AlistId_31d586a2c2b745f596935ca9f8b7c1fc%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10482
+            - generic [ref=e777]:
+              - img "image" [ref=e779]
+              - generic [ref=e780]: UP TO 30% OFF
+        - button [ref=e782] [cursor=pointer]
+    - generic [ref=e786]:
+      - heading "WESTSIDE" [level=2] [ref=e788]
+      - generic [ref=e789]:
+        - generic [ref=e790]:
+          - link "image Indianwear" [ref=e792] [cursor=pointer]:
+            - /url: /search?text=Westside%20Indian%20Wear:relevance:list:listId_29142b50769f415088b0959a9472fb3e
+            - generic [ref=e793]:
+              - img "image" [ref=e795]
+              - generic [ref=e796]: Indianwear
+          - link "image Western Wear" [ref=e799] [cursor=pointer]:
+            - /url: /search?text=Westside%20Western%20Wear:relevance:list:listId_c40456634f174244a802ebfae9b917b2
+            - generic [ref=e800]:
+              - img "image" [ref=e802]
+              - generic [ref=e803]: Western Wear
+          - link "image Lingerie & Sleepwear" [ref=e806] [cursor=pointer]:
+            - /url: /search?text=Lingerie%20%26%20Sleepwear%20by%20Westside:relevance:list:listId_698781e7cf964086b85456c29aaf6c08
+            - generic [ref=e807]:
+              - img "image" [ref=e809]
+              - generic [ref=e810]: Lingerie & Sleepwear
+          - link "image Menswear" [ref=e813] [cursor=pointer]:
+            - /url: /search?text=Westside%20Menswear:relevance:list:listId_c095ab8f8ef6433eb133e118a75ba01f
+            - generic [ref=e814]:
+              - img "image" [ref=e816]
+              - generic [ref=e817]: Menswear
+          - link "image Footwear" [ref=e820] [cursor=pointer]:
+            - /url: /search?text=Westside%20Footwear:relevance:list:listId_d929a579da96403ca87672cfb39b51eb
+            - generic [ref=e821]:
+              - img "image" [ref=e823]
+              - generic [ref=e824]: Footwear
+          - link "image Kidswear" [ref=e827] [cursor=pointer]:
+            - /url: /search?text=Westside%20Kidswear:relevance:list:listId_40ef5162cc0142d189ff03e04b10f318
+            - generic [ref=e828]:
+              - img "image" [ref=e830]
+              - generic [ref=e831]: Kidswear
+          - link "image Home & Living" [ref=e834] [cursor=pointer]:
+            - /url: /search?text=Westside%20Home:relevance:list:listId_76b9563e9cee4810b3c1c89746e1bf1b
+            - generic [ref=e835]:
+              - img "image" [ref=e837]
+              - generic [ref=e838]: Home & Living
+          - link "image Beauty & Grooming" [ref=e841] [cursor=pointer]:
+            - /url: /search?text=Westside%20Beauty%20%26%20Accessories:relevance:list:listId_adbd10bdf87c413e933fea3375550430
+            - generic [ref=e842]:
+              - img "image" [ref=e844]
+              - generic [ref=e845]: Beauty & Grooming
+          - link "image Online Specials" [ref=e848] [cursor=pointer]:
+            - /url: /search?text=Westside%20Online%20Only:relevance:list:listId_436b12609fd140329cd65b8fe50adcc2
+            - generic [ref=e849]:
+              - img "image" [ref=e851]
+              - generic [ref=e852]: Online Specials
+          - link "image New Arrivals" [ref=e855] [cursor=pointer]:
+            - /url: /search?text=Westside%20New%20Arrivals:relevance:list:listId_34ee8959b38f45dda712acb75eb520b5
+            - generic [ref=e856]:
+              - img "image" [ref=e858]
+              - generic [ref=e859]: New Arrivals
+        - button [ref=e861] [cursor=pointer]
+    - generic [ref=e865]:
+      - heading "Step Into Now" [level=2] [ref=e867]
+      - generic [ref=e869]:
+        - link "image UP TO 60% OFF" [ref=e871] [cursor=pointer]:
+          - /url: /search/?q=puma:relevance:inStockFlag:true:category:MSH1320
+          - generic [ref=e872]:
+            - img "image" [ref=e874]
+            - generic [ref=e875]: UP TO 60% OFF
+        - link "image MIN. 50% OFF" [ref=e878] [cursor=pointer]:
+          - /url: /search?q=adidas+footwear%3Arelevance%3Alist%3AlistId_e82c9d4e982b4ce9bb37e4aa263e759b%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+          - generic [ref=e879]:
+            - img "image" [ref=e881]
+            - generic [ref=e882]: MIN. 50% OFF
+        - link "image UP TO 50% OFF" [ref=e885] [cursor=pointer]:
+          - /url: /search?q=skechers+shoes%3Arelevance%3Alist%3AlistId_ef95d1b1b619498695270e04df9659b2%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+          - generic [ref=e886]:
+            - img "image" [ref=e888]
+            - generic [ref=e889]: UP TO 50% OFF
+        - link "image UP TO 60% OFF" [ref=e892] [cursor=pointer]:
+          - /url: /search?text=Metro%20%26%20Mochi:relevance:list:listId_8d5b55a2dfa5498185ba7e31859a829d
+          - generic [ref=e893]:
+            - img "image" [ref=e895]
+            - generic [ref=e896]: UP TO 60% OFF
+        - link "image UP TO 70% OFF" [ref=e899] [cursor=pointer]:
+          - /url: /search?q=aldo+overall%3Arelevance%3Alist%3AlistId_9cf79484a9a34adc83a50ee546e45cf0%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+          - generic [ref=e900]:
+            - img "image" [ref=e902]
+            - generic [ref=e903]: UP TO 70% OFF
+    - generic [ref=e905]:
+      - heading "Glow Got Real" [level=2] [ref=e907]
+      - generic [ref=e908]:
+        - generic [ref=e909]:
+          - link [ref=e911] [cursor=pointer]:
+            - /url: /search?text=Lipsticks:relevance:list:listId_d0ad87498f504bafb2ddf77c7aec0e73
+            - img "image" [ref=e914]
+          - link [ref=e916] [cursor=pointer]:
+            - /url: /search?q=kajal%3Arelevance%3Alist%3AlistId_ea032d087be540c89cbb3c270cf4d7cb%3AinStockFlag%3Atrue%3Abrand%3AMBH22B13964%3Abrand%3AMBH22B27594%3Abrand%3AMBH22B12723%3Abrand%3AMBH22B12722%3Abrand%3AMBH22B27632%3Abrand%3AMBH22B13773%3Abrand%3AMBH22B13857%3Abrand%3AMBH22B12721%3Abrand%3AMBH22B27097%3Abrand%3AMBH22B26228%3Abrand%3AMBH22B12320%3Abrand%3AMBH22B12699%3Abrand%3AMBH22B25745%3Abrand%3AMBH22B26557%3Abrand%3AMBH22B12700%3Abrand%3AMBH22B15605%3Abrand%3AMBH22B13392%3Abrand%3AMBH22B12736%3Abrand%3AMBH22B12329%3Abrand%3AMBH22B12733%3Abrand%3AMBH22B25674
+            - img "image" [ref=e919]
+          - link [ref=e921] [cursor=pointer]:
+            - /url: /search?text=Face%20Creams:relevance:list:listId_466961a5cb8a4073b1338e02e7717f5f
+            - img "image" [ref=e924]
+          - link [ref=e926] [cursor=pointer]:
+            - /url: /search?text=Serums:relevance:list:listId_d45e317c590f4f51b8ee364f5a758858
+            - img "image" [ref=e929]
+          - link [ref=e931] [cursor=pointer]:
+            - /url: /search?text=Suncare:relevance:list:listId_f94c91e8048d45a592a59fe72357fc7a
+            - img "image" [ref=e934]
+          - link [ref=e936] [cursor=pointer]:
+            - /url: /search?text=Shampoo%20%26%20Conditioner:relevance:list:listId_883b3a8449b34783bcbaf9ae4fb7815c
+            - img "image" [ref=e939]
+          - link [ref=e941] [cursor=pointer]:
+            - /url: /search?text=Bath%20Body%20and%20Hygeine:relevance:list:listId_28ec9dab21544a95a430fb0172489b2c
+            - img "image" [ref=e944]
+          - link [ref=e946] [cursor=pointer]:
+            - /url: /search?text=Holistics%20Nutrition:relevance:list:listId_29a14fabab70482482d35ff2266559db
+            - img "image" [ref=e949]
+          - link [ref=e951] [cursor=pointer]:
+            - /url: /search?text=Tools%20and%20Accessories:relevance:list:listId_a24511e9e84e46ccbbcb47baee62c1cc
+            - img "image" [ref=e954]
+          - link [ref=e956] [cursor=pointer]:
+            - /url: /search?q=overall%20fragrance:relevance:list:listId_f4e7e37fd55946cda13ba146851e902a:inStockFlag:true:category:MSH2511100104
+            - img "image" [ref=e959]
+          - link [ref=e961] [cursor=pointer]:
+            - /url: /search/?q=lip%20balm:relevance:inStockFlag:true:category:MSH2514102100
+            - img "image" [ref=e964]
+          - link [ref=e966] [cursor=pointer]:
+            - /url: /search?text=Day%20regime%20Cleansing:relevance:list:listId_7cfc5f1f33654e6ea94414deee569a68
+            - img "image" [ref=e969]
+        - button [ref=e970] [cursor=pointer]
+    - generic [ref=e974]:
+      - heading "Base Layer" [level=2] [ref=e976]
+      - generic [ref=e977]:
+        - generic [ref=e978]:
+          - link "image STARTS AT ₹199" [ref=e980] [cursor=pointer]:
+            - /url: /search?q=jockey%3Arelevance%3Alist%3AlistId_7c7b7e9d2d9846899e2b86f03bc65f2a%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00035&richplp=men-jockey-hybrid-plp
+            - generic [ref=e981]:
+              - img "image" [ref=e983]
+              - generic [ref=e984]: STARTS AT ₹199
+          - link "image UP TO 60% OFF" [ref=e987] [cursor=pointer]:
+            - /url: /inner-&-nightwear/c-msh1014/page-1?q=%3Arelevance%3AinStockFlag%3Atrue%3Acategory%3AMSH1014%3Abrand%3AMBH11A00032%3AdiscountAll%3ADiscounted%2BItems
+            - generic [ref=e988]:
+              - img "image" [ref=e990]
+              - generic [ref=e991]: UP TO 60% OFF
+          - link "image UP TO 50% OFF" [ref=e994] [cursor=pointer]:
+            - /url: /search?q=damensch%3Arelevance%3Alist%3AlistId_31d586a2c2b745f596935ca9f8b7c1fc%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10482
+            - generic [ref=e995]:
+              - img "image" [ref=e997]
+              - generic [ref=e998]: UP TO 50% OFF
+          - link "image EXPLORE NOW" [ref=e1001] [cursor=pointer]:
+            - /url: /search?text=Enamor%20Lingerie:relevance:list:listId_1e4130e226b245e39ad24e6b5dcc8c76
+            - generic [ref=e1002]:
+              - img "image" [ref=e1004]
+              - generic [ref=e1005]: EXPLORE NOW
+          - link "image MIN. 30% OFF" [ref=e1008] [cursor=pointer]:
+            - /url: /inner-&-nightwear/c-msh1014/?q=%3Arelevance%3AinStockFlag%3Atrue%3Acategory%3AMSH1014%3Abrand%3AMBH11A00353%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+            - generic [ref=e1009]:
+              - img "image" [ref=e1011]
+              - generic [ref=e1012]: MIN. 30% OFF
+          - generic "Click to view more" [ref=e1015]:
+            - generic [ref=e1016]:
+              - img "image" [ref=e1018]
+              - generic [ref=e1019]: UP TO 30% OFF
+        - button [ref=e1021] [cursor=pointer]
+    - generic [ref=e1025]:
+      - heading "Travel Starts Here" [level=2] [ref=e1027]
+      - generic [ref=e1028]:
+        - generic [ref=e1029]:
+          - link "image UP TO 50% + 10% OFF*" [ref=e1031] [cursor=pointer]:
+            - /url: /search?text=guess%20bags:relevance:list:listId_e4b84ac2018945e2b08c9152c3a503af
+            - generic [ref=e1032]:
+              - img "image" [ref=e1034]
+              - generic [ref=e1035]: UP TO 50% + 10% OFF*
+          - link "image UP TO 60% OFF" [ref=e1038] [cursor=pointer]:
+            - /url: /search?q=skybags+and+aristocrat%3Arelevance%3Alist%3AlistId_120c09687c354b2cac709cb155b8c51b%3AinStockFlag%3Atrue%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+            - generic [ref=e1039]:
+              - img "image" [ref=e1041]
+              - generic [ref=e1042]: UP TO 60% OFF
+          - link "image UP TO 50% OFF" [ref=e1045] [cursor=pointer]:
+            - /url: /search?q=lavie+and++lavie+sports%3Arelevance%3Alist%3AlistId_0e604379f39142b099ace34fbeaf7fcc%3AinStockFlag%3Atrue%3Abrand%3AMBH16B27861%3Abrand%3AMBH16W00122%3Abrand%3AMBH16B27459%3Abrand%3AMBH16B27842%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore
+            - generic [ref=e1046]:
+              - img "image" [ref=e1048]
+              - generic [ref=e1049]: UP TO 50% OFF
+          - link "image UP TO 80% OFF" [ref=e1052] [cursor=pointer]:
+            - /url: /search?q=nasher+miles%3Arelevance%3Alist%3AlistId_bf03900442e84218be9038470f96e618%3AinStockFlag%3Atrue%3AdiscountFlag%3A70%2525%2Band%2Bmore
+            - generic [ref=e1053]:
+              - img "image" [ref=e1055]
+              - generic [ref=e1056]: UP TO 80% OFF
+          - link "image UP TO 50% OFF" [ref=e1059] [cursor=pointer]:
+            - /url: /search?q=aldo+bags%3Arelevance%3Alist%3AlistId_866a6c01fbc64101971624c3f28494b8%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted%2BItems
+            - generic [ref=e1060]:
+              - img "image" [ref=e1062]
+              - generic [ref=e1063]: UP TO 50% OFF
+          - link "image UP TO 40% OFF" [ref=e1066] [cursor=pointer]:
+            - /url: /search?q=uppercase%3Arelevance%3Alist%3AlistId_a6993ac270aa4e429aa7fcc2ae9dc5c0%3AinStockFlag%3Atrue%3AdiscountFlag%3A10%25+-+30%25%3AdiscountFlag%3A30%2525%2B-%2B50%2525
+            - generic [ref=e1067]:
+              - img "image" [ref=e1069]
+              - generic [ref=e1070]: UP TO 40% OFF
+          - link "image UP TO 70% OFF" [ref=e1073] [cursor=pointer]:
+            - /url: /search?q=vip%3Arelevance%3Alist%3AlistId_5ce399cb29c349cd8c530e4f2f128c7c%3AinStockFlag%3Atrue%3AdiscountFlag%3AUpto+10%25%3AdiscountFlag%3A10%25+-+30%25%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+            - generic [ref=e1074]:
+              - img "image" [ref=e1076]
+              - generic [ref=e1077]: UP TO 70% OFF
+        - button [ref=e1079] [cursor=pointer]
+    - generic [ref=e1083]:
+      - heading "Shine Stayed On" [level=2] [ref=e1085]
+      - generic [ref=e1086]:
+        - generic [ref=e1087]:
+          - link "image UP TO 30% + 5% OFF*" [ref=e1089] [cursor=pointer]:
+            - /url: /search?text=Mia%20by%20Tanishq:relevance:list:listId_459fad691dcb480fab1c1bd73b4ffa07&richplp=mia-by-tanishq-hybrid-plp
+            - generic [ref=e1090]:
+              - img "image" [ref=e1092]
+              - generic [ref=e1093]: UP TO 30% + 5% OFF*
+          - link "image MIN. 50% OFF" [ref=e1096] [cursor=pointer]:
+            - /url: /search?text=Giva:relevance:list:listId_24eb886de29e4e09b6427b88a518a96f&richplp=giva-hybrid-plp
+            - generic [ref=e1097]:
+              - img "image" [ref=e1099]
+              - generic [ref=e1100]: MIN. 50% OFF
+          - link "image UP TO 75% OFF*" [ref=e1103] [cursor=pointer]:
+            - /url: /search?text=Zavya:relevance:list:listId_b359cd5a6302404d9f3a5b217bb8e36f
+            - generic [ref=e1104]:
+              - img "image" [ref=e1106]
+              - generic [ref=e1107]: UP TO 75% OFF*
+          - link "image STARTS AT ₹4,999" [ref=e1110] [cursor=pointer]:
+            - /url: /search?text=Malabar%20Gold%20and%20Diamonds:relevance:list:listId_ff4ea2dbca544920b6ef0e2329f03130
+            - generic [ref=e1111]:
+              - img "image" [ref=e1113]
+              - generic [ref=e1114]: STARTS AT ₹4,999
+          - link "image UP TO 50% OFF" [ref=e1117] [cursor=pointer]:
+            - /url: /search?text=Shaya%20by%20Caratlane:relevance:list:listId_ee1732c6348c4de88c506afb5aa9fd6a&richplp=shaya-brand-hybrid
+            - generic [ref=e1118]:
+              - img "image" [ref=e1120]
+              - generic [ref=e1121]: UP TO 50% OFF
+          - link "image MIN. 70% + 20% OFF*" [ref=e1124] [cursor=pointer]:
+            - /url: /search?text=Zaveri%20Pearls:relevance:list:listId_6a2b510fd04c4ceb8b79f1507c1f9c3e&richplp=zaveri-pearls-hybrid-plp
+            - generic [ref=e1125]:
+              - img "image" [ref=e1127]
+              - generic [ref=e1128]: MIN. 70% + 20% OFF*
+        - button [ref=e1130] [cursor=pointer]
+    - generic [ref=e1134]:
+      - heading "Living Levelled Up" [level=2] [ref=e1136]
+      - generic [ref=e1137]:
+        - generic [ref=e1138]:
+          - link "image MIN. 10% + 10% OFF*" [ref=e1140] [cursor=pointer]:
+            - /url: /search?q=prestige+%26+bergner%3Arelevance%3Alist%3AlistId_3674ae3ee2304131bcf12c08c2ad7d5a%3AinStockFlag%3Atrue%3AdiscountFlag%3A10%25+-+30%25%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+            - generic [ref=e1141]:
+              - img "image" [ref=e1143]
+              - generic [ref=e1144]: MIN. 10% + 10% OFF*
+          - link "image FLAT 20% + 10% OFF*" [ref=e1147] [cursor=pointer]:
+            - /url: /search?text=Monte%20Carlo%20Home:relevance:list:listId_3ce6582e596c4d9a89496e425f6aee50
+            - generic [ref=e1148]:
+              - img "image" [ref=e1150]
+              - generic [ref=e1151]: FLAT 20% + 10% OFF*
+          - link "image MIN. 50% + 10% OFF*" [ref=e1154] [cursor=pointer]:
+            - /url: /search?q=homesake%3Arelevance%3Alist%3AlistId_994214916355426ca5dfd4d216b3d42b%3AinStockFlag%3Atrue%3AdiscountFlag%3A50%25+-+70%25%3AdiscountFlag%3A70%2525%2Band%2Bmore&richplp=homesake-hybrid-plp
+            - generic [ref=e1155]:
+              - img "image" [ref=e1157]
+              - generic [ref=e1158]: MIN. 50% + 10% OFF*
+          - link "image MIN. 10% + 10% OFF*" [ref=e1161] [cursor=pointer]:
+            - /url: /search/?searchCategory=all&text=titan%20clock
+            - generic [ref=e1162]:
+              - img "image" [ref=e1164]
+              - generic [ref=e1165]: MIN. 10% + 10% OFF*
+          - link "image UP TO 75% + 10% OFF*" [ref=e1168] [cursor=pointer]:
+            - /url: /search?text=Godrej%20Interio%20%26%20Durian:relevance:list:listId_3f2d703817324083bf79244fb866caf7&richplp=durian-hybrid-plp
+            - generic [ref=e1169]:
+              - img "image" [ref=e1171]
+              - generic [ref=e1172]: UP TO 75% + 10% OFF*
+          - link "image UP TO 25% OFF" [ref=e1175] [cursor=pointer]:
+            - /url: /search?text=DDecor:relevance:list:listId_91b5ce2f47004848a7e2e24683aab139&richplp=home-ddecor-hybrid-plp
+            - generic [ref=e1176]:
+              - img "image" [ref=e1178]
+              - generic [ref=e1179]: UP TO 25% OFF
+          - link "image MIN. 10% + 10% OFF*" [ref=e1182] [cursor=pointer]:
+            - /url: /search?text=Goodhomes:relevance:list:listId_b6858555c99845f9b1dc91f34b77b98f&richplp=goodhomes-hybrid-plp&rcms=cft
+            - generic [ref=e1183]:
+              - img "image" [ref=e1185]
+              - generic [ref=e1186]: MIN. 10% + 10% OFF*
+          - link "image UP TO 50% + 10% OFF*" [ref=e1189] [cursor=pointer]:
+            - /url: /search?text=Borosil:relevance:list:listId_766ef35e4d6a4ea2bb0ec0a93a6cef80
+            - generic [ref=e1190]:
+              - img "image" [ref=e1192]
+              - generic [ref=e1193]: UP TO 50% + 10% OFF*
+          - link "image MIN. 30% + 10% OFF*" [ref=e1196] [cursor=pointer]:
+            - /url: /search?text=Urban%20Space:relevance:list:listId_046fe07cc7574ca19d3d639a860caa0d&richplp=urban-space-hybrid-plp
+            - generic [ref=e1197]:
+              - img "image" [ref=e1199]
+              - generic [ref=e1200]: MIN. 30% + 10% OFF*
+          - link "image UP TO 60% OFF" [ref=e1203] [cursor=pointer]:
+            - /url: /search?text=Madesa:relevance:list:listId_014b786481454ea2be736819b497e6f2
+            - generic [ref=e1204]:
+              - img "image" [ref=e1206]
+              - generic [ref=e1207]: UP TO 60% OFF
+        - button [ref=e1209] [cursor=pointer]
+    - generic [ref=e1213]:
+      - heading "Tiny, Big Energy" [level=2] [ref=e1215]
+      - generic [ref=e1216]:
+        - generic [ref=e1217]:
+          - link "image MIN. 30% OFF" [ref=e1219] [cursor=pointer]:
+            - /url: /search?q=kids+apparel+brands%3Arelevance%3Alist%3AlistId_19ea32a59aab48649ed4306d6455b4ac%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00238%3Abrand%3AMBH11B27696%3AisDiscountedPrice%3A%25E2%2582%25B929%252E5-%25E2%2582%25B9100
+            - generic [ref=e1220]:
+              - img "image" [ref=e1222]
+              - generic [ref=e1223]: MIN. 30% OFF
+          - link "image UNDER ₹699" [ref=e1226] [cursor=pointer]:
+            - /url: /search?q=pantaloons%20kids%3Arelevance%3Alist%3AlistId_51deac00fc134effb97605f250ee77fa%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10591%3Abrand%3AMBH11B10592%3Aprice%3A%E2%82%B90-%E2%82%B9699
+            - generic [ref=e1227]:
+              - img "image" [ref=e1229]
+              - generic [ref=e1230]: UNDER ₹699
+          - link "image MIN. 30% OFF" [ref=e1233] [cursor=pointer]:
+            - /url: /search?text=Jack%20%26%20Jones%20Junior%20-%20Vero%20Moda%20Girls:relevance:list:listId_bceaa0561fe8453aa7aa71f9b1da9056
+            - generic [ref=e1234]:
+              - img "image" [ref=e1236]
+              - generic [ref=e1237]: MIN. 30% OFF
+          - link "image MIN. 40% OFF" [ref=e1240] [cursor=pointer]:
+            - /url: /kids/c-msh21/page-1?q=%3Arelevance%3Acategory%3AMSH21%3AinStockFlag%3Atrue%3Abrand%3AMBH11A00613%3Abrand%3AMBH11B27383
+            - generic [ref=e1241]:
+              - img "image" [ref=e1243]
+              - generic [ref=e1244]: MIN. 40% OFF
+          - link "image UP TO 70% OFF" [ref=e1247] [cursor=pointer]:
+            - /url: /kids/c-msh21/page-1?q=%3Arelevance%3Acategory%3AMSH21%3AinStockFlag%3Atrue%3Abrand%3AMBH11B10871%3Abrand%3AMBH11A00052%3Abrand%3AMBH11A00146%3Abrand%3AMBH11A00023
+            - generic [ref=e1248]:
+              - img "image" [ref=e1250]
+              - generic [ref=e1251]: UP TO 70% OFF
+          - link "image MIN. 50% OFF" [ref=e1254] [cursor=pointer]:
+            - /url: /search?q=infants+wear%3Arelevance%3Alist%3AlistId_64227d7f4cae4a5a9a5d29e3ea6b5c11%3AinStockFlag%3Atrue%3Abrand%3AMBH11B12655%3Abrand%3AMBH11B10161
+            - generic [ref=e1255]:
+              - img "image" [ref=e1257]
+              - generic [ref=e1258]: MIN. 50% OFF
+          - link "image STARTS AT ₹199" [ref=e1261] [cursor=pointer]:
+            - /url: /search?q=kids+activewear%3Arelevance%3Alist%3AlistId_ee7a481fe3b94d68b06805462bff50a9%3AinStockFlag%3Atrue%3Abrand%3AMBH11F00009%3Abrand%3AMBH11B27476%3Abrand%3AMBH11B27510%3Abrand%3AMBH11B27509%3Abrand%3AMBH11B27480%3Abrand%3AMBH11B27508%3Abrand%3AMBH11B27489%3Abrand%3AMBH11B27527%3Abrand%3AMBH11B27478%3Abrand%3AMBH11B27484%3Abrand%3AMBH11B27490%3Abrand%3AMBH11B27479%3Abrand%3AMBH11B27556%3Abrand%3AMBH11B27486%3Abrand%3AMBH11B27488%3Abrand%3AMBH11B27491%3Abrand%3AMBH11B27485
+            - generic [ref=e1262]:
+              - img "image" [ref=e1264]
+              - generic [ref=e1265]: STARTS AT ₹199
+          - link "image UP TO 40% OFF" [ref=e1268] [cursor=pointer]:
+            - /url: /kids/c-msh21/page-1?q=%3Arelevance%3Acategory%3AMSH21%3AinStockFlag%3Atrue%3AdiscountAll%3ADiscounted+Items%3Abrand%3AMBH11W00213%3Abrand%3AMBH11B27753%3AdiscountFlag%3A30%25+-+50%25%3AdiscountFlag%3A50%2525%2B-%2B70%2525
+            - generic [ref=e1269]:
+              - img "image" [ref=e1271]
+              - generic [ref=e1272]: UP TO 40% OFF
+          - link "image MIN. 40% OFF" [ref=e1275] [cursor=pointer]:
+            - /url: /search?q=kids+apparel+brands%3Arelevance%3Alist%3AlistId_19ea32a59aab48649ed4306d6455b4ac%3AinStockFlag%3Atrue%3Abrand%3AMBH11B11389%3Abrand%3AMBH11A00230%3AisDiscountedPrice%3A%25E2%2582%25B939%252E5-%25E2%2582%25B9100
+            - generic [ref=e1276]:
+              - img "image" [ref=e1278]
+              - generic [ref=e1279]: MIN. 40% OFF
+          - link "image UNDER ₹699" [ref=e1282] [cursor=pointer]:
+            - /url: /search?q=bolly%20lounge%20%26%20ed-a-mamma%3Arelevance%3Alist%3AlistId_2cb85eabdd674bf9a62e0d6bfe0431fa%3AinStockFlag%3Atrue%3Aprice%3A%E2%82%B90-%E2%82%B9699
+            - generic [ref=e1283]:
+              - img "image" [ref=e1285]
+              - generic [ref=e1286]: UNDER ₹699
+        - button [ref=e1288] [cursor=pointer]
+    - generic [ref=e1292]:
+      - heading "The Tech Space" [level=2] [ref=e1294]
+      - generic [ref=e1296]:
+        - link "image UP TO 45% OFF" [ref=e1298] [cursor=pointer]:
+          - /url: /search/page-1?q=gadgets%3Arelevance%3Alist%3AlistId_8989ae6f077b42bda42f80caaa428754%3AinStockFlag%3Atrue%3Abrand%3AMBH12B10817%3Abrand%3AMBH12E00002
+          - generic [ref=e1299]:
+            - img "image" [ref=e1301]
+            - generic [ref=e1302]: UP TO 45% OFF
+        - link "image UP TO 65% OFF" [ref=e1305] [cursor=pointer]:
+          - /url: /search/page-1?q=gadgets:relevance:list:listId_8989ae6f077b42bda42f80caaa428754:inStockFlag:true:brand:MBH12B15180:brand:MBH12B10285
+          - generic [ref=e1306]:
+            - img "image" [ref=e1308]
+            - generic [ref=e1309]: UP TO 65% OFF
+        - link "image UP TO 50% OFF" [ref=e1312] [cursor=pointer]:
+          - /url: /search?q=gadgets%3Arelevance%3Alist%3AlistId_8989ae6f077b42bda42f80caaa428754%3AinStockFlag%3Atrue%3Abrand%3AMBH12E00279
+          - generic [ref=e1313]:
+            - img "image" [ref=e1315]
+            - generic [ref=e1316]: UP TO 50% OFF
+        - link "image UP TO 70% OFF" [ref=e1319] [cursor=pointer]:
+          - /url: /search?q=boat%20%7C%20noice%20:isProductNew:list:listId_068b313d82ca4b62887c1c48d2adff5e:inStockFlag:true
+          - generic [ref=e1320]:
+            - img "image" [ref=e1322]
+            - generic [ref=e1323]: UP TO 70% OFF
+        - link "image UP TO 50% OFF" [ref=e1326] [cursor=pointer]:
+          - /url: /search?text=Marshall%20%7C%20JBL:relevance:list:listId_e8e83df3f2744d8cbca71d30f54c847f
+          - generic [ref=e1327]:
+            - img "image" [ref=e1329]
+            - generic [ref=e1330]: UP TO 50% OFF
+    - generic [ref=e1335]:
+      - link [ref=e1338] [cursor=pointer]:
+        - /url: /fraud-call-page?cms=cft
+        - img "image" [ref=e1340]
+      - link [ref=e1343] [cursor=pointer]:
+        - /url: /fraud-call-page?cms=cft
+        - img "image" [ref=e1345]
+      - link [ref=e1348] [cursor=pointer]:
+        - /url: /fraud-call-page?cms=cft
+        - img "image" [ref=e1350]
+  - generic [ref=e67]:
+    - img "Tata Trust" [ref=e71]
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: Tata MarketPlace
+          - link "About Us" [ref=e77] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/aboutus
+          - link "Careers" [ref=e78] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/careers
+          - link "Terms of Use" [ref=e79] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/terms-of-use
+          - link "Privacy Policy" [ref=e80] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/privacy-policy
+          - link "Affiliates" [ref=e81] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/affiliates
+          - link "Sitemap" [ref=e82] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/sitemap
+          - link "Blog" [ref=e83] [cursor=pointer]:
+            - /url: https://blog.tatacliq.com/
+        - generic [ref=e84]:
+          - generic [ref=e85]: Customer Service
+          - link "Shopping" [ref=e86] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/shopping-faq
+          - link "Offers & Promotions" [ref=e87] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/offers-promotion-faq
+          - link "Payments" [ref=e88] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/payments-faq
+          - link "Cancellation" [ref=e89] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/cancellation-faq
+          - link "Returns & Refunds" [ref=e90] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-faq
+          - link "Returns Policy" [ref=e91] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/returns-policy
+          - link "Electronics Return Policy" [ref=e92] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/electronics-return-policy
+          - link "Contact Us" [ref=e93] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/contactus
+          - link "Reviews Guidelines" [ref=e94] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/reviews-guidelines
+          - link "Home & Furniture Return Policy" [ref=e95] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/furniture-return-policy
+          - link "Replacement Policy" [ref=e96] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/terms/replacement-policy-tnc
+        - generic [ref=e97]:
+          - generic [ref=e98]: My Tata CLiQ
+          - link "My Account" [ref=e99] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account
+          - link "My Orders" [ref=e100] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/my-account/orders
+          - link "My Shopping Bag" [ref=e101] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/cart
+          - link "My Wishlist" [ref=e102] [cursor=pointer]:
+            - /url: https://www.tatacliq.com/wishlist
+      - generic [ref=e104]:
+        - heading "Tata CLiQ Offerings" [level=1] [ref=e105]
+        - link "Watches for Men" [ref=e106] [cursor=pointer]:
+          - /url: /watches-men/c-msh1500
+        - text: "|"
+        - link "Campus Shoes" [ref=e107] [cursor=pointer]:
+          - /url: /campus/c-mbh13b10665/page-1
+        - text: "|"
+        - link "Sandals for Men" [ref=e108] [cursor=pointer]:
+          - /url: /men-sandals-floaters/c-msh1311127
+        - text: "|"
+        - link "Sneakers for Men" [ref=e109] [cursor=pointer]:
+          - /url: /men-sneakers/c-msh1311115
+        - text: "|"
+        - link "Reebok Shoes" [ref=e110] [cursor=pointer]:
+          - /url: /reebok/c-mbh13a00099
+        - text: "|"
+        - link "Cotton Kurtis" [ref=e111] [cursor=pointer]:
+          - /url: /womens-clothing-ethnic-wear-kurtis-kurtas/c-msh1012100
+        - text: "|"
+        - link "Woodland Shoes" [ref=e112] [cursor=pointer]:
+          - /url: /woodland/c-mbh13f00086
+        - text: "|"
+        - link "Jumpsuits" [ref=e113] [cursor=pointer]:
+          - /url: /womens-clothing-western-wear-jumpsuits/c-msh1016108
+        - text: "|"
+        - link "Allen Solly" [ref=e114] [cursor=pointer]:
+          - /url: /allen-solly/c-mbh11a00023
+        - text: "|"
+        - link "Sparx Shoes" [ref=e115] [cursor=pointer]:
+          - /url: /sparx/c-mbh13f00116
+        - text: "|"
+        - link "Gold Rings" [ref=e116] [cursor=pointer]:
+          - /url: /jewellery-gold-rings/c-msh2012111
+        - text: "|"
+        - link "Formal Shoes for Men" [ref=e117] [cursor=pointer]:
+          - /url: /men-formal/c-msh1311112
+        - text: "|"
+        - link "Sports Shoes for Men" [ref=e118] [cursor=pointer]:
+          - /url: /men-sports-shoes/c-msh1311128
+        - text: "|"
+        - link "Wallets for Men" [ref=e119] [cursor=pointer]:
+          - /url: /accessories-mens-bags-wallets/c-msh1604000
+        - text: "|"
+        - link "Ladies Watches" [ref=e120] [cursor=pointer]:
+          - /url: /watches-women/c-msh1501
+        - text: "|"
+        - link "Trolley Bags" [ref=e121] [cursor=pointer]:
+          - /url: /accessories-mens-bags-luggage-trolley/c-msh1604007
+        - text: "|"
+        - link "Handbags for Women" [ref=e122] [cursor=pointer]:
+          - /url: /accessories-women-bags/c-msh1600
+        - text: "|"
+        - link "Sling Bags for Women" [ref=e123] [cursor=pointer]:
+          - /url: /accessories-women-bags-sling-bags/c-msh1600000
+        - text: "|"
+        - link "Casual Shoes for Men" [ref=e124] [cursor=pointer]:
+          - /url: /men-casual/c-msh1311113
+        - text: "|"
+        - link "Boots for Men" [ref=e125] [cursor=pointer]:
+          - /url: /men-boots/c-msh1311114
+        - text: "|"
+        - link "Digital Watches" [ref=e126] [cursor=pointer]:
+          - /url: /watches-men-digital/c-msh1500001
+        - text: "|"
+        - link "Sonata Watches" [ref=e127] [cursor=pointer]:
+          - /url: /sonata/c-mbh15w00181/page-1
+        - text: "|"
+        - link "Sneakers for Women" [ref=e128] [cursor=pointer]:
+          - /url: /footwear-women-sneakers/c-msh1310115
+        - text: "|"
+        - link "Running Shoes" [ref=e129] [cursor=pointer]:
+          - /url: /men-sports-shoes-running/c-msh1311128100
+        - text: "|"
+        - link "Puma Shoes" [ref=e130] [cursor=pointer]:
+          - /url: /puma/c-mbh13a00168
+        - text: "|"
+        - link "Boots for Women" [ref=e131] [cursor=pointer]:
+          - /url: /footwear-women-boots/c-msh1310114
+        - text: "|"
+        - link "Skechers" [ref=e132] [cursor=pointer]:
+          - /url: /skechers/c-mbh13f00073
+        - text: "|"
+        - link "Malabargold" [ref=e133] [cursor=pointer]:
+          - /url: /malabar-gold-and-diamonds/c-mbh19b10147/page-1
+        - text: "|"
+        - link "Fabindia" [ref=e134] [cursor=pointer]:
+          - /url: /fabindia/c-mbh11a00198
+        - text: "|"
+        - link "Utsa" [ref=e135] [cursor=pointer]:
+          - /url: /utsa/c-mbh11a00191
+        - text: "|"
+        - link "Vark" [ref=e136] [cursor=pointer]:
+          - /url: /vark/c-mbh11a00269/page-1
+        - text: "|"
+        - link "Gia" [ref=e137] [cursor=pointer]:
+          - /url: /gia/c-mbh11a00187/page-1
+        - text: "|"
+        - link "LOV" [ref=e138] [cursor=pointer]:
+          - /url: /lov/c-mbh11a00177/page-1
+        - text: "|"
+        - link "Sitemap" [ref=e139] [cursor=pointer]:
+          - /url: /sitemap
+        - text: "|"
+        - link "Mens sports" [ref=e140] [cursor=pointer]:
+          - /url: /sports-wear/c-msh1118
+        - text: "|"
+        - link "Mens formal" [ref=e141] [cursor=pointer]:
+          - /url: /formal-wear/c-msh1117
+        - text: "|"
+        - link "Mens casual" [ref=e142] [cursor=pointer]:
+          - /url: /casual-wear/c-msh1116
+        - text: "|"
+        - link "Mens innerwear" [ref=e143] [cursor=pointer]:
+          - /url: mens-clothing-inner-nightwear/c-msh1114
+    - generic [ref=e145]:
+      - generic [ref=e146]:
+        - generic [ref=e147]: Download App
+        - link "Download App" [ref=e148] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.tul.tatacliq
+        - link "Download App" [ref=e152] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/tata-cliq-online-shopping/id1101619385?ls=1&mt=8
+      - generic [ref=e156]:
+        - link "Social Media Links" [ref=e157] [cursor=pointer]:
+          - /url: https://www.facebook.com/TataCLiQ/
+        - link "Social Media Links" [ref=e161] [cursor=pointer]:
+          - /url: https://x.com/TataCLiQFashion
+        - link "Social Media Links" [ref=e165] [cursor=pointer]:
+          - /url: https://www.instagram.com/tatacliqfashion/
+        - link "Social Media Links" [ref=e169] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCUwkaWqIcl9dYQccKkM0VRA
+        - link "Social Media Links" [ref=e173] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/tatacliq
+      - generic [ref=e177]: © 2026 Tata CLiQ | All rights reserved
+    - generic:
+      - heading "Online Fashion & Lifestyle Shopping for Women, Men & Kids in India - Tata CLiQ" [level=2]
